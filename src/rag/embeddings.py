@@ -1,10 +1,9 @@
 from abc import ABC, abstractmethod
-
-import ollama
-
 import ollama
 from config.settings import settings
 from openai import AsyncOpenAI, api_key, base_url
+
+from config.logging_config import logger
 
 
 class BaseEmbedding(ABC):
@@ -31,6 +30,12 @@ class OpenAIEmbedding(BaseEmbedding):
               model = settings.OPENAI_EMBEDDING_MODEL)
         return response.data[0].embedding
 
+    async def query_embeddings(self, chunk: str) -> list[float]:
+        response = await self.client.embeddings.create(
+            input = chunk,
+            model = settings.OPENAI_EMBEDDING_MODEL
+            )
+        return response.data[0].embedding
 class OllamaEmbedding(BaseEmbedding):
 
     def __init__(self):
@@ -50,7 +55,20 @@ class ModelSelector:
         elif settings.EMBEDDING_MODEL_SOURCE == "ollama":
             model = OllamaEmbedding()
         embedding_vectors = []
+        chunk_num = 0
         for chunk in chunks:
+            chunk_num+=1
             embedding = await model.embeddings(chunk)
             embedding_vectors.append(embedding)
+            logger.info(f"Chunk {chunk_num} is embedded")
         return embedding_vectors
+
+    @staticmethod
+    async def query_get_embedded(query: str) -> list[float]:
+        if settings.EMBEDDING_MODEL_SOURCE == "openai":
+            model = OpenAIEmbedding()
+        elif settings.EMBEDDING_MODEL_SOURCE == "ollama":
+            model = OllamaEmbedding()
+
+        embedding = await model.query_embeddings(query)
+        return embedding

@@ -28,7 +28,7 @@ class BaseVectorStore(ABC):
         pass
         
     @abstractmethod
-    def store(self) -> str:
+    def store(self):
         pass
 
     
@@ -47,7 +47,7 @@ class JsonVectorStore(BaseVectorStore):
         #checking the existence of the vector store file and loading the existing data if present.
         data = {}
         if os.path.exists(settings.VECTOR_STORE_PATH):
-            with open(settings.VECTOR_STORE_PATH, 'r') as f:
+            with open(settings.VECTOR_STORE_PATH, 'r', encoding="utf-8") as f:
                 try:
                     data = json.load(f)
                 except json.JSONDecodeError: 
@@ -69,7 +69,7 @@ class JsonVectorStore(BaseVectorStore):
             }
         
             #writing the updated data back to the vector store file.
-            with open(settings.VECTOR_STORE_PATH, 'w') as f:
+            with open(settings.VECTOR_STORE_PATH, 'w', encoding="utf-8") as f:
                 json.dump(data, f, indent=4, ensure_ascii=False)
             
 

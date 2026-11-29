@@ -51,3 +51,539 @@ timestamp : 2026-11-16 18:59:05,486, log level: INFO, logger : AIRag, message: C
 2026-11-17 15:50:49,525 - AIRAG - INFO - embedding file.... - store
 2026-11-17 15:50:51,714 - AIRAG - INFO - Vector store initialized.... - store
 2026-11-17 15:50:51,722 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:29:36,424 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:29:36,425 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:29:36,425 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:30:39,017 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:30:39,017 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:30:39,017 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:31:39,153 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:31:39,153 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:31:39,153 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:32:34,027 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:32:34,027 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:32:34,028 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:35:37,629 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:35:37,629 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:35:37,630 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:37:28,377 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:37:28,384 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:37:28,384 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:37:28,384 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:37:30,037 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:37:30,052 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:39:06,145 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:39:06,150 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:39:06,150 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:39:06,150 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:39:08,385 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:39:08,399 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:39:38,904 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:39:38,905 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:39:38,905 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:39:38,988 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:39:38,992 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:39:38,993 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:39:39,035 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:39:39,036 - AIRAG - INFO - Total Chunks created: 130 - chunking
+2026-11-17 22:39:39,036 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:41:11,780 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:44:12,047 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:44:12,081 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:44:12,081 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:44:12,081 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:44:14,501 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:44:14,514 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:44:40,459 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:44:40,463 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:44:40,463 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:44:40,463 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:44:42,645 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:44:42,685 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:44:42,685 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:44:42,687 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:44:42,687 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:44:42,687 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:44:44,690 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:44:44,730 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:45:02,660 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:45:02,665 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:45:02,665 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:45:02,665 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:45:04,919 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:45:04,961 - AIRAG - INFO - Vector stored - store
+2026-11-17 22:45:04,961 - AIRAG - INFO - Ingesting file.... - store
+2026-11-17 22:45:04,962 - AIRAG - INFO - Chunking file.... - store
+2026-11-17 22:45:04,962 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-17 22:45:04,962 - AIRAG - INFO - embedding file.... - store
+2026-11-17 22:45:07,004 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-17 22:45:07,047 - AIRAG - INFO - Vector stored - store
+2026-11-18 17:58:11,024 - AIRAG - INFO - Ingesting file.... - store
+2026-11-18 17:58:11,033 - AIRAG - INFO - Chunking file.... - store
+2026-11-18 17:58:11,034 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-18 17:58:11,034 - AIRAG - INFO - embedding file.... - store
+2026-11-18 17:58:13,505 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-18 17:58:13,565 - AIRAG - INFO - Vector stored - store
+2026-11-18 17:58:13,566 - AIRAG - INFO - Ingesting file.... - store
+2026-11-18 17:58:13,568 - AIRAG - INFO - Chunking file.... - store
+2026-11-18 17:58:13,568 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-18 17:58:13,568 - AIRAG - INFO - embedding file.... - store
+2026-11-18 17:58:15,627 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-18 17:58:15,667 - AIRAG - INFO - Vector stored - store
+2026-11-18 18:50:20,455 - AIRAG - INFO - Ingesting file.... - store
+2026-11-18 18:50:20,493 - AIRAG - INFO - Chunking file.... - store
+2026-11-18 18:50:20,493 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-18 18:50:20,493 - AIRAG - INFO - embedding file.... - store
+2026-11-18 18:50:24,000 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-18 18:50:24,052 - AIRAG - INFO - Vector stored - store
+2026-11-18 18:50:24,053 - AIRAG - INFO - Ingesting file.... - store
+2026-11-18 18:50:24,065 - AIRAG - INFO - Chunking file.... - store
+2026-11-18 18:50:24,065 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-18 18:50:24,066 - AIRAG - INFO - embedding file.... - store
+2026-11-18 18:50:26,058 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-18 18:50:26,099 - AIRAG - INFO - Vector stored - store
+2026-11-18 22:59:04,383 - AIRAG - INFO - Ingesting file.... - store
+2026-11-18 22:59:04,392 - AIRAG - INFO - Chunking file.... - store
+2026-11-18 22:59:04,392 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-18 22:59:04,392 - AIRAG - INFO - embedding file.... - store
+2026-11-18 22:59:06,649 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-18 22:59:06,669 - AIRAG - INFO - Vector stored - store
+2026-11-18 22:59:06,672 - AIRAG - INFO - Ingesting file.... - store
+2026-11-18 22:59:06,676 - AIRAG - INFO - Chunking file.... - store
+2026-11-18 22:59:06,677 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-18 22:59:06,678 - AIRAG - INFO - embedding file.... - store
+2026-11-18 22:59:08,631 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-18 22:59:08,691 - AIRAG - INFO - Vector stored - store
+2026-11-19 00:01:08,332 - AIRAG - INFO - Ingesting file.... - store
+2026-11-19 00:01:08,340 - AIRAG - INFO - Chunking file.... - store
+2026-11-19 00:01:08,340 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-19 00:01:08,340 - AIRAG - INFO - embedding file.... - store
+2026-11-19 00:01:10,905 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-19 00:02:18,856 - AIRAG - INFO - Ingesting file.... - store
+2026-11-19 00:02:18,861 - AIRAG - INFO - Chunking file.... - store
+2026-11-19 00:02:18,861 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-19 00:02:18,861 - AIRAG - INFO - embedding file.... - store
+2026-11-19 00:02:21,077 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-19 00:02:21,086 - AIRAG - INFO - Vector stored - store
+2026-11-19 00:02:21,086 - AIRAG - INFO - Ingesting file.... - store
+2026-11-19 00:02:21,087 - AIRAG - INFO - Chunking file.... - store
+2026-11-19 00:02:21,087 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-19 00:02:21,088 - AIRAG - INFO - embedding file.... - store
+2026-11-19 00:02:23,473 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-19 00:02:23,497 - AIRAG - INFO - Vector stored - store
+2026-11-20 18:32:35,053 - AIRAG - INFO - Ingesting file.... - store
+2026-11-20 18:32:35,061 - AIRAG - INFO - Chunking file.... - store
+2026-11-20 18:32:35,061 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-20 18:32:35,062 - AIRAG - INFO - embedding file.... - store
+2026-11-20 18:32:37,334 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-20 18:32:37,369 - AIRAG - INFO - Vector stored - store
+2026-11-20 18:33:23,574 - AIRAG - INFO - Ingesting file.... - store
+2026-11-20 18:33:23,581 - AIRAG - INFO - Chunking file.... - store
+2026-11-20 18:33:23,582 - AIRAG - INFO - Total Chunks created: 2 - chunking
+2026-11-20 18:33:23,582 - AIRAG - INFO - embedding file.... - store
+2026-11-20 18:33:26,794 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-20 18:33:26,841 - AIRAG - INFO - Vector stored - store
+2026-11-20 19:43:35,290 - AIRAG - INFO - Ingesting file.... - store
+2026-11-20 19:43:35,290 - AIRAG - INFO - Chunking file.... - store
+2026-11-20 19:43:35,290 - AIRAG - INFO - embedding file.... - store
+2026-11-20 19:43:35,393 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-20 19:43:35,397 - AIRAG - INFO - Vector stored - store
+2026-11-20 19:43:35,397 - AIRAG - INFO - Ingesting file.... - store
+2026-11-20 19:43:35,434 - AIRAG - INFO - Chunking file.... - store
+2026-11-20 19:43:35,435 - AIRAG - INFO - Total Chunks created: 130 - chunking
+2026-11-20 19:43:35,435 - AIRAG - INFO - embedding file.... - store
+2026-11-20 19:43:51,740 - AIRAG - INFO - Ingesting file.... - store
+2026-11-20 19:43:51,741 - AIRAG - INFO - Chunking file.... - store
+2026-11-20 19:43:51,741 - AIRAG - INFO - embedding file.... - store
+2026-11-20 19:43:51,821 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-20 19:43:51,821 - AIRAG - INFO - Vector stored - store
+2026-11-20 19:43:51,821 - AIRAG - INFO - Ingesting file.... - store
+2026-11-20 19:43:51,856 - AIRAG - INFO - Chunking file.... - store
+2026-11-20 19:43:51,856 - AIRAG - INFO - Total Chunks created: 130 - chunking
+2026-11-20 19:43:51,856 - AIRAG - INFO - embedding file.... - store
+2026-11-20 19:45:17,397 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-20 19:45:38,131 - AIRAG - INFO - Vector stored - store
+2026-11-20 22:43:42,546 - AIRAG - INFO - Top score is 0.4863357631514482 - inference
+2026-11-20 22:45:41,129 - AIRAG - INFO - Top score is 0.536659884537323 - inference
+2026-11-20 22:51:27,744 - AIRAG - INFO - Top score is 0.53675504268817 - inference
+2026-11-20 22:52:01,186 - AIRAG - INFO - Top score is 0.4860596762626697 - inference
+2026-11-21 11:55:04,998 - AIRAG - INFO - Ingesting file.... - store
+2026-11-21 11:55:04,999 - AIRAG - INFO - Chunking file.... - store
+2026-11-21 11:55:04,999 - AIRAG - INFO - embedding file.... - store
+2026-11-21 11:55:05,099 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-21 11:55:05,214 - AIRAG - INFO - Vector stored - store
+2026-11-21 11:55:05,215 - AIRAG - INFO - Ingesting file.... - store
+2026-11-21 11:55:05,277 - AIRAG - INFO - Chunking file.... - store
+2026-11-21 11:55:05,277 - AIRAG - INFO - Total Chunks created: 260 - chunking
+2026-11-21 11:55:05,278 - AIRAG - INFO - embedding file.... - store
+2026-11-21 11:55:08,011 - AIRAG - INFO - Chunk 1 is embedded - embeddings
+2026-11-21 11:55:08,715 - AIRAG - INFO - Chunk 2 is embedded - embeddings
+2026-11-21 11:55:09,426 - AIRAG - INFO - Chunk 3 is embedded - embeddings
+2026-11-21 11:55:10,086 - AIRAG - INFO - Chunk 4 is embedded - embeddings
+2026-11-21 11:55:10,730 - AIRAG - INFO - Chunk 5 is embedded - embeddings
+2026-11-21 11:55:11,367 - AIRAG - INFO - Chunk 6 is embedded - embeddings
+2026-11-21 11:55:12,036 - AIRAG - INFO - Chunk 7 is embedded - embeddings
+2026-11-21 11:55:12,790 - AIRAG - INFO - Chunk 8 is embedded - embeddings
+2026-11-21 11:55:13,441 - AIRAG - INFO - Chunk 9 is embedded - embeddings
+2026-11-21 11:55:14,062 - AIRAG - INFO - Chunk 10 is embedded - embeddings
+2026-11-21 11:55:14,704 - AIRAG - INFO - Chunk 11 is embedded - embeddings
+2026-11-21 11:55:15,354 - AIRAG - INFO - Chunk 12 is embedded - embeddings
+2026-11-21 11:55:16,027 - AIRAG - INFO - Chunk 13 is embedded - embeddings
+2026-11-21 11:55:16,635 - AIRAG - INFO - Chunk 14 is embedded - embeddings
+2026-11-21 11:55:17,302 - AIRAG - INFO - Chunk 15 is embedded - embeddings
+2026-11-21 11:55:17,935 - AIRAG - INFO - Chunk 16 is embedded - embeddings
+2026-11-21 11:55:18,549 - AIRAG - INFO - Chunk 17 is embedded - embeddings
+2026-11-21 11:55:19,190 - AIRAG - INFO - Chunk 18 is embedded - embeddings
+2026-11-21 11:55:19,817 - AIRAG - INFO - Chunk 19 is embedded - embeddings
+2026-11-21 11:55:20,461 - AIRAG - INFO - Chunk 20 is embedded - embeddings
+2026-11-21 11:55:21,141 - AIRAG - INFO - Chunk 21 is embedded - embeddings
+2026-11-21 11:55:21,754 - AIRAG - INFO - Chunk 22 is embedded - embeddings
+2026-11-21 11:55:22,427 - AIRAG - INFO - Chunk 23 is embedded - embeddings
+2026-11-21 11:55:23,091 - AIRAG - INFO - Chunk 24 is embedded - embeddings
+2026-11-21 11:55:23,718 - AIRAG - INFO - Chunk 25 is embedded - embeddings
+2026-11-21 11:55:24,369 - AIRAG - INFO - Chunk 26 is embedded - embeddings
+2026-11-21 11:55:25,025 - AIRAG - INFO - Chunk 27 is embedded - embeddings
+2026-11-21 11:55:25,620 - AIRAG - INFO - Chunk 28 is embedded - embeddings
+2026-11-21 11:55:26,243 - AIRAG - INFO - Chunk 29 is embedded - embeddings
+2026-11-21 11:55:26,845 - AIRAG - INFO - Chunk 30 is embedded - embeddings
+2026-11-21 11:55:27,472 - AIRAG - INFO - Chunk 31 is embedded - embeddings
+2026-11-21 11:55:28,071 - AIRAG - INFO - Chunk 32 is embedded - embeddings
+2026-11-21 11:55:28,705 - AIRAG - INFO - Chunk 33 is embedded - embeddings
+2026-11-21 11:55:29,363 - AIRAG - INFO - Chunk 34 is embedded - embeddings
+2026-11-21 11:55:30,015 - AIRAG - INFO - Chunk 35 is embedded - embeddings
+2026-11-21 11:55:30,686 - AIRAG - INFO - Chunk 36 is embedded - embeddings
+2026-11-21 11:55:31,332 - AIRAG - INFO - Chunk 37 is embedded - embeddings
+2026-11-21 11:55:32,075 - AIRAG - INFO - Chunk 38 is embedded - embeddings
+2026-11-21 11:55:32,783 - AIRAG - INFO - Chunk 39 is embedded - embeddings
+2026-11-21 11:55:33,386 - AIRAG - INFO - Chunk 40 is embedded - embeddings
+2026-11-21 11:55:34,033 - AIRAG - INFO - Chunk 41 is embedded - embeddings
+2026-11-21 11:55:34,677 - AIRAG - INFO - Chunk 42 is embedded - embeddings
+2026-11-21 11:55:35,324 - AIRAG - INFO - Chunk 43 is embedded - embeddings
+2026-11-21 11:55:35,998 - AIRAG - INFO - Chunk 44 is embedded - embeddings
+2026-11-21 11:55:36,617 - AIRAG - INFO - Chunk 45 is embedded - embeddings
+2026-11-21 11:55:37,255 - AIRAG - INFO - Chunk 46 is embedded - embeddings
+2026-11-21 11:55:37,879 - AIRAG - INFO - Chunk 47 is embedded - embeddings
+2026-11-21 11:55:38,539 - AIRAG - INFO - Chunk 48 is embedded - embeddings
+2026-11-21 11:55:39,186 - AIRAG - INFO - Chunk 49 is embedded - embeddings
+2026-11-21 11:55:39,807 - AIRAG - INFO - Chunk 50 is embedded - embeddings
+2026-11-21 11:55:40,454 - AIRAG - INFO - Chunk 51 is embedded - embeddings
+2026-11-21 11:55:41,111 - AIRAG - INFO - Chunk 52 is embedded - embeddings
+2026-11-21 11:55:41,794 - AIRAG - INFO - Chunk 53 is embedded - embeddings
+2026-11-21 11:55:42,468 - AIRAG - INFO - Chunk 54 is embedded - embeddings
+2026-11-21 11:55:43,107 - AIRAG - INFO - Chunk 55 is embedded - embeddings
+2026-11-21 11:55:43,770 - AIRAG - INFO - Chunk 56 is embedded - embeddings
+2026-11-21 11:55:44,541 - AIRAG - INFO - Chunk 57 is embedded - embeddings
+2026-11-21 11:55:45,193 - AIRAG - INFO - Chunk 58 is embedded - embeddings
+2026-11-21 11:55:45,787 - AIRAG - INFO - Chunk 59 is embedded - embeddings
+2026-11-21 11:55:46,409 - AIRAG - INFO - Chunk 60 is embedded - embeddings
+2026-11-21 11:55:47,090 - AIRAG - INFO - Chunk 61 is embedded - embeddings
+2026-11-21 11:55:47,746 - AIRAG - INFO - Chunk 62 is embedded - embeddings
+2026-11-21 11:55:48,388 - AIRAG - INFO - Chunk 63 is embedded - embeddings
+2026-11-21 11:55:49,085 - AIRAG - INFO - Chunk 64 is embedded - embeddings
+2026-11-21 11:55:49,694 - AIRAG - INFO - Chunk 65 is embedded - embeddings
+2026-11-21 11:55:50,355 - AIRAG - INFO - Chunk 66 is embedded - embeddings
+2026-11-21 11:55:51,068 - AIRAG - INFO - Chunk 67 is embedded - embeddings
+2026-11-21 11:55:51,866 - AIRAG - INFO - Chunk 68 is embedded - embeddings
+2026-11-21 11:55:52,541 - AIRAG - INFO - Chunk 69 is embedded - embeddings
+2026-11-21 11:55:53,174 - AIRAG - INFO - Chunk 70 is embedded - embeddings
+2026-11-21 11:55:53,802 - AIRAG - INFO - Chunk 71 is embedded - embeddings
+2026-11-21 11:55:54,414 - AIRAG - INFO - Chunk 72 is embedded - embeddings
+2026-11-21 11:55:55,048 - AIRAG - INFO - Chunk 73 is embedded - embeddings
+2026-11-21 11:55:55,715 - AIRAG - INFO - Chunk 74 is embedded - embeddings
+2026-11-21 11:55:56,342 - AIRAG - INFO - Chunk 75 is embedded - embeddings
+2026-11-21 11:55:57,010 - AIRAG - INFO - Chunk 76 is embedded - embeddings
+2026-11-21 11:55:57,636 - AIRAG - INFO - Chunk 77 is embedded - embeddings
+2026-11-21 11:55:58,265 - AIRAG - INFO - Chunk 78 is embedded - embeddings
+2026-11-21 11:55:58,896 - AIRAG - INFO - Chunk 79 is embedded - embeddings
+2026-11-21 11:55:59,601 - AIRAG - INFO - Chunk 80 is embedded - embeddings
+2026-11-21 11:56:00,217 - AIRAG - INFO - Chunk 81 is embedded - embeddings
+2026-11-21 11:56:00,890 - AIRAG - INFO - Chunk 82 is embedded - embeddings
+2026-11-21 11:56:01,604 - AIRAG - INFO - Chunk 83 is embedded - embeddings
+2026-11-21 11:56:02,300 - AIRAG - INFO - Chunk 84 is embedded - embeddings
+2026-11-21 11:56:02,974 - AIRAG - INFO - Chunk 85 is embedded - embeddings
+2026-11-21 11:56:03,611 - AIRAG - INFO - Chunk 86 is embedded - embeddings
+2026-11-21 11:56:04,239 - AIRAG - INFO - Chunk 87 is embedded - embeddings
+2026-11-21 11:56:04,887 - AIRAG - INFO - Chunk 88 is embedded - embeddings
+2026-11-21 11:56:05,538 - AIRAG - INFO - Chunk 89 is embedded - embeddings
+2026-11-21 11:56:06,228 - AIRAG - INFO - Chunk 90 is embedded - embeddings
+2026-11-21 11:56:06,824 - AIRAG - INFO - Chunk 91 is embedded - embeddings
+2026-11-21 11:56:07,505 - AIRAG - INFO - Chunk 92 is embedded - embeddings
+2026-11-21 11:56:08,150 - AIRAG - INFO - Chunk 93 is embedded - embeddings
+2026-11-21 11:56:08,808 - AIRAG - INFO - Chunk 94 is embedded - embeddings
+2026-11-21 11:56:09,447 - AIRAG - INFO - Chunk 95 is embedded - embeddings
+2026-11-21 11:56:10,179 - AIRAG - INFO - Chunk 96 is embedded - embeddings
+2026-11-21 11:56:10,777 - AIRAG - INFO - Chunk 97 is embedded - embeddings
+2026-11-21 11:56:11,422 - AIRAG - INFO - Chunk 98 is embedded - embeddings
+2026-11-21 11:56:12,043 - AIRAG - INFO - Chunk 99 is embedded - embeddings
+2026-11-21 11:56:12,711 - AIRAG - INFO - Chunk 100 is embedded - embeddings
+2026-11-21 11:56:13,502 - AIRAG - INFO - Chunk 101 is embedded - embeddings
+2026-11-21 11:56:14,153 - AIRAG - INFO - Chunk 102 is embedded - embeddings
+2026-11-21 11:56:14,816 - AIRAG - INFO - Chunk 103 is embedded - embeddings
+2026-11-21 11:56:15,453 - AIRAG - INFO - Chunk 104 is embedded - embeddings
+2026-11-21 11:56:16,094 - AIRAG - INFO - Chunk 105 is embedded - embeddings
+2026-11-21 11:56:16,732 - AIRAG - INFO - Chunk 106 is embedded - embeddings
+2026-11-21 11:56:17,448 - AIRAG - INFO - Chunk 107 is embedded - embeddings
+2026-11-21 11:56:18,065 - AIRAG - INFO - Chunk 108 is embedded - embeddings
+2026-11-21 11:56:18,703 - AIRAG - INFO - Chunk 109 is embedded - embeddings
+2026-11-21 11:56:19,381 - AIRAG - INFO - Chunk 110 is embedded - embeddings
+2026-11-21 11:56:20,243 - AIRAG - INFO - Chunk 111 is embedded - embeddings
+2026-11-21 11:56:20,895 - AIRAG - INFO - Chunk 112 is embedded - embeddings
+2026-11-21 11:56:21,524 - AIRAG - INFO - Chunk 113 is embedded - embeddings
+2026-11-21 11:56:22,189 - AIRAG - INFO - Chunk 114 is embedded - embeddings
+2026-11-21 11:56:22,818 - AIRAG - INFO - Chunk 115 is embedded - embeddings
+2026-11-21 11:56:23,523 - AIRAG - INFO - Chunk 116 is embedded - embeddings
+2026-11-21 11:56:24,159 - AIRAG - INFO - Chunk 117 is embedded - embeddings
+2026-11-21 11:56:24,809 - AIRAG - INFO - Chunk 118 is embedded - embeddings
+2026-11-21 11:56:25,459 - AIRAG - INFO - Chunk 119 is embedded - embeddings
+2026-11-21 11:56:26,096 - AIRAG - INFO - Chunk 120 is embedded - embeddings
+2026-11-21 11:56:26,736 - AIRAG - INFO - Chunk 121 is embedded - embeddings
+2026-11-21 11:56:27,456 - AIRAG - INFO - Chunk 122 is embedded - embeddings
+2026-11-21 11:56:28,131 - AIRAG - INFO - Chunk 123 is embedded - embeddings
+2026-11-21 11:56:28,817 - AIRAG - INFO - Chunk 124 is embedded - embeddings
+2026-11-21 11:56:29,423 - AIRAG - INFO - Chunk 125 is embedded - embeddings
+2026-11-21 11:56:30,027 - AIRAG - INFO - Chunk 126 is embedded - embeddings
+2026-11-21 11:56:30,667 - AIRAG - INFO - Chunk 127 is embedded - embeddings
+2026-11-21 11:56:31,335 - AIRAG - INFO - Chunk 128 is embedded - embeddings
+2026-11-21 11:56:31,975 - AIRAG - INFO - Chunk 129 is embedded - embeddings
+2026-11-21 11:56:32,682 - AIRAG - INFO - Chunk 130 is embedded - embeddings
+2026-11-21 11:56:33,322 - AIRAG - INFO - Chunk 131 is embedded - embeddings
+2026-11-21 11:56:33,975 - AIRAG - INFO - Chunk 132 is embedded - embeddings
+2026-11-21 11:56:34,615 - AIRAG - INFO - Chunk 133 is embedded - embeddings
+2026-11-21 11:56:35,219 - AIRAG - INFO - Chunk 134 is embedded - embeddings
+2026-11-21 11:56:35,906 - AIRAG - INFO - Chunk 135 is embedded - embeddings
+2026-11-21 11:56:36,516 - AIRAG - INFO - Chunk 136 is embedded - embeddings
+2026-11-21 11:56:37,158 - AIRAG - INFO - Chunk 137 is embedded - embeddings
+2026-11-21 11:56:37,806 - AIRAG - INFO - Chunk 138 is embedded - embeddings
+2026-11-21 11:56:38,439 - AIRAG - INFO - Chunk 139 is embedded - embeddings
+2026-11-21 11:56:39,123 - AIRAG - INFO - Chunk 140 is embedded - embeddings
+2026-11-21 11:56:39,762 - AIRAG - INFO - Chunk 141 is embedded - embeddings
+2026-11-21 11:56:40,369 - AIRAG - INFO - Chunk 142 is embedded - embeddings
+2026-11-21 11:56:41,028 - AIRAG - INFO - Chunk 143 is embedded - embeddings
+2026-11-21 11:56:41,660 - AIRAG - INFO - Chunk 144 is embedded - embeddings
+2026-11-21 11:56:42,312 - AIRAG - INFO - Chunk 145 is embedded - embeddings
+2026-11-21 11:56:42,945 - AIRAG - INFO - Chunk 146 is embedded - embeddings
+2026-11-21 11:56:43,545 - AIRAG - INFO - Chunk 147 is embedded - embeddings
+2026-11-21 11:56:44,169 - AIRAG - INFO - Chunk 148 is embedded - embeddings
+2026-11-21 11:56:44,808 - AIRAG - INFO - Chunk 149 is embedded - embeddings
+2026-11-21 11:56:45,497 - AIRAG - INFO - Chunk 150 is embedded - embeddings
+2026-11-21 11:56:46,123 - AIRAG - INFO - Chunk 151 is embedded - embeddings
+2026-11-21 11:56:46,767 - AIRAG - INFO - Chunk 152 is embedded - embeddings
+2026-11-21 11:56:47,477 - AIRAG - INFO - Chunk 153 is embedded - embeddings
+2026-11-21 11:56:48,138 - AIRAG - INFO - Chunk 154 is embedded - embeddings
+2026-11-21 11:56:48,818 - AIRAG - INFO - Chunk 155 is embedded - embeddings
+2026-11-21 11:56:49,432 - AIRAG - INFO - Chunk 156 is embedded - embeddings
+2026-11-21 11:56:50,113 - AIRAG - INFO - Chunk 157 is embedded - embeddings
+2026-11-21 11:56:50,709 - AIRAG - INFO - Chunk 158 is embedded - embeddings
+2026-11-21 11:56:51,334 - AIRAG - INFO - Chunk 159 is embedded - embeddings
+2026-11-21 11:56:51,983 - AIRAG - INFO - Chunk 160 is embedded - embeddings
+2026-11-21 11:56:52,667 - AIRAG - INFO - Chunk 161 is embedded - embeddings
+2026-11-21 11:56:53,309 - AIRAG - INFO - Chunk 162 is embedded - embeddings
+2026-11-21 11:56:53,899 - AIRAG - INFO - Chunk 163 is embedded - embeddings
+2026-11-21 11:56:54,551 - AIRAG - INFO - Chunk 164 is embedded - embeddings
+2026-11-21 11:56:55,199 - AIRAG - INFO - Chunk 165 is embedded - embeddings
+2026-11-21 11:56:55,852 - AIRAG - INFO - Chunk 166 is embedded - embeddings
+2026-11-21 11:56:56,485 - AIRAG - INFO - Chunk 167 is embedded - embeddings
+2026-11-21 11:56:57,108 - AIRAG - INFO - Chunk 168 is embedded - embeddings
+2026-11-21 11:56:57,748 - AIRAG - INFO - Chunk 169 is embedded - embeddings
+2026-11-21 11:56:58,380 - AIRAG - INFO - Chunk 170 is embedded - embeddings
+2026-11-21 11:56:59,017 - AIRAG - INFO - Chunk 171 is embedded - embeddings
+2026-11-21 11:56:59,661 - AIRAG - INFO - Chunk 172 is embedded - embeddings
+2026-11-21 11:57:00,339 - AIRAG - INFO - Chunk 173 is embedded - embeddings
+2026-11-21 11:57:01,012 - AIRAG - INFO - Chunk 174 is embedded - embeddings
+2026-11-21 11:57:01,655 - AIRAG - INFO - Chunk 175 is embedded - embeddings
+2026-11-21 11:57:02,301 - AIRAG - INFO - Chunk 176 is embedded - embeddings
+2026-11-21 11:57:02,934 - AIRAG - INFO - Chunk 177 is embedded - embeddings
+2026-11-21 11:57:03,646 - AIRAG - INFO - Chunk 178 is embedded - embeddings
+2026-11-21 11:57:04,386 - AIRAG - INFO - Chunk 179 is embedded - embeddings
+2026-11-21 11:57:05,089 - AIRAG - INFO - Chunk 180 is embedded - embeddings
+2026-11-21 11:57:05,779 - AIRAG - INFO - Chunk 181 is embedded - embeddings
+2026-11-21 11:57:06,424 - AIRAG - INFO - Chunk 182 is embedded - embeddings
+2026-11-21 11:57:07,059 - AIRAG - INFO - Chunk 183 is embedded - embeddings
+2026-11-21 11:57:07,688 - AIRAG - INFO - Chunk 184 is embedded - embeddings
+2026-11-21 11:57:08,304 - AIRAG - INFO - Chunk 185 is embedded - embeddings
+2026-11-21 11:57:08,964 - AIRAG - INFO - Chunk 186 is embedded - embeddings
+2026-11-21 11:57:09,638 - AIRAG - INFO - Chunk 187 is embedded - embeddings
+2026-11-21 11:57:10,307 - AIRAG - INFO - Chunk 188 is embedded - embeddings
+2026-11-21 11:57:10,942 - AIRAG - INFO - Chunk 189 is embedded - embeddings
+2026-11-21 11:57:11,558 - AIRAG - INFO - Chunk 190 is embedded - embeddings
+2026-11-21 11:57:12,221 - AIRAG - INFO - Chunk 191 is embedded - embeddings
+2026-11-21 11:57:12,825 - AIRAG - INFO - Chunk 192 is embedded - embeddings
+2026-11-21 11:57:13,452 - AIRAG - INFO - Chunk 193 is embedded - embeddings
+2026-11-21 11:57:14,078 - AIRAG - INFO - Chunk 194 is embedded - embeddings
+2026-11-21 11:57:14,713 - AIRAG - INFO - Chunk 195 is embedded - embeddings
+2026-11-21 11:57:15,398 - AIRAG - INFO - Chunk 196 is embedded - embeddings
+2026-11-21 11:57:16,017 - AIRAG - INFO - Chunk 197 is embedded - embeddings
+2026-11-21 11:57:16,653 - AIRAG - INFO - Chunk 198 is embedded - embeddings
+2026-11-21 11:57:17,316 - AIRAG - INFO - Chunk 199 is embedded - embeddings
+2026-11-21 11:57:17,946 - AIRAG - INFO - Chunk 200 is embedded - embeddings
+2026-11-21 11:57:18,598 - AIRAG - INFO - Chunk 201 is embedded - embeddings
+2026-11-21 11:57:19,218 - AIRAG - INFO - Chunk 202 is embedded - embeddings
+2026-11-21 11:57:19,883 - AIRAG - INFO - Chunk 203 is embedded - embeddings
+2026-11-21 11:57:20,554 - AIRAG - INFO - Chunk 204 is embedded - embeddings
+2026-11-21 11:57:21,191 - AIRAG - INFO - Chunk 205 is embedded - embeddings
+2026-11-21 11:57:21,860 - AIRAG - INFO - Chunk 206 is embedded - embeddings
+2026-11-21 11:57:22,488 - AIRAG - INFO - Chunk 207 is embedded - embeddings
+2026-11-21 11:57:23,159 - AIRAG - INFO - Chunk 208 is embedded - embeddings
+2026-11-21 11:57:23,778 - AIRAG - INFO - Chunk 209 is embedded - embeddings
+2026-11-21 11:57:24,385 - AIRAG - INFO - Chunk 210 is embedded - embeddings
+2026-11-21 11:57:25,048 - AIRAG - INFO - Chunk 211 is embedded - embeddings
+2026-11-21 11:57:25,728 - AIRAG - INFO - Chunk 212 is embedded - embeddings
+2026-11-21 11:57:26,398 - AIRAG - INFO - Chunk 213 is embedded - embeddings
+2026-11-21 11:57:27,068 - AIRAG - INFO - Chunk 214 is embedded - embeddings
+2026-11-21 11:57:27,702 - AIRAG - INFO - Chunk 215 is embedded - embeddings
+2026-11-21 11:57:28,358 - AIRAG - INFO - Chunk 216 is embedded - embeddings
+2026-11-21 11:57:28,972 - AIRAG - INFO - Chunk 217 is embedded - embeddings
+2026-11-21 11:57:29,594 - AIRAG - INFO - Chunk 218 is embedded - embeddings
+2026-11-21 11:57:30,260 - AIRAG - INFO - Chunk 219 is embedded - embeddings
+2026-11-21 11:57:30,912 - AIRAG - INFO - Chunk 220 is embedded - embeddings
+2026-11-21 11:57:31,566 - AIRAG - INFO - Chunk 221 is embedded - embeddings
+2026-11-21 11:57:32,177 - AIRAG - INFO - Chunk 222 is embedded - embeddings
+2026-11-21 11:57:32,820 - AIRAG - INFO - Chunk 223 is embedded - embeddings
+2026-11-21 11:57:33,487 - AIRAG - INFO - Chunk 224 is embedded - embeddings
+2026-11-21 11:57:34,105 - AIRAG - INFO - Chunk 225 is embedded - embeddings
+2026-11-21 11:57:34,731 - AIRAG - INFO - Chunk 226 is embedded - embeddings
+2026-11-21 11:57:35,367 - AIRAG - INFO - Chunk 227 is embedded - embeddings
+2026-11-21 11:57:35,988 - AIRAG - INFO - Chunk 228 is embedded - embeddings
+2026-11-21 11:57:36,611 - AIRAG - INFO - Chunk 229 is embedded - embeddings
+2026-11-21 11:57:37,257 - AIRAG - INFO - Chunk 230 is embedded - embeddings
+2026-11-21 11:57:37,902 - AIRAG - INFO - Chunk 231 is embedded - embeddings
+2026-11-21 11:57:38,552 - AIRAG - INFO - Chunk 232 is embedded - embeddings
+2026-11-21 11:57:39,182 - AIRAG - INFO - Chunk 233 is embedded - embeddings
+2026-11-21 11:57:39,814 - AIRAG - INFO - Chunk 234 is embedded - embeddings
+2026-11-21 11:57:40,496 - AIRAG - INFO - Chunk 235 is embedded - embeddings
+2026-11-21 11:57:41,119 - AIRAG - INFO - Chunk 236 is embedded - embeddings
+2026-11-21 11:57:41,803 - AIRAG - INFO - Chunk 237 is embedded - embeddings
+2026-11-21 11:57:42,447 - AIRAG - INFO - Chunk 238 is embedded - embeddings
+2026-11-21 11:57:43,083 - AIRAG - INFO - Chunk 239 is embedded - embeddings
+2026-11-21 11:57:43,730 - AIRAG - INFO - Chunk 240 is embedded - embeddings
+2026-11-21 11:57:44,357 - AIRAG - INFO - Chunk 241 is embedded - embeddings
+2026-11-21 11:57:44,986 - AIRAG - INFO - Chunk 242 is embedded - embeddings
+2026-11-21 11:57:45,623 - AIRAG - INFO - Chunk 243 is embedded - embeddings
+2026-11-21 11:57:46,233 - AIRAG - INFO - Chunk 244 is embedded - embeddings
+2026-11-21 11:57:46,886 - AIRAG - INFO - Chunk 245 is embedded - embeddings
+2026-11-21 11:57:47,527 - AIRAG - INFO - Chunk 246 is embedded - embeddings
+2026-11-21 11:57:48,139 - AIRAG - INFO - Chunk 247 is embedded - embeddings
+2026-11-21 11:57:48,789 - AIRAG - INFO - Chunk 248 is embedded - embeddings
+2026-11-21 11:57:49,448 - AIRAG - INFO - Chunk 249 is embedded - embeddings
+2026-11-21 11:57:50,091 - AIRAG - INFO - Chunk 250 is embedded - embeddings
+2026-11-21 11:57:50,725 - AIRAG - INFO - Chunk 251 is embedded - embeddings
+2026-11-21 11:57:51,403 - AIRAG - INFO - Chunk 252 is embedded - embeddings
+2026-11-21 11:57:52,011 - AIRAG - INFO - Chunk 253 is embedded - embeddings
+2026-11-21 11:57:52,717 - AIRAG - INFO - Chunk 254 is embedded - embeddings
+2026-11-21 11:57:53,367 - AIRAG - INFO - Chunk 255 is embedded - embeddings
+2026-11-21 11:57:53,984 - AIRAG - INFO - Chunk 256 is embedded - embeddings
+2026-11-21 11:57:54,618 - AIRAG - INFO - Chunk 257 is embedded - embeddings
+2026-11-21 11:57:55,307 - AIRAG - INFO - Chunk 258 is embedded - embeddings
+2026-11-21 11:57:55,937 - AIRAG - INFO - Chunk 259 is embedded - embeddings
+2026-11-21 11:57:56,571 - AIRAG - INFO - Chunk 260 is embedded - embeddings
+2026-11-21 11:57:56,571 - AIRAG - INFO - Vector store initialized.... - store
+2026-11-21 11:59:14,575 - AIRAG - INFO - Vector stored - store
+2026-11-21 12:12:10,303 - AIRAG - INFO - Query is embedded - inference
+2026-11-21 12:12:10,571 - AIRAG - INFO - Top score is 0.5356091233306028 - inference
+2026-11-21 12:12:10,571 - AIRAG - INFO - Top scored chunks are retrieved and joined - inference
+2026-11-21 22:59:18,222 - AIRAG - INFO - inference - Query is embedded
+2026-11-21 22:59:18,468 - AIRAG - INFO - inference - Top score is 0.5356091233306028
+2026-11-21 22:59:18,468 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 15:44:17,377 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 15:44:17,686 - AIRAG - INFO - inference - Top score is 0.5356091233306028
+2026-11-22 15:44:17,686 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 15:46:08,509 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 15:46:08,764 - AIRAG - INFO - inference - Top score is 0.5359106780205787
+2026-11-22 15:46:08,765 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 15:48:30,451 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 15:50:41,510 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 15:58:44,168 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:00:01,750 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:01:08,110 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:02:27,771 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:03:31,361 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:06:47,254 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:08:36,211 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:09:25,669 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:09:54,545 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:10:44,827 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 16:14:55,616 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:22:21,997 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:24:12,307 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:25:15,794 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:25:17,723 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:27:39,162 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:27:39,416 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:27:41,119 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:28:11,211 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:28:11,454 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:28:13,104 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:31:33,654 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:31:33,910 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:31:35,561 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:32:57,676 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:32:57,938 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:32:59,580 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:34:16,638 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:34:16,903 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:34:18,552 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:40:39,972 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:40:40,224 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:40:42,786 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:41:50,902 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:41:51,157 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:41:52,770 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:43:04,154 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:43:04,395 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:43:06,082 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:43:59,184 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:43:59,447 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:44:01,274 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:44:41,458 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:44:41,708 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:44:43,365 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:45:36,003 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:45:36,269 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:45:37,981 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:46:22,052 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:46:22,296 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:46:24,158 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:47:36,147 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:47:36,410 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:47:38,072 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:49:51,836 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:49:52,093 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:49:53,829 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:50:28,595 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:50:28,851 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-22 18:50:30,564 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:51:11,295 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:51:11,588 - AIRAG - INFO - inference - Top score is 0.5082566951376503
+2026-11-22 18:51:11,588 - AIRAG - INFO - inference - Top scored chunks are retrieved and joined
+2026-11-22 18:52:51,440 - AIRAG - INFO - inference - Query is embedded
+2026-11-22 18:52:51,866 - AIRAG - INFO - inference - Reranker is not used
+2026-11-22 18:52:51,866 - AIRAG - INFO - inference - Top score is 0.5082566951376503
+2026-11-22 18:52:51,866 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-23 21:25:46,827 - AIRAG - INFO - inference - Query is embedded
+2026-11-23 21:25:47,104 - AIRAG - INFO - inference - Reranker is not used
+2026-11-23 21:25:47,105 - AIRAG - INFO - inference - Top score is 0.5082566951376503
+2026-11-23 21:25:47,105 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-28 21:53:52,351 - AIRAG - INFO - inference - Query is embedded
+2026-11-28 21:53:52,615 - AIRAG - INFO - inference - Reranker is not initialized
+2026-11-28 21:53:52,615 - AIRAG - INFO - inference - Top score is 0.5083190203544848
+2026-11-28 21:53:52,616 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-28 21:54:22,696 - AIRAG - INFO - inference - Query is embedded
+2026-11-28 21:54:22,941 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-28 21:54:25,146 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-28 21:55:39,602 - AIRAG - INFO - inference - Query is embedded
+2026-11-28 21:55:39,871 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-28 21:55:41,512 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-28 22:03:56,727 - AIRAG - INFO - inference - Query is embedded
+2026-11-28 22:03:56,997 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-28 22:03:58,928 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-28 22:05:17,272 - AIRAG - INFO - inference - Query is embedded
+2026-11-28 22:05:17,517 - AIRAG - INFO - inference - Reranker is intialized
+2026-11-28 22:05:19,210 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-28 22:06:33,282 - AIRAG - INFO - inference - Query is embedded
+2026-11-28 22:06:33,547 - AIRAG - INFO - inference - Reranker is not initialized
+2026-11-28 22:06:33,547 - AIRAG - INFO - inference - Top score is 0.5082478726352261
+2026-11-28 22:06:33,547 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-29 12:00:03,138 - AIRAG - INFO - inference - Query is embedded
+2026-11-29 12:00:03,426 - AIRAG - INFO - inference - Reranker is not initialized
+2026-11-29 12:00:03,426 - AIRAG - INFO - inference - Top score is 0.5083190203544848
+2026-11-29 12:00:03,426 - AIRAG - INFO - inference - Top scored chunks are retrieved

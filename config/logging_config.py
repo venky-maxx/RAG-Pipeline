@@ -17,7 +17,7 @@ log_path.parent.mkdir(parents=True, exist_ok=True)
 
 class CustomJsonFormatter(logging.Formatter):
     def format(self, record):
-        log_record = f"{self.formatTime(record)} - {record.name} - {record.levelname} - {record.getMessage()} - {record.module}"
+        log_record = f"{self.formatTime(record)} - {record.name} - {record.levelname} - {record.module} - {record.getMessage()}"
         
         return log_record
 

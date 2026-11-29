@@ -23,7 +23,7 @@ if (-Not (Test-Path $VenvPath)) {
         # Activate environment
         . .\.venv\Scripts\Activate.ps1
         Write-Host "Installing project dependencies from pyproject.toml..."
-        uv pip install -e .
+        uv sync
     } finally {
         Pop-Location
     }
