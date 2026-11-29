@@ -16,3 +16,110 @@ Classes:
 Methods:
 - retrieve(query, top_k=5): Executes the full retrieval pipeline including re-ranking.
 """
+
+from abc import ABC, abstractmethod
+
+from importlib.resources import path
+import os
+import json
+
+import aiofiles
+from sympy import denom
+from torch import chunk
+from config.settings import settings
+import asyncio
+from rag.embeddings import ModelSelector
+import numpy as np
+from config.logging_config import logger
+from rag.reranker import CrossEncoderReranker
+
+
+class BaseRetriever(ABC):
+    @abstractmethod
+    def retrieve(self, query: str, top_k: int = 5) -> list[dict]:
+        pass
+
+class DenseRetriever(BaseRetriever):
+
+    def __init__(self, reranker=None):
+        #self.vector_store = vector_store
+        self.reranker = reranker
+
+
+    async def retrieve(self, query: str, top_k: int = 5) -> list[dict]:
+    
+        logger.info(f"Retrieving results for query: '{query}'")
+
+        try:
+            fetch_k = top_k * 4 if settings.RERANKER_USE else top_k
+            query_embedding = await ModelSelector.query_get_embedded(query)
+            logger.info(f"Query is embedded")
+
+            async def _load_vector_store(path: str) -> dict:
+                if not os.path.exists(path):
+                    logger.warning(f"Vector store not found at {path}")
+                    return {}
+
+                try:
+                    async with aiofiles.open(path, "r", encoding="utf-8") as f:
+                        raw_text = await f.read()
+                        return json.loads(raw_text)
+                except json.JSONDecodeError as e:
+                    logger.error(f"Corrupt JSON in vector store {path}: {e}")
+                    return {}
+
+
+            def _cosine_similarity(vec_a: list[float], vec_b: list[float]) -> float:
+                a = np.asarray(vec_a, dtype=np.float32)
+                b = np.asarray(vec_b, dtype=np.float32)
+                denom = float(np.linalg.norm(a) * np.linalg.norm(b))
+                if denom == 0.0:
+                    return 0.0
+                
+                return float(np.dot(a, b) / denom)
+
+
+            async def _chunks_scores(query_embedding: list[float], top_k: int | None = None) -> list[dict]:
+                data = await _load_vector_store(settings.VECTOR_STORE_PATH)
+                results = []
+
+                for filename, file_data in data.items():
+                    for chunk in file_data.get("chunks", []):
+                        chunk_embedding = chunk.get("embedding")
+                        if chunk_embedding and len(chunk_embedding) == len(query_embedding):
+                            score = _cosine_similarity(chunk_embedding, query_embedding)
+                            results.append(
+                                {
+                                    "chunk": chunk["chunk"],
+                                    "score": score,
+                                    "filename": filename,
+                                }
+                                )
+
+                results.sort(key=lambda x: x["score"], reverse=True)
+                return results[:top_k] if top_k is not None else results
+            
+            
+
+            # If a reranker is defined, re-rank the results
+            if settings.RERANKER_USE:   
+                results = await _chunks_scores(query_embedding, fetch_k)
+                results_k = CrossEncoderReranker(settings.RERANKER_MODEL).rerank(query_embedding, results, fetch_k)
+                top_retrieved = results_k
+            else:
+                logger.info("Reranker is disabled")
+                results = await _chunks_scores(query_embedding, fetch_k)
+                logger.info(f"Top score is {results[0]["score"]}")
+                top_retrieved = results[:fetch_k]
+
+            return top_retrieved
+        
+        except Exception as e:
+            logger.error(f"Error retrieving results for query '{query}': {str(e)}")
+            raise
+
+
+if __name__ == "__main__":
+    app = DenseRetriever()
+    asyncio.run(app.retrieve("Your query here", top_k=settings.TOP_K))
+

@@ -587,3 +587,65 @@ timestamp : 2026-11-16 18:59:05,486, log level: INFO, logger : AIRag, message: C
 2026-11-29 12:00:03,426 - AIRAG - INFO - inference - Reranker is not initialized
 2026-11-29 12:00:03,426 - AIRAG - INFO - inference - Top score is 0.5083190203544848
 2026-11-29 12:00:03,426 - AIRAG - INFO - inference - Top scored chunks are retrieved
+2026-11-29 16:52:06,689 - AIRAG - INFO - retriever - Retrieving results for query: 'Your query here'
+2026-11-29 16:52:08,233 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 16:52:08,550 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 16:52:08,550 - AIRAG - INFO - retriever - Top score is 0.25727944147097265
+2026-11-29 16:53:37,459 - AIRAG - INFO - retriever - Retrieving results for query: 'Your query here'
+2026-11-29 16:53:38,965 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 16:53:41,181 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 16:53:47,449 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 17:39:39,835 - AIRAG - INFO - retriever - Retrieving results for query: 'Your query here'
+2026-11-29 17:39:41,149 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 17:39:42,847 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 17:39:48,434 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 17:40:31,130 - AIRAG - INFO - retriever - Retrieving results for query: 'Your query here'
+2026-11-29 17:40:32,568 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 17:40:34,038 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 17:40:39,483 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 17:40:39,488 - AIRAG - INFO - prompts - Building generator prompt for query: Your query here
+2026-11-29 17:40:39,488 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 18:55:28,870 - AIRAG - INFO - retriever - Retrieving results for query: 'Your query here'
+2026-11-29 18:55:30,487 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 18:55:32,454 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 18:55:38,537 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 18:59:03,341 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-11-29 18:59:04,884 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 18:59:07,462 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 18:59:13,558 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 18:59:13,563 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-11-29 19:01:29,705 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-11-29 19:01:31,170 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 19:01:32,772 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 19:01:39,145 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 19:01:39,149 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-11-29 19:01:39,149 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 19:02:04,875 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-11-29 19:02:06,340 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 19:02:06,565 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 19:02:06,566 - AIRAG - INFO - retriever - Top score is 0.5356091233306028
+2026-11-29 19:02:06,569 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-11-29 19:02:06,569 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 19:02:24,717 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-11-29 19:02:26,100 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 19:02:26,327 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 19:02:26,327 - AIRAG - INFO - retriever - Top score is 0.5356091233306028
+2026-11-29 19:02:26,330 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-11-29 19:02:26,330 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 19:08:10,235 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 19:08:11,597 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 19:08:11,922 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 19:08:11,922 - AIRAG - INFO - retriever - Top score is 0.5082566951376503
+2026-11-29 19:08:11,926 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
+2026-11-29 19:08:11,926 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 19:18:35,555 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 19:18:37,995 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 19:18:37,995 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 19:18:37,995 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?': cannot access local variable 'results' where it is not associated with a value
+2026-11-29 19:18:37,995 - AIRAG - ERROR - inference - Error running inference pipeline: cannot access local variable 'results' where it is not associated with a value
+2026-11-29 19:25:54,049 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 19:25:55,457 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 19:25:55,457 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 19:25:55,706 - AIRAG - INFO - retriever - Top score is 0.508256733417511
+2026-11-29 19:25:55,706 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
+2026-11-29 19:25:55,706 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)

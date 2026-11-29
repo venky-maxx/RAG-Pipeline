@@ -21,14 +21,20 @@ class Settings(BaseSettings):
     CHUNK_OVERLAP: int = 100
     TOP_K: int =5
 
+
+    LLM_SOURCE: str=""
+
     EMBEDDING_MODEL_SOURCE: str=""
 
     OPENAI_API_KEY: str=""
     OPENAI_API_BASE_URL: str=""
+    OPENAI_LLM_MODEL: str=""
     OPENAI_EMBEDDING_MODEL: str=""
+    OPENAI_TEMPERATURE: float = 0.1
 
-    OLLAMA_BASE_URL:str
-    OLLAMA_EMBEDDING_MODEL:str
+    OLLAMA_BASE_URL: str=""
+    OLLAMA_EMBEDDING_MODEL: str=""
+    OLLAMA_LLM_MODEL: str=""
 
     RERANKER_USE: bool=False
     RERANKER_PROVIDER: str=""
