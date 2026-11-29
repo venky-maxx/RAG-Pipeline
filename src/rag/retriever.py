@@ -79,16 +79,16 @@ class DenseRetriever(BaseRetriever):
                 return float(np.dot(a, b) / denom)
 
 
-            async def _chunks_scores(query_embedding: list[float], top_k: int | None = None) -> list[dict]:
+            async def _chunks_scores(query_embedding: list[float], fetch_k: int | None = None) -> list[dict]:
                 data = await _load_vector_store(settings.VECTOR_STORE_PATH)
-                results = []
+                encoder_results = []
 
                 for filename, file_data in data.items():
                     for chunk in file_data.get("chunks", []):
                         chunk_embedding = chunk.get("embedding")
                         if chunk_embedding and len(chunk_embedding) == len(query_embedding):
                             score = _cosine_similarity(chunk_embedding, query_embedding)
-                            results.append(
+                            encoder_results.append(
                                 {
                                     "chunk": chunk["chunk"],
                                     "score": score,
@@ -96,21 +96,22 @@ class DenseRetriever(BaseRetriever):
                                 }
                                 )
 
-                results.sort(key=lambda x: x["score"], reverse=True)
-                return results[:top_k] if top_k is not None else results
+                encoder_results.sort(key=lambda x: x["score"], reverse=True)
+                return encoder_results[:fetch_k] if fetch_k is not None else encoder_results
             
             
 
             # If a reranker is defined, re-rank the results
+
             if settings.RERANKER_USE:   
-                results = await _chunks_scores(query_embedding, fetch_k)
-                results_k = CrossEncoderReranker(settings.RERANKER_MODEL).rerank(query_embedding, results, fetch_k)
+                encoder_results = await _chunks_scores(query_embedding, fetch_k)
+                results_k = CrossEncoderReranker(settings.RERANKER_MODEL).rerank(query, encoder_results, fetch_k)
                 top_retrieved = results_k
             else:
                 logger.info("Reranker is disabled")
-                results = await _chunks_scores(query_embedding, fetch_k)
-                logger.info(f"Top score is {results[0]["score"]}")
-                top_retrieved = results[:fetch_k]
+                encoder_results = await _chunks_scores(query_embedding, fetch_k)
+                logger.info(f"Top score is {encoder_results[0]["score"]}")
+                top_retrieved = encoder_results[:fetch_k]
 
             return top_retrieved
         

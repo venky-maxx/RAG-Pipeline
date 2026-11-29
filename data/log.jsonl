@@ -649,3 +649,63 @@ timestamp : 2026-11-16 18:59:05,486, log level: INFO, logger : AIRag, message: C
 2026-11-29 19:25:55,706 - AIRAG - INFO - retriever - Top score is 0.508256733417511
 2026-11-29 19:25:55,706 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
 2026-11-29 19:25:55,706 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 20:45:22,063 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 20:45:23,616 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 20:45:23,617 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 20:45:23,904 - AIRAG - INFO - retriever - Top score is 0.508256733417511
+2026-11-29 20:45:23,904 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
+2026-11-29 20:45:23,904 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 20:45:54,870 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 20:45:56,153 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 20:45:57,827 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 20:45:59,052 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?': Unsupported input type: list. Expected one of: str, dict, PIL.Image.Image, np.ndarray, torch.Tensor
+2026-11-29 20:45:59,052 - AIRAG - ERROR - inference - Error running inference pipeline: Unsupported input type: list. Expected one of: str, dict, PIL.Image.Image, np.ndarray, torch.Tensor
+2026-11-29 20:57:22,953 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 20:57:24,489 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 20:57:26,047 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?': name 'encoder_results' is not defined
+2026-11-29 20:57:26,048 - AIRAG - ERROR - inference - Error running inference pipeline: name 'encoder_results' is not defined
+2026-11-29 21:03:22,942 - AIRAG - INFO - inference - LLM Generator initialized
+2026-11-29 21:03:22,942 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-11-29 21:03:22,942 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 21:03:24,451 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 21:03:24,668 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?': object of type 'int' has no len()
+2026-11-29 21:03:24,668 - AIRAG - ERROR - inference - Error running inference pipeline: object of type 'int' has no len()
+2026-11-29 21:05:16,968 - AIRAG - INFO - inference - LLM Generator initialized
+2026-11-29 21:05:16,968 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-11-29 21:05:16,968 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 21:05:18,357 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 21:05:18,357 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 21:05:18,563 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?': object of type 'int' has no len()
+2026-11-29 21:05:18,563 - AIRAG - ERROR - inference - Error running inference pipeline: object of type 'int' has no len()
+2026-11-29 21:24:29,500 - AIRAG - INFO - inference - LLM Generator initialized
+2026-11-29 21:24:29,500 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-11-29 21:24:29,500 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 21:24:30,814 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 21:24:30,815 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 21:24:31,030 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?': list index out of range
+2026-11-29 21:24:31,030 - AIRAG - ERROR - inference - Error running inference pipeline: list index out of range
+2026-11-29 21:25:50,578 - AIRAG - INFO - inference - LLM Generator initialized
+2026-11-29 21:25:50,578 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-11-29 21:25:50,578 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 21:25:51,965 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 21:25:51,965 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 21:25:52,157 - AIRAG - INFO - retriever - Top score is 0.508256733417511
+2026-11-29 21:25:52,157 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
+2026-11-29 21:25:52,157 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 21:26:49,653 - AIRAG - INFO - inference - LLM Generator initialized
+2026-11-29 21:26:49,653 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-11-29 21:26:49,653 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 21:26:50,916 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 21:26:50,917 - AIRAG - INFO - retriever - Reranker is disabled
+2026-11-29 21:26:51,128 - AIRAG - INFO - retriever - Top score is 0.5082746744155884
+2026-11-29 21:26:51,128 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
+2026-11-29 21:26:51,128 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-11-29 21:27:20,053 - AIRAG - INFO - inference - LLM Generator initialized
+2026-11-29 21:27:20,053 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-11-29 21:27:20,053 - AIRAG - INFO - retriever - Retrieving results for query: 'I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?'
+2026-11-29 21:27:22,245 - AIRAG - INFO - retriever - Query is embedded
+2026-11-29 21:27:23,802 - AIRAG - INFO - reranker - Reranker is enabled
+2026-11-29 21:27:24,848 - AIRAG - INFO - reranker - length of encoder_results_chunk: 20
+2026-11-29 21:27:25,330 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-11-29 21:27:25,331 - AIRAG - INFO - prompts - Building generator prompt for query: I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?
+2026-11-29 21:27:25,331 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)

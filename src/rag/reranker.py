@@ -19,12 +19,12 @@ class CrossEncoderReranker(BaseReranker):
     def __init__(self, model_name: str):
         self.model = CrossEncoder(model_name)
 
-    def rerank(self, query, documents, top_k: int = 5) -> list[dict]:
+    def rerank(self, query, encoder_results_chunk, top_k: int = 5) -> list[dict]:
 
         logger.info("Reranker is enabled")
         self.model = CrossEncoder(settings.RERANKER_MODEL)
-
-        reranker_doc = [i["chunk"] for i in documents]
+        logger.info(f"length of encoder_results_chunk: {len(encoder_results_chunk)}")
+        reranker_doc = [i["chunk"] for i in encoder_results_chunk]
         reranker_scores = [self.model.predict((query, doc)) for doc in reranker_doc]
         reranker_results = [{"score": score, "chunk": doc} for score, doc in zip(reranker_scores, reranker_doc)]
         reranker_results.sort(key=lambda x: x['score'], reverse=True)

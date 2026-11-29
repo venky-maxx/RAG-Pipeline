@@ -15,7 +15,9 @@ class InferencePipeline:
         try:
             from rag.generator import LLMGenerator
             generator = LLMGenerator()
+            logger.info("LLM Generator initialized")
             from rag.retriever import DenseRetriever
+            logger.info("Dense Retriever initialized")
             retrieved_context = await DenseRetriever().retrieve(query, top_k=settings.TOP_K) 
             answer = await generator.generate_answer(query, retrieved_context)
             print(answer)
