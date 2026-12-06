@@ -16,21 +16,27 @@ class Settings(BaseSettings):
 
     FILES_PATH: str=""
     VECTOR_STORE_PATH: str=""
+    GOLDEN_SET: str=""
+    GOLDEN_SET_EVAL_RESULTS: str=""
+    THRESHOLD_DICT: str=""
+    EVAL_REPORT: str=""
 
     CHUNK_SIZE: int = 500
     CHUNK_OVERLAP: int = 100
     TOP_K: int =5
 
-
     LLM_SOURCE: str=""
-
-    EMBEDDING_MODEL_SOURCE: str=""
 
     OPENAI_API_KEY: str=""
     OPENAI_API_BASE_URL: str=""
     OPENAI_LLM_MODEL: str=""
-    OPENAI_EMBEDDING_MODEL: str=""
+    OPENAI_LLM_JUDGE_MODEL: str=""
     OPENAI_TEMPERATURE: float = 0.1
+    LLM_INPUT_COST_PER_1M_TOKENS: float = 0.0
+    LLM_OUTPUT_COST_PER_1M_TOKENS: float = 0.0
+    EMBEDDING_MODEL_SOURCE: str=""
+    EMBEDDING_COST_PER_1M_TOKENS: float = 0.0
+    OPENAI_EMBEDDING_MODEL: str=""
 
     OLLAMA_BASE_URL: str=""
     OLLAMA_EMBEDDING_MODEL: str=""

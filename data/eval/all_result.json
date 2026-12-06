@@ -1,0 +1,2200 @@
+{
+    "id": "g001",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 12.591885328292847,
+    "ideal_answer": "In the United States, medical insurance is provided through Blue Cross Blue Shield PPO.",
+    "generated_answer": "The company uses Blue Cross Blue Shield PPO for medical insurance in the United States.",
+    "question": "Which provider does the company use for medical insurance in the United States?",
+    "retrieved_context": [
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.5953768491744995,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ily medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for",
+            "score": 0.49355703592300415,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "r coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Vision Insurance\n\nVision insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37si",
+            "score": 0.4474353492259979,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "erminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\nEach pay period, you’ll see a payroll deduction for medical insurance:\n\n* Employee-only medical coverage: $96.05\n* Employee-partner medical coverage: $197.27\n* Employee-child(ren) medical coverage: $186.44\n* Employee-family medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through ",
+            "score": 0.43288686871528625,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatically on your final day of employment. Open enrollment is in November every year, and participants are auto-enrolled at that time.\n\n### Disability Insurance\n\n37signals provides MetLife Short Term and Long Term Disability policies to all US employees, at no cost to the employee. The Short Term policy may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calenda",
+            "score": 0.4295579195022583,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 669,
+    "output_tokens": 16,
+    "total_tokens": 685,
+    "embedding_cost": 2.8e-07,
+    "llm_cost": 0.00010995,
+    "total_cost_per_query": 0.00011023000000000001
+}
+{
+    "id": "g002",
+    "task_success": 0.9,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.805041313171387,
+    "ideal_answer": "The company pays 75% of the premium, and the employee pays the remaining 25%.",
+    "generated_answer": "The company covers 75% of the medical insurance premium.",
+    "question": "What percentage of the medical insurance premium does the company cover?",
+    "retrieved_context": [
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.5778248310089111,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at the amount 37signals pays per employee per month on the US employee group plan. You may be asked to provide documentation to support your request for reimbursement.\n\n### Life Insurance\n\n37signals offers a $400,000 life insurance/AD+D policy to all staff through MetLife. The company pays 100% of the premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatic",
+            "score": 0.5140283703804016,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ily medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for",
+            "score": 0.5090157985687256,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "erminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\nEach pay period, you’ll see a payroll deduction for medical insurance:\n\n* Employee-only medical coverage: $96.05\n* Employee-partner medical coverage: $197.27\n* Employee-child(ren) medical coverage: $186.44\n* Employee-family medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through ",
+            "score": 0.4690946340560913,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "our manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet insurance through Figo at a 10% discount. There are no set rates, and you can visit our portal on [Figo’s website](https://figopetinsurance.com) to get your quote and sign up. There’s no open enrollment period to sign up for pet insurance, and 37signals doesn't administer or contribute towards your policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employ",
+            "score": 0.44501644372940063,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 667,
+    "output_tokens": 12,
+    "total_tokens": 679,
+    "embedding_cost": 2.4000000000000003e-07,
+    "llm_cost": 0.00010724999999999999,
+    "total_cost_per_query": 0.00010748999999999999
+}
+{
+    "id": "g003",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.933051824569702,
+    "ideal_answer": "Dental insurance in the US is provided through MetLife.",
+    "generated_answer": "The provider for dental insurance in the US is MetLife.",
+    "question": "Who is the provider for dental insurance in the US?",
+    "retrieved_context": [
+        {
+            "chunk": "ily medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for",
+            "score": 0.5017716884613037,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.46887192130088806,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "r coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Vision Insurance\n\nVision insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37si",
+            "score": 0.43277379870414734,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "erminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\nEach pay period, you’ll see a payroll deduction for medical insurance:\n\n* Employee-only medical coverage: $96.05\n* Employee-partner medical coverage: $197.27\n* Employee-child(ren) medical coverage: $186.44\n* Employee-family medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through ",
+            "score": 0.3947053849697113,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatically on your final day of employment. Open enrollment is in November every year, and participants are auto-enrolled at that time.\n\n### Disability Insurance\n\n37signals provides MetLife Short Term and Long Term Disability policies to all US employees, at no cost to the employee. The Short Term policy may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calenda",
+            "score": 0.333779513835907,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 666,
+    "output_tokens": 12,
+    "total_tokens": 678,
+    "embedding_cost": 2.2e-07,
+    "llm_cost": 0.00010709999999999999,
+    "total_cost_per_query": 0.00010731999999999998
+}
+{
+    "id": "g004",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.034411430358887,
+    "ideal_answer": "The payroll deduction for employee-only medical coverage is $96.05 per pay period.",
+    "generated_answer": "The payroll deduction each pay period for employee-only medical coverage is $96.05.",
+    "question": "How much is the payroll deduction each pay period for employee-only medical coverage?",
+    "retrieved_context": [
+        {
+            "chunk": "erminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\nEach pay period, you’ll see a payroll deduction for medical insurance:\n\n* Employee-only medical coverage: $96.05\n* Employee-partner medical coverage: $197.27\n* Employee-child(ren) medical coverage: $186.44\n* Employee-family medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through ",
+            "score": 0.552854597568512,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ily medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for",
+            "score": 0.49674689769744873,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.48238012194633484,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at the amount 37signals pays per employee per month on the US employee group plan. You may be asked to provide documentation to support your request for reimbursement.\n\n### Life Insurance\n\n37signals offers a $400,000 life insurance/AD+D policy to all staff through MetLife. The company pays 100% of the premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatic",
+            "score": 0.457009494304657,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Health Insurance for Staff Outside the US\n\nIf you’re outside of the US and pay out of pocket for health insurance, you can request reimbursement for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at ",
+            "score": 0.40095338225364685,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 661,
+    "output_tokens": 17,
+    "total_tokens": 678,
+    "embedding_cost": 3e-07,
+    "llm_cost": 0.00010935,
+    "total_cost_per_query": 0.00010965
+}
+{
+    "id": "g005",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.388029336929321,
+    "ideal_answer": "The company offers a $400,000 life insurance and AD+D policy to all staff.",
+    "generated_answer": "The coverage amount for the life insurance policy offered to staff is $400,000.",
+    "question": "What is the coverage amount for the life insurance policy offered to staff?",
+    "retrieved_context": [
+        {
+            "chunk": "for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at the amount 37signals pays per employee per month on the US employee group plan. You may be asked to provide documentation to support your request for reimbursement.\n\n### Life Insurance\n\n37signals offers a $400,000 life insurance/AD+D policy to all staff through MetLife. The company pays 100% of the premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatic",
+            "score": 0.6018276214599609,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatically on your final day of employment. Open enrollment is in November every year, and participants are auto-enrolled at that time.\n\n### Disability Insurance\n\n37signals provides MetLife Short Term and Long Term Disability policies to all US employees, at no cost to the employee. The Short Term policy may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calenda",
+            "score": 0.49367913603782654,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Health Insurance for Staff Outside the US\n\nIf you’re outside of the US and pay out of pocket for health insurance, you can request reimbursement for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at ",
+            "score": 0.4754641056060791,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calendar-day waiting period for Short Term Disability. The Long Term policy may replace up to 60% of your salary, up to $12,000 per month. There's a 90 day waiting period for Long Term Disability.\n\nYou’re eligible for coverage on your first day of employment, and the policies will terminate on your final day of employment.\n\nMore information about the policies and filing claims can be found [in Basecamp](",
+            "score": 0.4731453061103821,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.4698885977268219,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 670,
+    "output_tokens": 17,
+    "total_tokens": 687,
+    "embedding_cost": 2.8e-07,
+    "llm_cost": 0.0001107,
+    "total_cost_per_query": 0.00011098
+}
+{
+    "id": "g006",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.957258701324463,
+    "ideal_answer": "The retirement plan for US employees is managed by Vanguard.",
+    "generated_answer": "The retirement plan for US employees is managed by Vanguard.",
+    "question": "Which financial institution manages the retirement plan for US employees?",
+    "retrieved_context": [
+        {
+            "chunk": "ay of employment.\n\nMore information about the policies and filing claims can be found [in Basecamp](https://3.basecamp.com/2914079/buckets/28168307/vaults/6902906404).\n\n## Retirement Plan\n\nOur retirement plan for US employees is with Vanguard. 37signals matches 100% of what you contribute, up to 6% of your salary. You are eligible to enroll in the 401K plan with your first paycheck.\n\nIf you’re outside the US, 37signals will match what you contribute to a retirement account in your home country, ",
+            "score": 0.49838265776634216,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "side the US, 37signals will match what you contribute to a retirement account in your home country, up to 6% of your salary. In these cases, 37signals will pay you directly via your monthly invoice. It’s up to you to invest that payment and maintain administration of the retirement account and its taxes. You may be asked to provide documentation to support your request for a match.\n\n## Flexible Spending Account (FSA)\n\nThe FSA is an account where you can set aside pre-tax money for out-of-pocket ",
+            "score": 0.4543095827102661,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.38482290506362915,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "r coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Vision Insurance\n\nVision insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37si",
+            "score": 0.35586103796958923,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatically on your final day of employment. Open enrollment is in November every year, and participants are auto-enrolled at that time.\n\n### Disability Insurance\n\n37signals provides MetLife Short Term and Long Term Disability policies to all US employees, at no cost to the employee. The Short Term policy may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calenda",
+            "score": 0.3556230664253235,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 678,
+    "output_tokens": 11,
+    "total_tokens": 689,
+    "embedding_cost": 2.2e-07,
+    "llm_cost": 0.00010829999999999999,
+    "total_cost_per_query": 0.00010851999999999998
+}
+{
+    "id": "g007",
+    "task_success": 0.9,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.29468560218811,
+    "ideal_answer": "The company will match 100% of your contributions up to a maximum of 6% of your salary.",
+    "generated_answer": "The maximum percentage of an employee's salary that the company will match for retirement contributions is 6%.",
+    "question": "What is the maximum percentage of an employee's salary that the company will match for retirement contributions?",
+    "retrieved_context": [
+        {
+            "chunk": "side the US, 37signals will match what you contribute to a retirement account in your home country, up to 6% of your salary. In these cases, 37signals will pay you directly via your monthly invoice. It’s up to you to invest that payment and maintain administration of the retirement account and its taxes. You may be asked to provide documentation to support your request for a match.\n\n## Flexible Spending Account (FSA)\n\nThe FSA is an account where you can set aside pre-tax money for out-of-pocket ",
+            "score": 0.5251757502555847,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ay of employment.\n\nMore information about the policies and filing claims can be found [in Basecamp](https://3.basecamp.com/2914079/buckets/28168307/vaults/6902906404).\n\n## Retirement Plan\n\nOur retirement plan for US employees is with Vanguard. 37signals matches 100% of what you contribute, up to 6% of your salary. You are eligible to enroll in the 401K plan with your first paycheck.\n\nIf you’re outside the US, 37signals will match what you contribute to a retirement account in your home country, ",
+            "score": 0.473598837852478,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at the amount 37signals pays per employee per month on the US employee group plan. You may be asked to provide documentation to support your request for reimbursement.\n\n### Life Insurance\n\n37signals offers a $400,000 life insurance/AD+D policy to all staff through MetLife. The company pays 100% of the premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatic",
+            "score": 0.40775543451309204,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "our manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet insurance through Figo at a 10% discount. There are no set rates, and you can visit our portal on [Figo’s website](https://figopetinsurance.com) to get your quote and sign up. There’s no open enrollment period to sign up for pet insurance, and 37signals doesn't administer or contribute towards your policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employ",
+            "score": 0.3842400908470154,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employees, which is distributed in shares based on tenure. Profits are distributed after the books are closed on the previous fiscal year, usually around March (e.g. 2025 profits distributed in March 2026).\n\nYou’re eligible to participate in profit sharing after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary at 37signals, and you’ll max out your ",
+            "score": 0.37393301725387573,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 687,
+    "output_tokens": 20,
+    "total_tokens": 707,
+    "embedding_cost": 3.8e-07,
+    "llm_cost": 0.00011505,
+    "total_cost_per_query": 0.00011543000000000001
+}
+{
+    "id": "g008",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 5.149397134780884,
+    "ideal_answer": "The maximum for the dependent care plan is $7,500 per year, or $3,750 per year if split with a partner.",
+    "generated_answer": "The maximum annual contribution allowed for a dependent care Flexible Spending Account is $7,500 per year, or $3,750 per year if you split this with a partner.",
+    "question": "What is the maximum annual contribution allowed for a dependent care Flexible Spending Account?",
+    "retrieved_context": [
+        {
+            "chunk": "ending Account (FSA)\n\nThe FSA is an account where you can set aside pre-tax money for out-of-pocket medical expenses, such as prescriptions, over-the-counter medicine, vision care, etc. You have to decide up front how much money you want to put in the account, and the max is $3,300/year per person in your household. There is a separate type of FSA for dependent care, and the max for that plan is $7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Op",
+            "score": 0.6042972803115845,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Open enrollment is in December every year, with new coverage beginning January 1. Both FSAs are through FLEX, and detail can be found [in Basecamp](https://app.3.basecamp.com/2914079/buckets/28168307/vaults/7783033318).\n\n## Paid Time Off\n\n37signals offers 20 days of vacation and personal days plus [11 local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. W",
+            "score": 0.4307197034358978,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "side the US, 37signals will match what you contribute to a retirement account in your home country, up to 6% of your salary. In these cases, 37signals will pay you directly via your monthly invoice. It’s up to you to invest that payment and maintain administration of the retirement account and its taxes. You may be asked to provide documentation to support your request for a match.\n\n## Flexible Spending Account (FSA)\n\nThe FSA is an account where you can set aside pre-tax money for out-of-pocket ",
+            "score": 0.38716790080070496,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "-own-serious-health-condition) to manage your own serious health condition, up to 20 weeks per benefit year.\n* [Paid Family Leave for Family Care](https://www.mass.gov/info-details/pfml-about-family-leave-to-care-for-a-family-member) to care for a loved one with a serious health condition, up to 12 weeks per benefit year.\n* [Paid Family Leave for Bonding](https://www.mass.gov/info-details/pfml-about-family-leave-to-bond-with-a-child) with a child during the first 12 months after the child’s birt",
+            "score": 0.3851933479309082,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ty/), which may be comprised of two programs: Temporary Disability for expectant mothers when they need to stop working before and after giving birth; and Family Leave Insurance for newborn bonding. Together, these programs may provide up to 24 weeks of monetary benefits; job protection may be available under other laws.\n* [Family Leave Insurance](https://www.nj.gov/labor/myleavebenefits/worker/fli/index.shtml?open=caregiver) to care for a loved one, bond with a new child, or cope with domestic ",
+            "score": 0.3433123528957367,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 730,
+    "output_tokens": 35,
+    "total_tokens": 765,
+    "embedding_cost": 3e-07,
+    "llm_cost": 0.0001305,
+    "total_cost_per_query": 0.0001308
+}
+{
+    "id": "g009",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.93680739402771,
+    "ideal_answer": "Employees receive 20 days of vacation and personal days every year.",
+    "generated_answer": "Employees receive 20 days of vacation and personal days each year.",
+    "question": "How many days of vacation and personal time do employees receive each year?",
+    "retrieved_context": [
+        {
+            "chunk": " local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. We ask that you [track your time off](https://3.basecamp.com/2914079/projects/14971171). Your vacation time is prorated based on your start date during your first year at 37signals. Your vacation time rolls over year to year with a maximum bank of 27 days at any time. If you are terminated or resign from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unu",
+            "score": 0.5997578501701355,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Open enrollment is in December every year, with new coverage beginning January 1. Both FSAs are through FLEX, and detail can be found [in Basecamp](https://app.3.basecamp.com/2914079/buckets/28168307/vaults/7783033318).\n\n## Paid Time Off\n\n37signals offers 20 days of vacation and personal days plus [11 local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. W",
+            "score": 0.5575994849205017,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.5451211929321289,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.5388324856758118,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ay occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any additional days off count as vacation days.\n\n### Scheduling Time Off\n\n37signals doesn’t have a formal time off request process. It’s your responsibility to work with your manager and team to ensure coverage and manage your scheduled workload. The sooner you can inform your manager and team of your planned absence, the better, especially longer absences like sabbatical or long vacations. If your team ",
+            "score": 0.5195256471633911,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 705,
+    "output_tokens": 13,
+    "total_tokens": 718,
+    "embedding_cost": 2.8e-07,
+    "llm_cost": 0.00011355,
+    "total_cost_per_query": 0.00011383
+}
+{
+    "id": "g010",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.9297282695770264,
+    "ideal_answer": "The company observes 11 local holidays every year.",
+    "generated_answer": "The company observes 11 local holidays annually.",
+    "question": "How many local holidays does the company observe annually?",
+    "retrieved_context": [
+        {
+            "chunk": " local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. We ask that you [track your time off](https://3.basecamp.com/2914079/projects/14971171). Your vacation time is prorated based on your start date during your first year at 37signals. Your vacation time rolls over year to year with a maximum bank of 27 days at any time. If you are terminated or resign from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unu",
+            "score": 0.5448822975158691,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Open enrollment is in December every year, with new coverage beginning January 1. Both FSAs are through FLEX, and detail can be found [in Basecamp](https://app.3.basecamp.com/2914079/buckets/28168307/vaults/7783033318).\n\n## Paid Time Off\n\n37signals offers 20 days of vacation and personal days plus [11 local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. W",
+            "score": 0.4437534511089325,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "may result in disciplinary measures. If you have a medical condition that you know will take you away from work regularly, please work with your People Ops team and your manager.\n\n### Summer Hours\n\nWe work 4-day work weeks from May 1 through August 31 every year. An employee who has just been hired may have to complete a training program, designated by their team lead, to be eligible. When a holiday occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any add",
+            "score": 0.4237448573112488,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.3961518704891205,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ay occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any additional days off count as vacation days.\n\n### Scheduling Time Off\n\n37signals doesn’t have a formal time off request process. It’s your responsibility to work with your manager and team to ensure coverage and manage your scheduled workload. The sooner you can inform your manager and team of your planned absence, the better, especially longer absences like sabbatical or long vacations. If your team ",
+            "score": 0.39526093006134033,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 712,
+    "output_tokens": 9,
+    "total_tokens": 721,
+    "embedding_cost": 2e-07,
+    "llm_cost": 0.00011219999999999999,
+    "total_cost_per_query": 0.0001124
+}
+{
+    "id": "g011",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.377970218658447,
+    "ideal_answer": "An employee can have a maximum bank of 27 vacation days at any time.",
+    "generated_answer": "The maximum number of vacation days an employee can have in their bank at any given time is 27 days.",
+    "question": "What is the maximum number of vacation days an employee can have in their bank at any given time?",
+    "retrieved_context": [
+        {
+            "chunk": " local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. We ask that you [track your time off](https://3.basecamp.com/2914079/projects/14971171). Your vacation time is prorated based on your start date during your first year at 37signals. Your vacation time rolls over year to year with a maximum bank of 27 days at any time. If you are terminated or resign from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unu",
+            "score": 0.5569709539413452,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.5171312093734741,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ay occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any additional days off count as vacation days.\n\n### Scheduling Time Off\n\n37signals doesn’t have a formal time off request process. It’s your responsibility to work with your manager and team to ensure coverage and manage your scheduled workload. The sooner you can inform your manager and team of your planned absence, the better, especially longer absences like sabbatical or long vacations. If your team ",
+            "score": 0.44616225361824036,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Open enrollment is in December every year, with new coverage beginning January 1. Both FSAs are through FLEX, and detail can be found [in Basecamp](https://app.3.basecamp.com/2914079/buckets/28168307/vaults/7783033318).\n\n## Paid Time Off\n\n37signals offers 20 days of vacation and personal days plus [11 local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. W",
+            "score": 0.4422399401664734,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.44075971841812134,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 711,
+    "output_tokens": 22,
+    "total_tokens": 733,
+    "embedding_cost": 4e-07,
+    "llm_cost": 0.00011984999999999999,
+    "total_cost_per_query": 0.00012024999999999998
+}
+{
+    "id": "g012",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.086815118789673,
+    "ideal_answer": "No, the company does not offer a bank of sick days, nor do they ask employees to track them.",
+    "generated_answer": "No, the company does not offer a bank of sick days, nor do they ask employees to track their sick days.",
+    "question": "Does the company offer a specific number of sick days that employees need to track?",
+    "retrieved_context": [
+        {
+            "chunk": " they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37signals will pay you the monetary equivalent of those unused days only if your unused sabbatical was earned within the previous 12 months.\n\n### Paid Sick Time\n\nWe don’t offer a bank of sick days, nor do we ask you to track your sick days. When you’re sick, please notify your manager as soon as you know you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness o",
+            "score": 0.6027847528457642,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness or injury for more than 7 consecutive work days, you may be required to file a short-term disability claim.\n\n37signals does not pay out for unused sick time upon resignation or termination.\n\nYour manager will check in with you if you’re taking frequent unplanned sick days. Excessive use of sick time may result in disciplinary measures. If you have a medical condition that you know will take you awa",
+            "score": 0.5424255728721619,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. We ask that you [track your time off](https://3.basecamp.com/2914079/projects/14971171). Your vacation time is prorated based on your start date during your first year at 37signals. Your vacation time rolls over year to year with a maximum bank of 27 days at any time. If you are terminated or resign from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unu",
+            "score": 0.5179729461669922,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.47663378715515137,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ay occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any additional days off count as vacation days.\n\n### Scheduling Time Off\n\n37signals doesn’t have a formal time off request process. It’s your responsibility to work with your manager and team to ensure coverage and manage your scheduled workload. The sooner you can inform your manager and team of your planned absence, the better, especially longer absences like sabbatical or long vacations. If your team ",
+            "score": 0.4673548936843872,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 698,
+    "output_tokens": 24,
+    "total_tokens": 722,
+    "embedding_cost": 3.2e-07,
+    "llm_cost": 0.0001191,
+    "total_cost_per_query": 0.00011941999999999999
+}
+{
+    "id": "g013",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.142768144607544,
+    "ideal_answer": "Employees are eligible to take a 6-week paid sabbatical.",
+    "generated_answer": "Employees may take a 6-week paid sabbatical every three years.",
+    "question": "How long is the paid sabbatical offered to employees?",
+    "retrieved_context": [
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.630074679851532,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37signals will pay you the monetary equivalent of those unused days only if your unused sabbatical was earned within the previous 12 months.\n\n### Paid Sick Time\n\nWe don’t offer a bank of sick days, nor do we ask you to track your sick days. When you’re sick, please notify your manager as soon as you know you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness o",
+            "score": 0.6172813773155212,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ned absence, the better, especially longer absences like sabbatical or long vacations. If your team has a defined process for scheduling time off, please follow that first.\n\n## Family Leave\n\nIf you become the primary caregiver of a child, you can take up to 16 weeks leave at 100% pay. If you become the secondary caregiver of a new child, you can take up to 6 weeks leave at 100% pay. You may choose to take an additional unpaid leave as the primary or secondary caregiver. All parental leave must b",
+            "score": 0.5768181681632996,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ble for a severance package. In most cases, if you've been with the company for less than 1 year, you'll be offered a lump sum payment equivalent to 4 weeks pay. If you've been with the company for over 1 year, you'll be offered an additional 2 weeks pay for every year of employment, with a maximum of 4 months of severance pay.\n\nThe package will also include health insurance for you and your dependents if you’ve been on our policies for the same time periods, compensation for unused vacation tim",
+            "score": 0.5330999493598938,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Open enrollment is in December every year, with new coverage beginning January 1. Both FSAs are through FLEX, and detail can be found [in Basecamp](https://app.3.basecamp.com/2914079/buckets/28168307/vaults/7783033318).\n\n## Paid Time Off\n\n37signals offers 20 days of vacation and personal days plus [11 local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. W",
+            "score": 0.5301056504249573,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 721,
+    "output_tokens": 15,
+    "total_tokens": 736,
+    "embedding_cost": 2.4000000000000003e-07,
+    "llm_cost": 0.00011715,
+    "total_cost_per_query": 0.00011739
+}
+{
+    "id": "g014",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.0543742179870605,
+    "ideal_answer": "Employees can take a paid sabbatical every three years.",
+    "generated_answer": "An employee earns the right to take a paid sabbatical every three years.",
+    "question": "How often does an employee earn the right to take a paid sabbatical?",
+    "retrieved_context": [
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.6298002600669861,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ned absence, the better, especially longer absences like sabbatical or long vacations. If your team has a defined process for scheduling time off, please follow that first.\n\n## Family Leave\n\nIf you become the primary caregiver of a child, you can take up to 16 weeks leave at 100% pay. If you become the secondary caregiver of a new child, you can take up to 6 weeks leave at 100% pay. You may choose to take an additional unpaid leave as the primary or secondary caregiver. All parental leave must b",
+            "score": 0.603224515914917,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37signals will pay you the monetary equivalent of those unused days only if your unused sabbatical was earned within the previous 12 months.\n\n### Paid Sick Time\n\nWe don’t offer a bank of sick days, nor do we ask you to track your sick days. When you’re sick, please notify your manager as soon as you know you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness o",
+            "score": 0.5937332510948181,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. We ask that you [track your time off](https://3.basecamp.com/2914079/projects/14971171). Your vacation time is prorated based on your start date during your first year at 37signals. Your vacation time rolls over year to year with a maximum bank of 27 days at any time. If you are terminated or resign from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unu",
+            "score": 0.5367969274520874,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.5194839835166931,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 700,
+    "output_tokens": 16,
+    "total_tokens": 716,
+    "embedding_cost": 3.2e-07,
+    "llm_cost": 0.0001146,
+    "total_cost_per_query": 0.00011491999999999999
+}
+{
+    "id": "g015",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.281143665313721,
+    "ideal_answer": "A primary caregiver can take up to 16 weeks of leave at 100% pay.",
+    "generated_answer": "An employee can take up to 16 weeks of fully paid leave if they become the primary caregiver of a new child.",
+    "question": "How many weeks of fully paid leave can an employee take if they become the primary caregiver of a new child?",
+    "retrieved_context": [
+        {
+            "chunk": "ned absence, the better, especially longer absences like sabbatical or long vacations. If your team has a defined process for scheduling time off, please follow that first.\n\n## Family Leave\n\nIf you become the primary caregiver of a child, you can take up to 16 weeks leave at 100% pay. If you become the secondary caregiver of a new child, you can take up to 6 weeks leave at 100% pay. You may choose to take an additional unpaid leave as the primary or secondary caregiver. All parental leave must b",
+            "score": 0.6879503130912781,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " to take an additional unpaid leave as the primary or secondary caregiver. All parental leave must be taken within the first year of the child’s birth or placement.\n\nSome states offer additional [benefits](https://github.com/basecamp/handbook/blob/master/stateFMLA.md) to their residents.\n\n## Bereavement Leave\n\nWhen you lose a loved one, you can take paid time off from work for bereavement, making arrangements, settling family affairs, and attending the funeral or memorial service. Let your manag",
+            "score": 0.6564865708351135,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ing for and bonding with a child](https://paidleave.oregon.gov/employees/applying-for-family-leave.html) within the first year of the birth of a new baby or the placement of an adopted or foster child, up to 14 weeks. Paid Leave Oregon provides job protection and monetary benefits.\n* [Paid Family Leave for Family Care](https://paidleave.oregon.gov/employees/applying-for-family-leave.html) to care for a seriously ill or injured family member, up to 12 weeks. Paid Leave Oregon provides job protect",
+            "score": 0.6038689613342285,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "-own-serious-health-condition) to manage your own serious health condition, up to 20 weeks per benefit year.\n* [Paid Family Leave for Family Care](https://www.mass.gov/info-details/pfml-about-family-leave-to-care-for-a-family-member) to care for a loved one with a serious health condition, up to 12 weeks per benefit year.\n* [Paid Family Leave for Bonding](https://www.mass.gov/info-details/pfml-about-family-leave-to-bond-with-a-child) with a child during the first 12 months after the child’s birt",
+            "score": 0.6038244962692261,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ut-family-leave-to-bond-with-a-child) with a child during the first 12 months after the child’s birth, adoption, or foster care placement, up to 12 weeks.\n* [Paid Family Leave for Family Members of Covered Service Personnel](https://www.mass.gov/info-details/pfml-about-leave-for-family-members-of-covered-military-personnel) to manage needs that take place immediately after a family member who is covered service personnel is deployed or about to be deployed on active duty, up to 12 weeks per bene",
+            "score": 0.5869499444961548,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 705,
+    "output_tokens": 24,
+    "total_tokens": 729,
+    "embedding_cost": 4.4e-07,
+    "llm_cost": 0.00012014999999999999,
+    "total_cost_per_query": 0.00012059
+}
+{
+    "id": "g016",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.2956321239471436,
+    "ideal_answer": "You can take ten days of bereavement leave for the death of an immediate family member.",
+    "generated_answer": "You can take ten days of bereavement leave for the death of an immediate family member.",
+    "question": "How many days of bereavement leave are provided for the death of an immediate family member?",
+    "retrieved_context": [
+        {
+            "chunk": "arrangements, settling family affairs, and attending the funeral or memorial service. Let your manager know your plans as soon as you can so they can arrange for your absence.\n\nYou can take ten days of bereavement leave for the death of an immediate family member, and three days leave for the death of an extended family member. If you know you’ll be away from work for much longer, please talk to your manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet",
+            "score": 0.6816784143447876,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " to take an additional unpaid leave as the primary or secondary caregiver. All parental leave must be taken within the first year of the child’s birth or placement.\n\nSome states offer additional [benefits](https://github.com/basecamp/handbook/blob/master/stateFMLA.md) to their residents.\n\n## Bereavement Leave\n\nWhen you lose a loved one, you can take paid time off from work for bereavement, making arrangements, settling family affairs, and attending the funeral or memorial service. Let your manag",
+            "score": 0.5710058212280273,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ut-family-leave-to-bond-with-a-child) with a child during the first 12 months after the child’s birth, adoption, or foster care placement, up to 12 weeks.\n* [Paid Family Leave for Family Members of Covered Service Personnel](https://www.mass.gov/info-details/pfml-about-leave-for-family-members-of-covered-military-personnel) to manage needs that take place immediately after a family member who is covered service personnel is deployed or about to be deployed on active duty, up to 12 weeks per bene",
+            "score": 0.5136830806732178,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "overed service personnel is deployed or about to be deployed on active duty, up to 12 weeks per benefit year, *or* to care for a family member who is service personnel with a serious health condition, up to 26 weeks per benefit year.\n\n## New Jersey Medical and Family Leave\n* Residents of New Jersey may be eligible for continuous or intermittent leave to care for themselves, a child, or other family member.\n* [Temporary Disability Insurance](https://www.nj.gov/labor/myleavebenefits/worker/tdi/) t",
+            "score": 0.5096740126609802,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " Family Leave for Family Care](https://famli.colorado.gov/individuals-and-families/medical-leave-to-care-for-a-family-member) to care for a seriously ill or injured family member, up to 12 weeks.\n* [Paid Family Leave for Self](https://famli.colorado.gov/individuals-and-families/medical-leave-to-care-for-yourself) to manage your own serious health condition, up to 12 weeks.\n* [Paid Family Leave for Military Families](https://famli.colorado.gov/individuals-and-families/military-family-members-exig",
+            "score": 0.5060995817184448,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 695,
+    "output_tokens": 19,
+    "total_tokens": 714,
+    "embedding_cost": 3.8e-07,
+    "llm_cost": 0.00011564999999999999,
+    "total_cost_per_query": 0.00011603
+}
+{
+    "id": "g017",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.006173133850098,
+    "ideal_answer": "The company shares 10% of its annual company profits with employees.",
+    "generated_answer": "37signals shares 10% of its annual company profits with employees.",
+    "question": "What percentage of annual company profits is shared with employees?",
+    "retrieved_context": [
+        {
+            "chunk": " policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employees, which is distributed in shares based on tenure. Profits are distributed after the books are closed on the previous fiscal year, usually around March (e.g. 2025 profits distributed in March 2026).\n\nYou’re eligible to participate in profit sharing after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary at 37signals, and you’ll max out your ",
+            "score": 0.6140429377555847,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees are eligible for shares in the liquidity pool after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary, and you max out your shares after 10 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January.\n\nThis Program does not have any set expiration date, but the company reserves the r",
+            "score": 0.5001177191734314,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "our manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet insurance through Figo at a 10% discount. There are no set rates, and you can visit our portal on [Figo’s website](https://figopetinsurance.com) to get your quote and sign up. There’s no open enrollment period to sign up for pet insurance, and 37signals doesn't administer or contribute towards your policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employ",
+            "score": 0.4896640181541443,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "rom this program as not something to be counted upon, not something to be budgeted with, but as a true bonus. Year to year, profits and therefore the amount we’re able to share with employees may swing wildly or not be paid out at all.\n\nThis Program does not have any set expiration date, but the company reserves the right to amend it or cancel it at any time. You forfeit your shares in the profit sharing program if you resign or are terminated from 37signals before the distribution date.\n\n## Emp",
+            "score": 0.47056934237480164,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ccrue one share per month starting on your second anniversary at 37signals, and you’ll max out your shares at 6 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January. When you celebrate your 10th anniversary with the company, you receive an additional 10 bonus shares for the occasion. \n\nWe ask that you think of any compensation from this program as not something to be counted upon, not something to be budgeted with, but as a tr",
+            "score": 0.4619119465351105,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 659,
+    "output_tokens": 14,
+    "total_tokens": 673,
+    "embedding_cost": 2.2e-07,
+    "llm_cost": 0.00010724999999999999,
+    "total_cost_per_query": 0.00010746999999999999
+}
+{
+    "id": "g018",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.998032569885254,
+    "ideal_answer": "Profits are usually distributed around March.",
+    "generated_answer": "Profit-sharing distributions are typically paid out in March, after the books are closed on the previous fiscal year.",
+    "question": "During which month are profit-sharing distributions typically paid out?",
+    "retrieved_context": [
+        {
+            "chunk": " policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employees, which is distributed in shares based on tenure. Profits are distributed after the books are closed on the previous fiscal year, usually around March (e.g. 2025 profits distributed in March 2026).\n\nYou’re eligible to participate in profit sharing after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary at 37signals, and you’ll max out your ",
+            "score": 0.5514283180236816,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "rom this program as not something to be counted upon, not something to be budgeted with, but as a true bonus. Year to year, profits and therefore the amount we’re able to share with employees may swing wildly or not be paid out at all.\n\nThis Program does not have any set expiration date, but the company reserves the right to amend it or cancel it at any time. You forfeit your shares in the profit sharing program if you resign or are terminated from 37signals before the distribution date.\n\n## Emp",
+            "score": 0.48854202032089233,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees are eligible for shares in the liquidity pool after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary, and you max out your shares after 10 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January.\n\nThis Program does not have any set expiration date, but the company reserves the r",
+            "score": 0.47094401717185974,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ccrue one share per month starting on your second anniversary at 37signals, and you’ll max out your shares at 6 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January. When you celebrate your 10th anniversary with the company, you receive an additional 10 bonus shares for the occasion. \n\nWe ask that you think of any compensation from this program as not something to be counted upon, not something to be budgeted with, but as a tr",
+            "score": 0.429999977350235,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "our manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet insurance through Figo at a 10% discount. There are no set rates, and you can visit our portal on [Figo’s website](https://figopetinsurance.com) to get your quote and sign up. There’s no open enrollment period to sign up for pet insurance, and 37signals doesn't administer or contribute towards your policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employ",
+            "score": 0.4073422849178314,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 659,
+    "output_tokens": 21,
+    "total_tokens": 680,
+    "embedding_cost": 2.2e-07,
+    "llm_cost": 0.00011144999999999998,
+    "total_cost_per_query": 0.00011166999999999998
+}
+{
+    "id": "g019",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.28806209564209,
+    "ideal_answer": "You can expense up to $3,000 for your home office set-up during your first year.",
+    "generated_answer": "An employee can expense up to $3,000 on a new desk, desk chair, computer accessories, or other office furniture during their first year.",
+    "question": "How much can an employee expense for a new desk and office furniture during their first year?",
+    "retrieved_context": [
+        {
+            "chunk": "nsidering the demands of your role. You can upgrade your computer at any time – when yours breaks, gets too old, or if a more efficient model is released and replacing your machine would benefit your work. Please get approval from Finance before purchasing a new computer.\n\n## Home Office Set-up\n\nDuring your first year at 37signals, you can expense up to $3,000 on a new desk, new desk chair, computer accessories, or other office furniture.\n\nWhen your office furniture needs to be replaced, you can",
+            "score": 0.6314436197280884,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "er accessories, or other office furniture.\n\nWhen your office furniture needs to be replaced, you can do so with approval from People Ops.\n\n## Coworking Space Stipend\n\nYou can expense up to $200/month towards renting coworking space in your city. Please make sure you’re using a true coworking space that’s meant solely for working, not a club or social space like Soho House.\n\nEveryone at 37signals has a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. Yo",
+            "score": 0.5753026008605957,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "y a 37signals Visa card that you can use for work expenses like the benefits described above, software, computer equipment, meet-up travel, or office supplies. Check with your manager or your People Ops team if you have any doubts about whether or not a purchase qualifies as a work expense.\n\nWe use an expense management platform called [Airbase](https://www.airbase.com/). You’re responsible for the monthly categorizing of your expenses and uploading receipts for purchases over $75. Full instruct",
+            "score": 0.38493701815605164,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "as a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. You can use Deskpass to find co-working spaces near you, and your $200/month benefit is pre-fixed in your account. You’re not required to use Deskpass to use your co-working space benefit. Your Deskpass budget is capped at $200/mo, but none of that gets paid out unless you book a desk.\n\n## Personal 37signals Accounts\n\nAll employees can have a free personal Basecamp account and a free personal HEY ac",
+            "score": 0.3823515474796295,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "oworkers, all while working remotely. Your teammates, your manager, your 37signals buddy, your Ops buddy, and our People team are all here to help as you navigate your first few days and weeks.\n\n## Your First Few Days\n\nBefore you start, the People team will order you a new computer with the specs you request and any accessories you need like an external keyboard, mouse, or display. Get what you need, while keeping in mind the demands of your work when choosing specs. Everyone working on ops, SIP",
+            "score": 0.3804183900356293,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 681,
+    "output_tokens": 30,
+    "total_tokens": 711,
+    "embedding_cost": 3.6e-07,
+    "llm_cost": 0.00012014999999999999,
+    "total_cost_per_query": 0.00012051
+}
+{
+    "id": "g020",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.07338547706604,
+    "ideal_answer": "Employees can expense up to $200 a month towards renting a coworking space.",
+    "generated_answer": "The maximum monthly stipend allowed for renting a coworking space is $200.",
+    "question": "What is the maximum monthly stipend allowed for renting a coworking space?",
+    "retrieved_context": [
+        {
+            "chunk": "er accessories, or other office furniture.\n\nWhen your office furniture needs to be replaced, you can do so with approval from People Ops.\n\n## Coworking Space Stipend\n\nYou can expense up to $200/month towards renting coworking space in your city. Please make sure you’re using a true coworking space that’s meant solely for working, not a club or social space like Soho House.\n\nEveryone at 37signals has a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. Yo",
+            "score": 0.5854597687721252,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "as a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. You can use Deskpass to find co-working spaces near you, and your $200/month benefit is pre-fixed in your account. You’re not required to use Deskpass to use your co-working space benefit. Your Deskpass budget is capped at $200/mo, but none of that gets paid out unless you book a desk.\n\n## Personal 37signals Accounts\n\nAll employees can have a free personal Basecamp account and a free personal HEY ac",
+            "score": 0.46647945046424866,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "7,500/year or $3,750/year if you split this with a partner. This is an entirely optional program. Open enrollment is in December every year, with new coverage beginning January 1. Both FSAs are through FLEX, and detail can be found [in Basecamp](https://app.3.basecamp.com/2914079/buckets/28168307/vaults/7783033318).\n\n## Paid Time Off\n\n37signals offers 20 days of vacation and personal days plus [11 local holidays](https://3.basecamp.com/2914079/buckets/28168307/documents/5061131347) every year. W",
+            "score": 0.37105655670166016,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at the amount 37signals pays per employee per month on the US employee group plan. You may be asked to provide documentation to support your request for reimbursement.\n\n### Life Insurance\n\n37signals offers a $400,000 life insurance/AD+D policy to all staff through MetLife. The company pays 100% of the premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatic",
+            "score": 0.34934696555137634,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ttps://m.signalvnoise.com/minimum-pay-at-basecamp-is-now-70000/) (floor adjusted for inflation since publishing).\n\nThe Radford data is reviewed once per year at the end of November. If it’s warranted, that is if the market rates in the top 10% have gone up, we’ll increase pay on January 1st to follow suit. We don’t decrease pay, even if the market rates may have dropped. If that happens, we’ll hold them steady until they come up again.\n\nEveryone in the same role at the same level is paid the sam",
+            "score": 0.3419833779335022,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 720,
+    "output_tokens": 15,
+    "total_tokens": 735,
+    "embedding_cost": 3e-07,
+    "llm_cost": 0.000117,
+    "total_cost_per_query": 0.00011729999999999999
+}
+{
+    "id": "g021",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.232353448867798,
+    "ideal_answer": "The company provides a subscription to Deskpass.",
+    "generated_answer": "The co-working desk reservation service that everyone gets a subscription to is Deskpass.",
+    "question": "What is the name of the co-working desk reservation service that everyone gets a subscription to?",
+    "retrieved_context": [
+        {
+            "chunk": "as a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. You can use Deskpass to find co-working spaces near you, and your $200/month benefit is pre-fixed in your account. You’re not required to use Deskpass to use your co-working space benefit. Your Deskpass budget is capped at $200/mo, but none of that gets paid out unless you book a desk.\n\n## Personal 37signals Accounts\n\nAll employees can have a free personal Basecamp account and a free personal HEY ac",
+            "score": 0.661859393119812,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "er accessories, or other office furniture.\n\nWhen your office furniture needs to be replaced, you can do so with approval from People Ops.\n\n## Coworking Space Stipend\n\nYou can expense up to $200/month towards renting coworking space in your city. Please make sure you’re using a true coworking space that’s meant solely for working, not a club or social space like Soho House.\n\nEveryone at 37signals has a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. Yo",
+            "score": 0.6053534150123596,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "y a 37signals Visa card that you can use for work expenses like the benefits described above, software, computer equipment, meet-up travel, or office supplies. Check with your manager or your People Ops team if you have any doubts about whether or not a purchase qualifies as a work expense.\n\nWe use an expense management platform called [Airbase](https://www.airbase.com/). You’re responsible for the monthly categorizing of your expenses and uploading receipts for purchases over $75. Full instruct",
+            "score": 0.39663076400756836,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ng work devices\n\nEveryone receives a new Mac [when they join 37signals](https://github.com/basecamp/handbook/blob/f094e5f8b778515d363d84c9ae139cc006b66f3b/getting-started.md#your-first-few-days). We centrally manage and secure these devices with [Kandji](https://kandji.io/) which reduces our exposure to security incidents. Kandji applies a standard configuration to every device (e.g. enable disk encryption, firewall, password rules), it installs essential apps (e.g. EncryptMe), and it will ensur",
+            "score": 0.3839850425720215,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "signals Accounts\n\nAll employees can have a free personal Basecamp account and a free personal HEY account. We'll comp your existing accounts during your on-boarding process when you join the company. If you decide to sign up for either account later, you can comp the accounts in Queenbee so you won't be charged. Ping Andrea or Support if you need help with that.\n\n## Expense Account\n\nAll staff carry a 37signals Visa card that you can use for work expenses like the benefits described above, softwa",
+            "score": 0.38143160939216614,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 699,
+    "output_tokens": 16,
+    "total_tokens": 715,
+    "embedding_cost": 3.6e-07,
+    "llm_cost": 0.00011445,
+    "total_cost_per_query": 0.00011481000000000001
+}
+{
+    "id": "g022",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.922349691390991,
+    "ideal_answer": "The company uses an expense management platform called Airbase.",
+    "generated_answer": "The software platform used to manage employee expenses is Airbase.",
+    "question": "Which software platform is used to manage employee expenses?",
+    "retrieved_context": [
+        {
+            "chunk": "y a 37signals Visa card that you can use for work expenses like the benefits described above, software, computer equipment, meet-up travel, or office supplies. Check with your manager or your People Ops team if you have any doubts about whether or not a purchase qualifies as a work expense.\n\nWe use an expense management platform called [Airbase](https://www.airbase.com/). You’re responsible for the monthly categorizing of your expenses and uploading receipts for purchases over $75. Full instruct",
+            "score": 0.5913516879081726,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "e monthly categorizing of your expenses and uploading receipts for purchases over $75. Full instructions on how to log your expenses in Airbase can be found in [Basecamp](https://3.basecamp.com/2914079/buckets/28168307/documents/5508145768).\n\n\n# Getting Started\n\nGetting started at 37signals involves a lot of little details, a number of big tasks, learning the details of your new job, meeting new coworkers, all while working remotely. Your teammates, your manager, your 37signals buddy, your Ops b",
+            "score": 0.4421989619731903,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "signals Accounts\n\nAll employees can have a free personal Basecamp account and a free personal HEY account. We'll comp your existing accounts during your on-boarding process when you join the company. If you decide to sign up for either account later, you can comp the accounts in Queenbee so you won't be charged. Ping Andrea or Support if you need help with that.\n\n## Expense Account\n\nAll staff carry a 37signals Visa card that you can use for work expenses like the benefits described above, softwa",
+            "score": 0.43273836374282837,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "er accessories, or other office furniture.\n\nWhen your office furniture needs to be replaced, you can do so with approval from People Ops.\n\n## Coworking Space Stipend\n\nYou can expense up to $200/month towards renting coworking space in your city. Please make sure you’re using a true coworking space that’s meant solely for working, not a club or social space like Soho House.\n\nEveryone at 37signals has a subscription to [Deskpass](https://www.deskpass.com), a co-working desk reservation service. Yo",
+            "score": 0.39234286546707153,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "t to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the different versions of Basecamp, we have a number of internal systems that help us support, report, and operate the company. They are as follows:\n\n## Queenbee\n\nQueenbee is our invoice, accounting, and identity system. Here you can look up any customer account, see whether they are comped, refund an invoice, or even login as a customer.\n\nThat’s an immense amount of power and we take its use very serious",
+            "score": 0.39188411831855774,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 667,
+    "output_tokens": 12,
+    "total_tokens": 679,
+    "embedding_cost": 2e-07,
+    "llm_cost": 0.00010724999999999999,
+    "total_cost_per_query": 0.00010745
+}
+{
+    "id": "g023",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.901194334030151,
+    "ideal_answer": "The teams work in 6-week cycles.",
+    "generated_answer": "Product teams follow standard work cycles that are 6 weeks long.",
+    "question": "How long are the standard work cycles that product teams follow?",
+    "retrieved_context": [
+        {
+            "chunk": "Cycles\n\nWe work in 6-week cycles at 37signals. This fixed cadence serves to give us an internal sense of urgency, to keep projects from ballooning, and to provide us with a regular interval to make decisions about what we’re working on.\n\nOur cycle structure is particularly important for the product teams, since they approach feature and product development with scope and budget in mind up front. For more on this, all employees are encouraged to read [Shape Up](https://basecamp.com/shapeup/0.3-ch",
+            "score": 0.6614459753036499,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "or more on this, all employees are encouraged to read [Shape Up](https://basecamp.com/shapeup/0.3-chapter-01#six-week-cycles).\n\nAll teams operate on the same 6-week cadence.\n\n## Cooldown\n\nIn between each cycle, we spend two weeks cooling down. That’s when product teams deal with bugs, when everyone writes up what they’ve worked on, and when teams decide what to tackle next. Sometimes big batch projects extend into cool down, but we try to avoid that.\n\n## Communication\n\nSince we work asynchronous",
+            "score": 0.5821150541305542,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "re to do great work on exceptional products, alongside a world-class team. We’ve been remote since we started, and our founders literally [wrote the book](https://basecamp.com/books/remote) on the subject.\n\nYou can work from anywhere, but please be sure to inform your People Ops team when you move – especially across state or country borders. It may affect your or the company’s tax situation.\n\n## Cycles\n\nWe work in 6-week cycles at 37signals. This fixed cadence serves to give us an internal sens",
+            "score": 0.5330410599708557,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ork together to free individuals and teams to run their days and cycles with confidence and independence. We have six opportunities per year to make big decisions about what to work on, and the rest of the time should chiefly be spent carrying out those short-term plans. By having clear expectations for communication, it’s easier for everyone to build trust in where we’re going and why.\n\nHeartbeats and Kickoffs are assigned to team leads well in advance of every cycle. Heartbeats, kickoffs, and ",
+            "score": 0.5296196937561035,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "k they have scheduled for the upcoming cycle.\n* *Heartbeats* are required of every team, and they’re due on the first Friday of the cooldown period. Teams use their heartbeat to summarize and celebrate the work they completed during the previous cycle, and the work described in the cycle heartbeat should line up (more or less) with the work you scheduled in the cycle kickoff.\n\nThese 4 mechanisms work together to free individuals and teams to run their days and cycles with confidence and independ",
+            "score": 0.4963085353374481,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 666,
+    "output_tokens": 13,
+    "total_tokens": 679,
+    "embedding_cost": 2.4000000000000003e-07,
+    "llm_cost": 0.00010769999999999999,
+    "total_cost_per_query": 0.00010793999999999999
+}
+{
+    "id": "g024",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.222178220748901,
+    "ideal_answer": "The cooldown period between each cycle lasts for two weeks.",
+    "generated_answer": "The cooldown period between cycles is two weeks.",
+    "question": "How long is the cooldown period that takes place between cycles?",
+    "retrieved_context": [
+        {
+            "chunk": "k they have scheduled for the upcoming cycle.\n* *Heartbeats* are required of every team, and they’re due on the first Friday of the cooldown period. Teams use their heartbeat to summarize and celebrate the work they completed during the previous cycle, and the work described in the cycle heartbeat should line up (more or less) with the work you scheduled in the cycle kickoff.\n\nThese 4 mechanisms work together to free individuals and teams to run their days and cycles with confidence and independ",
+            "score": 0.4505472779273987,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "or more on this, all employees are encouraged to read [Shape Up](https://basecamp.com/shapeup/0.3-chapter-01#six-week-cycles).\n\nAll teams operate on the same 6-week cadence.\n\n## Cooldown\n\nIn between each cycle, we spend two weeks cooling down. That’s when product teams deal with bugs, when everyone writes up what they’ve worked on, and when teams decide what to tackle next. Sometimes big batch projects extend into cool down, but we try to avoid that.\n\n## Communication\n\nSince we work asynchronous",
+            "score": 0.4187116026878357,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "Cycles\n\nWe work in 6-week cycles at 37signals. This fixed cadence serves to give us an internal sense of urgency, to keep projects from ballooning, and to provide us with a regular interval to make decisions about what we’re working on.\n\nOur cycle structure is particularly important for the product teams, since they approach feature and product development with scope and budget in mind up front. For more on this, all employees are encouraged to read [Shape Up](https://basecamp.com/shapeup/0.3-ch",
+            "score": 0.3475671112537384,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " every week.\n\nDaily and weekly check-ins are subdivided by department so you’re only subscribed to your team’s answers. You’re of course free to subscribe to other team check-ins, but you’re not obligated to do so if you find it too noisy.\n\n* Every team submits a *Kickoff* for the upcoming cycle, and they’re due the second Friday of the cooldown period. Teams use their kickoff to summarize the work they have scheduled for the upcoming cycle.\n* *Heartbeats* are required of every team, and they’re",
+            "score": 0.34072381258010864,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calendar-day waiting period for Short Term Disability. The Long Term policy may replace up to 60% of your salary, up to $12,000 per month. There's a 90 day waiting period for Long Term Disability.\n\nYou’re eligible for coverage on your first day of employment, and the policies will terminate on your final day of employment.\n\nMore information about the policies and filing claims can be found [in Basecamp](",
+            "score": 0.30669212341308594,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 681,
+    "output_tokens": 9,
+    "total_tokens": 690,
+    "embedding_cost": 2.4000000000000003e-07,
+    "llm_cost": 0.00010754999999999999,
+    "total_cost_per_query": 0.00010778999999999998
+}
+{
+    "id": "g025",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.080270051956177,
+    "ideal_answer": "You will be asked and are required to answer this question every Monday morning.",
+    "generated_answer": "Employees are required to answer the 'What will you be working on this week?' prompt every Monday morning.",
+    "question": "When are employees required to answer the 'What will you be working on this week?' prompt?",
+    "retrieved_context": [
+        {
+            "chunk": "mp.com/2914079/buckets/28168307/messages/6796789594) to answer at least twice a week. You should describe what you’re working on and give some context about why you’re working on it or why it’s important.\n* *What will you be working on this week?* You’ll be asked this question every Monday morning, and you’re [required](https://3.basecamp.com/2914079/buckets/28168307/messages/6796789594) to answer every week.\n\nDaily and weekly check-ins are subdivided by department so you’re only subscribed to y",
+            "score": 0.6766319274902344,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " every week.\n\nDaily and weekly check-ins are subdivided by department so you’re only subscribed to your team’s answers. You’re of course free to subscribe to other team check-ins, but you’re not obligated to do so if you find it too noisy.\n\n* Every team submits a *Kickoff* for the upcoming cycle, and they’re due the second Friday of the cooldown period. Teams use their kickoff to summarize the work they have scheduled for the upcoming cycle.\n* *Heartbeats* are required of every team, and they’re",
+            "score": 0.49679598212242126,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "me?\n* Does it require you to be away during times when you’re needed at work?\n* Is it another paid gig that employs the same skills 37signals is paying you for?\n\nIn general, we’d like to be lenient within reason, but we’re going to be strict if we see it impact your time, attention, or performance here at work.\n\nIt’s hard to come up with one-size fits all rules. If you’re in doubt, please reach out to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the diff",
+            "score": 0.46716582775115967,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "s and Kickoffs are assigned to team leads well in advance of every cycle. Heartbeats, kickoffs, and automatic check-in answers can all be found in the What Works project for the current year.\n\n## Asynchronously\n\nMost of the work you do at 37signals shouldn’t require you to be in constant communication throughout the entire day with someone.\n\nYou should collaborate as though most things you ask of others will get an answer eventually, but not necessarily right this second. Your first choice of ac",
+            "score": 0.46655040979385376,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "jects extend into cool down, but we try to avoid that.\n\n## Communication\n\nSince we work asynchronously and remotely, it’s important to [radiate information](https://dev.37signals.com/the-radiating-programmer/) about what we’re working on. We have 4 chief mechanisms for doing that.\n\n* *What did you work on today?* You’ll be asked this question every afternoon, and you’re [required](https://3.basecamp.com/2914079/buckets/28168307/messages/6796789594) to answer at least twice a week. You should des",
+            "score": 0.45090916752815247,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 716,
+    "output_tokens": 21,
+    "total_tokens": 737,
+    "embedding_cost": 3.8e-07,
+    "llm_cost": 0.00011999999999999999,
+    "total_cost_per_query": 0.00012038
+}
+{
+    "id": "g026",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.116589069366455,
+    "ideal_answer": "The company limits the standard work week to 40 hours.",
+    "generated_answer": "The standard maximum number of hours in a work week is 40 hours.",
+    "question": "What is the standard maximum number of hours in a work week, excluding summer hours?",
+    "retrieved_context": [
+        {
+            "chunk": "\n\nWe limit ourselves to a 40-hour (32-hour in the summer) work week. Keeping our hours at work limited forces us to prioritize the work that really matters. A healthy amount of sleep and a rich and rewarding life outside of work should not be squandered for a few more hours at work.\n\nThere are occasions when teams or individuals need to work off-hours for on-call, maintenance, or emergencies. This time should not be in addition to your normal working hours. Use your discretion to take time off t",
+            "score": 0.5360255837440491,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "may result in disciplinary measures. If you have a medical condition that you know will take you away from work regularly, please work with your People Ops team and your manager.\n\n### Summer Hours\n\nWe work 4-day work weeks from May 1 through August 31 every year. An employee who has just been hired may have to complete a training program, designated by their team lead, to be eligible. When a holiday occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any add",
+            "score": 0.512259304523468,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " time should not be in addition to your normal working hours. Use your discretion to take time off to make up for the additional hours you put in during the week.\n\n## Cooperatively\nEveryone at 37signals is expected to work together respectfully and from a starting place of trust, positivity, and cooperation. \n\nInform your manager or People Ops if you experience behavior that's inconsistent with our standards. They'll assess the situation, correct any behavior that's out of line, and ensure it do",
+            "score": 0.42641836404800415,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "xpect everyone to embody this principle.\n\nThat means setting your own direction when one isn’t given; and determining what needs to be done, and doing it, without waiting for someone to tell you to. A manager of one will spend their time well when left to their own devices. There’s always more work to be done, always more initiatives to kick off, and always more improvement to be had.\n\n## Balanced\n\nWe limit ourselves to a 40-hour (32-hour in the summer) work week. Keeping our hours at work limit",
+            "score": 0.384295791387558,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ay occurs during summer hours, you can take the holiday off *or* your normal summer day off. Any additional days off count as vacation days.\n\n### Scheduling Time Off\n\n37signals doesn’t have a formal time off request process. It’s your responsibility to work with your manager and team to ensure coverage and manage your scheduled workload. The sooner you can inform your manager and team of your planned absence, the better, especially longer absences like sabbatical or long vacations. If your team ",
+            "score": 0.3771915137767792,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 655,
+    "output_tokens": 15,
+    "total_tokens": 670,
+    "embedding_cost": 3.4000000000000003e-07,
+    "llm_cost": 0.00010724999999999999,
+    "total_cost_per_query": 0.00010758999999999999
+}
+{
+    "id": "g027",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.096109390258789,
+    "ideal_answer": "The entire company gathers in person twice a year.",
+    "generated_answer": "The entire company gathers for an in-person meet-up twice a year.",
+    "question": "How many times a year does the entire company gather for an in-person meet-up?",
+    "retrieved_context": [
+        {
+            "chunk": "y, or managers meet 1:1s with employees.\n\nMeet-ups are 1 week long. Most people arrive Sunday, we meet Monday through Thursday, then travel home on Friday. Everyone should come to every meet-up, but skipping one here and there is okay if you have an engagement you can’t cancel.\n\n## All Hands\n\nAt the end of every cycle, we hold an All Hands meeting. Everyone at the company gathers on a Zoom call (or in person, at meetups) to hear about product development, business operations, new hires, and anyt",
+            "score": 0.6395845413208008,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "hipshape 🔒](https://github.com/basecamp/shipshape)\n\n\n# Our Rituals\n\n## Meet-ups\n\nThe entire company gathers in person twice a year. We meet up in a different city every time. In 2022, we traveled to Miami and Amsterdam. In 2023, Barcelona and New Orleans. Most of the planning is taken care of for you; you just need to book your flights. Lodging, meeting space, agenda, and social outings will be planned and communicated well in advance.\n\nThere are some scheduled talks at every meet-up, like the A",
+            "score": 0.5801076889038086,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "anned and communicated well in advance.\n\nThere are some scheduled talks at every meet-up, like the All Hands session on Monday morning, lightning talks, and peer appreciation. Occasionally, we bring in outside speakers or trainers. Other than that, the meet-up is intentionally loosely structured. Teams huddle in a breakout room for a strategy session, groups go out for coffee or to explore the city, or managers meet 1:1s with employees.\n\nMeet-ups are 1 week long. Most people arrive Sunday, we me",
+            "score": 0.5582720637321472,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "h, 6-month, and 1-year marks. Then you’ll meet once a year, around your anniversary with the company. Your manager will share performance expectations for your role when you start, and they’ll keep you apprised of any changes to expectations should they evolve.\n\nManagers are expected to document performance review outcomes and any action items or deadlines that come out of the meetings.\n\n\n# Managing work devices\n\nEveryone receives a new Mac [when they join 37signals](https://github.com/basecamp/",
+            "score": 0.4939781427383423,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "r in person, at meetups) to hear about product development, business operations, new hires, and anything else that’s happened recently that’s worth sharing.\n\nOur COO runs the All Hands, but many people across departments may present on topics close to them during these meetings.\n\n## Everyone on Support (EOS)\n\nEveryone in the company is encouraged to do periodic Customer Support shifts. We call it Everyone on Support (EOS). Talking directly to customers helps us realize what’s wrong and what’s ri",
+            "score": 0.49040475487709045,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 679,
+    "output_tokens": 14,
+    "total_tokens": 693,
+    "embedding_cost": 3.4000000000000003e-07,
+    "llm_cost": 0.00011025,
+    "total_cost_per_query": 0.00011059
+}
+{
+    "id": "g028",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.0451178550720215,
+    "ideal_answer": "The company uses Omarchy, a custom in-house Linux distribution.",
+    "generated_answer": "The Linux distribution developed in-house and used by the Ops and SIP teams is Omarchy.",
+    "question": "Which Linux distribution was developed in-house and is used by the Ops and SIP teams?",
+    "retrieved_context": [
+        {
+            "chunk": " (everything from number of support cases handled to split of devices used to access Basecamp), application health (response times, job queue exceptions etc).\n\n[dash.37signals.com 🔒](https://dash.37signals.com)\n\n## Omarchy\n\n[Omarchy](https://omarchy.org) is our new Linux distribution that everyone on Ops, SIP, and Ruby programmers on Product are moving to. We developed it in-house and continue to lead the development.\n\n## Kandji\n\n[Kandji](https://kandji.io) is how we make sure all work Mac lapto",
+            "score": 0.47515615820884705,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ect.\n- Reviewing a report's on-call work and handoff after every shift.\n- Providing People Ops with the key input to annual performance reviews.\n- Identifying and escalating slips in performance or process to People Ops.\n\nA tech lead on the SIP team also acts as SIP Coordinator. They're responsible for setting cycle priorities, liaising with other project teams, and maintaining general oversight of team resources.\n\n## Individual Contributor Expectations\n\n| Category | Junior Programmer (L1) | Pro",
+            "score": 0.4179331362247467,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "lead the development.\n\n## Kandji\n\n[Kandji](https://kandji.io) is how we make sure all work Mac laptops are securely configured and running the latest software updates. It helps us reduce our exposure to security incidents. You can read more about this in [Managing work devices](https://github.com/basecamp/handbook/blob/master/managing-work-devices.md).\n\n## Shipshape\n\nShipshape is the OG in-house tool for ensuring your work Mac laptop is safe and secure. We still run it, but it's gradually being ",
+            "score": 0.39934781193733215,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " or tracked! Kandji is a configuration management system, not a panopticon.)\n\nWith Linux, we run [Omarchy](https://omarchy.org), which already comes with the standard configuration needed (full-disk encryption, firewall, etc). Here we lean on 1password to provide the employee onboarding/offboarding of access to credentials and our Tailscale VPN to control access to internal systems. We don't use a managed process like Kandji.\n\n## Access to code and secrets\n\nKnowing our devices are safe and secur",
+            "score": 0.3940683603286743,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ces with [Kandji](https://kandji.io/). Kandji applies a standard configuration to every device (e.g. enable disk encryption, firewall, password rules), it installs essential apps, and it will ensure the apps have the latest security updates applied. Kandji also allows us to remotely wipe devices should they be lost, or when an employee leaves the company. (This doesn’t mean you are being monitored or tracked! Kandji is a configuration management system, not a panopticon.)\n\nWith Linux, we run [Om",
+            "score": 0.3888762593269348,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 682,
+    "output_tokens": 18,
+    "total_tokens": 700,
+    "embedding_cost": 3.4000000000000003e-07,
+    "llm_cost": 0.0001131,
+    "total_cost_per_query": 0.00011344
+}
+{
+    "id": "g029",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.179392099380493,
+    "ideal_answer": "The company uses Kandji to centrally manage and secure Mac laptops.",
+    "generated_answer": "Kandji is used to ensure work Mac laptops are securely configured and running the latest software updates.",
+    "question": "What system is used to ensure work Mac laptops are securely configured and running updates?",
+    "retrieved_context": [
+        {
+            "chunk": "ng work devices\n\nEveryone receives a new Mac [when they join 37signals](https://github.com/basecamp/handbook/blob/f094e5f8b778515d363d84c9ae139cc006b66f3b/getting-started.md#your-first-few-days). We centrally manage and secure these devices with [Kandji](https://kandji.io/) which reduces our exposure to security incidents. Kandji applies a standard configuration to every device (e.g. enable disk encryption, firewall, password rules), it installs essential apps (e.g. EncryptMe), and it will ensur",
+            "score": 0.6331743001937866,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "lead the development.\n\n## Kandji\n\n[Kandji](https://kandji.io) is how we make sure all work Mac laptops are securely configured and running the latest software updates. It helps us reduce our exposure to security incidents. You can read more about this in [Managing work devices](https://github.com/basecamp/handbook/blob/master/managing-work-devices.md).\n\n## Shipshape\n\nShipshape is the OG in-house tool for ensuring your work Mac laptop is safe and secure. We still run it, but it's gradually being ",
+            "score": 0.5657514333724976,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ncryption, firewall, password rules), it installs essential apps (e.g. EncryptMe), and it will ensure the apps have the latest security updates applied. Kandji also allows us to remotely wipe devices should they be lost, or when an employee leaves the company.\n\nWe mainly use macOS and Linux at 37signals to develop and support our applications.\n\nWith macOS, we centrally manage and secure these devices with [Kandji](https://kandji.io/). Kandji applies a standard configuration to every device (e.g.",
+            "score": 0.5519822239875793,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ool for ensuring your work Mac laptop is safe and secure. We still run it, but it's gradually being superceded by Kandji. When you’re given access to the company’s GitHub account, you can run Shipshape to be sure you’re up to code. Shipshape will also test your machine periodically to let you know (and our SIP team know) if your machine springs a leak and needs bailing out.\n\n[github.com/basecamp/shipshape 🔒](https://github.com/basecamp/shipshape)\n\n\n# Our Rituals\n\n## Meet-ups\n\nThe entire company ",
+            "score": 0.500835120677948,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "’s fine to install our BC4 and HEY apps on these devices to access work projects and email, but since they’re unmanaged – and therefore ‘untrusted’ – it’s not okay to store 37signals code or secrets on them. If you're coding or accessing secure systems, you should be doing so on a Kandji-managed Mac or an Omarchy Linux machine.\n\n## FAQ\n\nThere are many questions that arise from IT policies such as this, so we've written [an FAQ in BC4](https://3.basecamp.com/2914079/buckets/31986799/documents/604",
+            "score": 0.48434269428253174,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 731,
+    "output_tokens": 20,
+    "total_tokens": 751,
+    "embedding_cost": 3.2e-07,
+    "llm_cost": 0.00012165,
+    "total_cost_per_query": 0.00012197
+}
+{
+    "id": "g030",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.268959283828735,
+    "ideal_answer": "The internal invoice and accounting system is called Queenbee.",
+    "generated_answer": "The name of the internal invoice, accounting, and identity system is Queenbee.",
+    "question": "What is the name of the internal invoice, accounting, and identity system?",
+    "retrieved_context": [
+        {
+            "chunk": "t to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the different versions of Basecamp, we have a number of internal systems that help us support, report, and operate the company. They are as follows:\n\n## Queenbee\n\nQueenbee is our invoice, accounting, and identity system. Here you can look up any customer account, see whether they are comped, refund an invoice, or even login as a customer.\n\nThat’s an immense amount of power and we take its use very serious",
+            "score": 0.5625759959220886,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "signals Accounts\n\nAll employees can have a free personal Basecamp account and a free personal HEY account. We'll comp your existing accounts during your on-boarding process when you join the company. If you decide to sign up for either account later, you can comp the accounts in Queenbee so you won't be charged. Ping Andrea or Support if you need help with that.\n\n## Expense Account\n\nAll staff carry a 37signals Visa card that you can use for work expenses like the benefits described above, softwa",
+            "score": 0.32786136865615845,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "y a 37signals Visa card that you can use for work expenses like the benefits described above, software, computer equipment, meet-up travel, or office supplies. Check with your manager or your People Ops team if you have any doubts about whether or not a purchase qualifies as a work expense.\n\nWe use an expense management platform called [Airbase](https://www.airbase.com/). You’re responsible for the monthly categorizing of your expenses and uploading receipts for purchases over $75. Full instruct",
+            "score": 0.32685157656669617,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " or tracked! Kandji is a configuration management system, not a panopticon.)\n\nWith Linux, we run [Omarchy](https://omarchy.org), which already comes with the standard configuration needed (full-disk encryption, firewall, etc). Here we lean on 1password to provide the employee onboarding/offboarding of access to credentials and our Tailscale VPN to control access to internal systems. We don't use a managed process like Kandji.\n\n## Access to code and secrets\n\nKnowing our devices are safe and secur",
+            "score": 0.31333962082862854,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ce, or even login as a customer.\n\nThat’s an immense amount of power and we take its use very seriously. We only ever login as a customer after having been given explicit permission to do so, never preemptively. Our customers expect that their information is confidential, even from us, and we intend to honor that expectation at all times.\n\n[billing.37signals.com 🔒](https://billing.37signals.com)\n\n## Sentry\n\nWe track programming exceptions on Sentry. When a customer hits a “Oops, something went wr",
+            "score": 0.30984440445899963,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 663,
+    "output_tokens": 16,
+    "total_tokens": 679,
+    "embedding_cost": 3e-07,
+    "llm_cost": 0.00010905,
+    "total_cost_per_query": 0.00010934999999999999
+}
+{
+    "id": "g031",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.153362989425659,
+    "ideal_answer": "Programming exceptions are tracked using Sentry.",
+    "generated_answer": "The internal system used specifically to track programming exceptions is Sentry.",
+    "question": "What internal system is used specifically to track programming exceptions?",
+    "retrieved_context": [
+        {
+            "chunk": "# Sentry\n\nWe track programming exceptions on Sentry. When a customer hits a “Oops, something went wrong!” screen, that means there’ll be an entry in Sentry explaining to programmers why they saw that screen. Keeping the exceptions under control and monitored is primarily the responsibility of SIP and Jim via on-call.\n\n[getsentry.com](https://getsentry.com)\n\n## Grafana\n\nWe monitor our systems and their health through Grafana. Here you'll find dashboards and alerting rules. It is our go-to for dia",
+            "score": 0.38987860083580017,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "t to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the different versions of Basecamp, we have a number of internal systems that help us support, report, and operate the company. They are as follows:\n\n## Queenbee\n\nQueenbee is our invoice, accounting, and identity system. Here you can look up any customer account, see whether they are comped, refund an invoice, or even login as a customer.\n\nThat’s an immense amount of power and we take its use very serious",
+            "score": 0.3595100939273834,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ce, or even login as a customer.\n\nThat’s an immense amount of power and we take its use very seriously. We only ever login as a customer after having been given explicit permission to do so, never preemptively. Our customers expect that their information is confidential, even from us, and we intend to honor that expectation at all times.\n\n[billing.37signals.com 🔒](https://billing.37signals.com)\n\n## Sentry\n\nWe track programming exceptions on Sentry. When a customer hits a “Oops, something went wr",
+            "score": 0.314365953207016,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " writing style guides, recording internal screencasts. | Entire systems can be designed, developed, and shipped without the need for review. Provides developing oversight to everyone else in organization. Expected to review system architecture across multiple product suites to oversee work is produced to the highest technical standards. A leader in ensuring robust and effective best practices are understood and followed across the engineering organization. |\n| **Coachability** |  |  |  |  |  |\n|",
+            "score": 0.2835313677787781,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "grammers\n\n## Programming Management\n\nOn Web, SIP, and Mobile programming teams, Lead Programmers (L4) and Principal Programmers (L5) act as tech leads to Junior - Senior Programmers (L1-3). All Principals report directly to our CTO. Tech leads are responsible for:\n- Reviewing a report's substantial PRs before they're shipped.\n- Having a kick-off conversation with a report on every substantial project.\n- Reviewing a report's on-call work and handoff after every shift.\n- Providing People Ops with ",
+            "score": 0.2821481227874756,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 658,
+    "output_tokens": 13,
+    "total_tokens": 671,
+    "embedding_cost": 2.2e-07,
+    "llm_cost": 0.0001065,
+    "total_cost_per_query": 0.00010672
+}
+{
+    "id": "g032",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.10797119140625,
+    "ideal_answer": "The company instituted a salary floor of $73,500 for non-technical roles.",
+    "generated_answer": "The minimum salary floor established for non-technical roles is $73,500.",
+    "question": "What is the minimum salary floor established for non-technical roles?",
+    "retrieved_context": [
+        {
+            "chunk": " plenty of our smaller peers as well.\n\nSome jobs at 37signals are *not* matched to Radford comparison data. Compensation for common technical roles like programming and design is reliably competitive in a market like San Francisco. For some non-technical roles, compensation is much lower, and much less competitive. To compensate for that industry disparity, we instituted a [$73,500 salary floor](https://m.signalvnoise.com/minimum-pay-at-basecamp-is-now-70000/) (floor adjusted for inflation since",
+            "score": 0.49682101607322693,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ttps://m.signalvnoise.com/minimum-pay-at-basecamp-is-now-70000/) (floor adjusted for inflation since publishing).\n\nThe Radford data is reviewed once per year at the end of November. If it’s warranted, that is if the market rates in the top 10% have gone up, we’ll increase pay on January 1st to follow suit. We don’t decrease pay, even if the market rates may have dropped. If that happens, we’ll hold them steady until they come up again.\n\nEveryone in the same role at the same level is paid the sam",
+            "score": 0.4737452268600464,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "camp/handbook/blob/master/titles-for-QA.md), and [Support](https://github.com/basecamp/handbook/blob/master/titles-for-support.md).\n\n## Pay & Promotions\n\n37signals pays at the top 10% for our industry at San Francisco salary levels, regardless of where you live. The comparison data is provided by a company called Radford that polls compensation data from all the major companies in our industry and plenty of our smaller peers as well.\n\nSome jobs at 37signals are *not* matched to Radford compariso",
+            "score": 0.34114566445350647,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " (2 to Mid-level, 2 to Senior), and Mid-level contributors should achieve Senior in 2 years. When everyone is able to follow that trajectory, we create healthy, high-performing teams where everyone can trust each other to run at similar speeds. When people aren't able to level up within the above timeframes, after ample opportunities to do so, we usually determine that to be a bad long-term fit and we'll decide to part ways.\n\nOnce you reach Senior, there is no expectation of further progression ",
+            "score": 0.32794588804244995,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "t all departments, but the particulars of what characterizes one level from another will of course be different.\n\n* Junior (L1)\n* Mid-level (L2)\n* Senior (L3)\n* Lead (L4)\n* Principal (L5)\n\nMastery and internal leveling are assessed and determined during hiring.\n\nIf you're hired at a level below Senior, you should work towards developing Senior level skills. Juniors should achieve Senior in 4 years (2 to Mid-level, 2 to Senior), and Mid-level contributors should achieve Senior in 2 years. When ev",
+            "score": 0.3220561742782593,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 690,
+    "output_tokens": 16,
+    "total_tokens": 706,
+    "embedding_cost": 2.6e-07,
+    "llm_cost": 0.0001131,
+    "total_cost_per_query": 0.00011336
+}
+{
+    "id": "g033",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 3.990863561630249,
+    "ideal_answer": "EOS stands for Everyone on Support.",
+    "generated_answer": "EOS stands for \"Everyone on Support.\"",
+    "question": "What does the internal acronym EOS stand for?",
+    "retrieved_context": [
+        {
+            "chunk": "r in person, at meetups) to hear about product development, business operations, new hires, and anything else that’s happened recently that’s worth sharing.\n\nOur COO runs the All Hands, but many people across departments may present on topics close to them during these meetings.\n\n## Everyone on Support (EOS)\n\nEveryone in the company is encouraged to do periodic Customer Support shifts. We call it Everyone on Support (EOS). Talking directly to customers helps us realize what’s wrong and what’s ri",
+            "score": 0.39725083112716675,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "th ease. | Acts as a mentor and coach, and provides regular, useful, constructive feedback to teammates. People outside the team seek their guidance. A leader on the team, technically and culturally. | A leader at the company, technically and culturally. A consummate team player able to contribute across teams. |\n| **Engagement** |  |  |  |  |  |\n| *Ownership - Manager of One* | Manages the individual steps to arrive to solutions once assigned work. | Sets their own direction once assigned work.",
+            "score": 0.3230740427970886,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "Everyone on Support (EOS). Talking directly to customers helps us realize what’s wrong and what’s right with our products. You’ll always have access to our wonderful Support team if you need help writing clear and correct answers to customer questions through Help Scout, our support response tool.\n\n\n# Severance Packages\n\nIf your employment or contract with 37signals is terminated, you may be eligible for a severance package. In most cases, if you've been with the company for less than 1 year, yo",
+            "score": 0.32287412881851196,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ems. | Capable of working on clearly defined and scoped individual features or problems. | Capable of taking substantial features from concept to shipping as the sole programmer (alongside a designer on the product side). | Capable of owning and running entire subsystems of work (Queenbee expert, Action Cable implementation). Strong track record of introducing significant improvements in system quality, performance, or scalability. | Can set the strategic direction of an entire discipline, such ",
+            "score": 0.3087622821331024,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "t to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the different versions of Basecamp, we have a number of internal systems that help us support, report, and operate the company. They are as follows:\n\n## Queenbee\n\nQueenbee is our invoice, accounting, and identity system. Here you can look up any customer account, see whether they are comped, refund an invoice, or even login as a customer.\n\nThat’s an immense amount of power and we take its use very serious",
+            "score": 0.30386191606521606,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 638,
+    "output_tokens": 8,
+    "total_tokens": 646,
+    "embedding_cost": 1.8e-07,
+    "llm_cost": 0.00010049999999999999,
+    "total_cost_per_query": 0.00010067999999999999
+}
+{
+    "id": "g034",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.158517360687256,
+    "ideal_answer": "They are typically offered a lump sum payment equivalent to 4 weeks of pay.",
+    "generated_answer": "An employee who has been with the company for less than a year is typically offered a lump sum payment equivalent to 4 weeks' pay.",
+    "question": "How much severance pay is typically offered to an employee who has been with the company for less than a year?",
+    "retrieved_context": [
+        {
+            "chunk": "ble for a severance package. In most cases, if you've been with the company for less than 1 year, you'll be offered a lump sum payment equivalent to 4 weeks pay. If you've been with the company for over 1 year, you'll be offered an additional 2 weeks pay for every year of employment, with a maximum of 4 months of severance pay.\n\nThe package will also include health insurance for you and your dependents if you’ve been on our policies for the same time periods, compensation for unused vacation tim",
+            "score": 0.6982327103614807,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees are eligible for shares in the liquidity pool after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary, and you max out your shares after 10 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January.\n\nThis Program does not have any set expiration date, but the company reserves the r",
+            "score": 0.4640032649040222,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "Everyone on Support (EOS). Talking directly to customers helps us realize what’s wrong and what’s right with our products. You’ll always have access to our wonderful Support team if you need help writing clear and correct answers to customer questions through Help Scout, our support response tool.\n\n\n# Severance Packages\n\nIf your employment or contract with 37signals is terminated, you may be eligible for a severance package. In most cases, if you've been with the company for less than 1 year, yo",
+            "score": 0.4403482675552368,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.4398854970932007,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ccrue one share per month starting on your second anniversary at 37signals, and you’ll max out your shares at 6 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January. When you celebrate your 10th anniversary with the company, you receive an additional 10 bonus shares for the occasion. \n\nWe ask that you think of any compensation from this program as not something to be counted upon, not something to be budgeted with, but as a tr",
+            "score": 0.43235012888908386,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 657,
+    "output_tokens": 28,
+    "total_tokens": 685,
+    "embedding_cost": 4.6e-07,
+    "llm_cost": 0.00011535,
+    "total_cost_per_query": 0.00011581
+}
+{
+    "id": "g035",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "happy_path",
+    "latency": 4.140065670013428,
+    "ideal_answer": "The older in-house tool is called Shipshape.",
+    "generated_answer": "The older in-house tool that is gradually being superseded by Kandji for securing Macs is called Shipshape.",
+    "question": "What is the name of the older in-house tool that is gradually being superseded by Kandji for securing Macs?",
+    "retrieved_context": [
+        {
+            "chunk": "ng work devices\n\nEveryone receives a new Mac [when they join 37signals](https://github.com/basecamp/handbook/blob/f094e5f8b778515d363d84c9ae139cc006b66f3b/getting-started.md#your-first-few-days). We centrally manage and secure these devices with [Kandji](https://kandji.io/) which reduces our exposure to security incidents. Kandji applies a standard configuration to every device (e.g. enable disk encryption, firewall, password rules), it installs essential apps (e.g. EncryptMe), and it will ensur",
+            "score": 0.6114453673362732,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "lead the development.\n\n## Kandji\n\n[Kandji](https://kandji.io) is how we make sure all work Mac laptops are securely configured and running the latest software updates. It helps us reduce our exposure to security incidents. You can read more about this in [Managing work devices](https://github.com/basecamp/handbook/blob/master/managing-work-devices.md).\n\n## Shipshape\n\nShipshape is the OG in-house tool for ensuring your work Mac laptop is safe and secure. We still run it, but it's gradually being ",
+            "score": 0.6113218665122986,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ncryption, firewall, password rules), it installs essential apps (e.g. EncryptMe), and it will ensure the apps have the latest security updates applied. Kandji also allows us to remotely wipe devices should they be lost, or when an employee leaves the company.\n\nWe mainly use macOS and Linux at 37signals to develop and support our applications.\n\nWith macOS, we centrally manage and secure these devices with [Kandji](https://kandji.io/). Kandji applies a standard configuration to every device (e.g.",
+            "score": 0.5792593955993652,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ces with [Kandji](https://kandji.io/). Kandji applies a standard configuration to every device (e.g. enable disk encryption, firewall, password rules), it installs essential apps, and it will ensure the apps have the latest security updates applied. Kandji also allows us to remotely wipe devices should they be lost, or when an employee leaves the company. (This doesn’t mean you are being monitored or tracked! Kandji is a configuration management system, not a panopticon.)\n\nWith Linux, we run [Om",
+            "score": 0.5450054407119751,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " or tracked! Kandji is a configuration management system, not a panopticon.)\n\nWith Linux, we run [Omarchy](https://omarchy.org), which already comes with the standard configuration needed (full-disk encryption, firewall, etc). Here we lean on 1password to provide the employee onboarding/offboarding of access to credentials and our Tailscale VPN to control access to internal systems. We don't use a managed process like Kandji.\n\n## Access to code and secrets\n\nKnowing our devices are safe and secur",
+            "score": 0.5263590812683105,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 713,
+    "output_tokens": 22,
+    "total_tokens": 735,
+    "embedding_cost": 5e-07,
+    "llm_cost": 0.00012014999999999999,
+    "total_cost_per_query": 0.00012064999999999999
+}
+{
+    "id": "g036",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.3216047286987305,
+    "ideal_answer": "It should take a Mid-level contributor 2 years to achieve the Senior level.",
+    "generated_answer": "It will take 2 years of normal progression for you to achieve the title of Senior if hired as a Mid-level contributor.",
+    "question": "If I am hired as a Mid-level contributor, how many years of normal progression will it take for me to achieve the title of Senior?",
+    "retrieved_context": [
+        {
+            "chunk": " (2 to Mid-level, 2 to Senior), and Mid-level contributors should achieve Senior in 2 years. When everyone is able to follow that trajectory, we create healthy, high-performing teams where everyone can trust each other to run at similar speeds. When people aren't able to level up within the above timeframes, after ample opportunities to do so, we usually determine that to be a bad long-term fit and we'll decide to part ways.\n\nOnce you reach Senior, there is no expectation of further progression ",
+            "score": 0.758598268032074,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "t all departments, but the particulars of what characterizes one level from another will of course be different.\n\n* Junior (L1)\n* Mid-level (L2)\n* Senior (L3)\n* Lead (L4)\n* Principal (L5)\n\nMastery and internal leveling are assessed and determined during hiring.\n\nIf you're hired at a level below Senior, you should work towards developing Senior level skills. Juniors should achieve Senior in 4 years (2 to Mid-level, 2 to Senior), and Mid-level contributors should achieve Senior in 2 years. When ev",
+            "score": 0.6998094916343689,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "d we'll decide to part ways.\n\nOnce you reach Senior, there is no expectation of further progression to Lead or Principal. In fact, most people will not achieve the Principal title! We see that level as reserved for people whose innovative work creates a resounding impact across the organization and even the industry. Those who do end up progressing all the way through our path usually have worked at 37signals for a decade or more.\n\nThe proficiencies expected of all of our major teams by level ar",
+            "score": 0.6083117127418518,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "\nAdvancing your career at 37signals doesn’t mean giving up on your craft. No matter your role, you can become better at the work itself and level up that way. This is especially important since we’re a relatively small company with few layers of managerial cake.\n\nWithin each of our job functions, we’ve mapped our trajectory of mastery to five different levels. That title structure is shared amongst all departments, but the particulars of what characterizes one level from another will of course b",
+            "score": 0.5320291519165039,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "fic, material, constructive feedback on the work of more junior designers that deepens their knowledge across broad areas. | You define team standards and guidance. You're consistently sought by colleagues across the company for assistance with critical work or decisions. |\n\n\n# Titles for Ops\n\n| Category | Junior SRE (L1) | SRE (L2) | Senior SRE (L3) | Lead SRE (L4) | Principal SRE (L5) |\n| ----- | ----- | ----- | ----- | ----- | ----- |\n| **Skill** |  |  |  |  |  |\n| *Mastery* | Competent in 1-",
+            "score": 0.5157440304756165,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 701,
+    "output_tokens": 25,
+    "total_tokens": 726,
+    "embedding_cost": 5.6e-07,
+    "llm_cost": 0.00012014999999999999,
+    "total_cost_per_query": 0.00012070999999999999
+}
+{
+    "id": "g037",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.096378326416016,
+    "ideal_answer": "There is a 7-calendar-day waiting period for Short Term Disability, whereas the Long Term policy requires a 90-day waiting period.",
+    "generated_answer": "The waiting period for Short Term Disability is 7 calendar days, while the waiting period for Long Term Disability is 90 days.",
+    "question": "What is the difference in waiting periods before an employee can claim Short Term Disability versus Long Term Disability?",
+    "retrieved_context": [
+        {
+            "chunk": "may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calendar-day waiting period for Short Term Disability. The Long Term policy may replace up to 60% of your salary, up to $12,000 per month. There's a 90 day waiting period for Long Term Disability.\n\nYou’re eligible for coverage on your first day of employment, and the policies will terminate on your final day of employment.\n\nMore information about the policies and filing claims can be found [in Basecamp](",
+            "score": 0.6470873355865479,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "y member.\n* [Temporary Disability Insurance](https://www.nj.gov/labor/myleavebenefits/worker/tdi/) to manage your own physical or mental health condition unrelated to your work (including pregnancy and childbirth recovery). Temporary Disability Insurance provides monetary benefits but not job protection, up to 26 weeks.\n* [Maternity Coverage](https://www.nj.gov/labor/myleavebenefits/worker/maternity/), which may be comprised of two programs: Temporary Disability for expectant mothers when they n",
+            "score": 0.5177435278892517,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatically on your final day of employment. Open enrollment is in November every year, and participants are auto-enrolled at that time.\n\n### Disability Insurance\n\n37signals provides MetLife Short Term and Long Term Disability policies to all US employees, at no cost to the employee. The Short Term policy may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calenda",
+            "score": 0.5002807974815369,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness or injury for more than 7 consecutive work days, you may be required to file a short-term disability claim.\n\n37signals does not pay out for unused sick time upon resignation or termination.\n\nYour manager will check in with you if you’re taking frequent unplanned sick days. Excessive use of sick time may result in disciplinary measures. If you have a medical condition that you know will take you awa",
+            "score": 0.4825308322906494,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ty/), which may be comprised of two programs: Temporary Disability for expectant mothers when they need to stop working before and after giving birth; and Family Leave Insurance for newborn bonding. Together, these programs may provide up to 24 weeks of monetary benefits; job protection may be available under other laws.\n* [Family Leave Insurance](https://www.nj.gov/labor/myleavebenefits/worker/fli/index.shtml?open=caregiver) to care for a loved one, bond with a new child, or cope with domestic ",
+            "score": 0.464109867811203,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 693,
+    "output_tokens": 26,
+    "total_tokens": 719,
+    "embedding_cost": 4e-07,
+    "llm_cost": 0.00011954999999999999,
+    "total_cost_per_query": 0.00011994999999999999
+}
+{
+    "id": "g038",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.909703016281128,
+    "ideal_answer": "Heartbeats are due on the first Friday of the cooldown period, while Kickoffs are due on the second Friday.",
+    "generated_answer": "The deadline difference between when a team submits their Heartbeat and when they submit their Kickoff is one week; Heartbeats are due on the first Friday of the cooldown period, while Kickoffs are due on the second Friday.",
+    "question": "During the cooldown period, what is the deadline difference between when a team submits their Heartbeat and when they submit their Kickoff?",
+    "retrieved_context": [
+        {
+            "chunk": "k they have scheduled for the upcoming cycle.\n* *Heartbeats* are required of every team, and they’re due on the first Friday of the cooldown period. Teams use their heartbeat to summarize and celebrate the work they completed during the previous cycle, and the work described in the cycle heartbeat should line up (more or less) with the work you scheduled in the cycle kickoff.\n\nThese 4 mechanisms work together to free individuals and teams to run their days and cycles with confidence and independ",
+            "score": 0.5856872200965881,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " every week.\n\nDaily and weekly check-ins are subdivided by department so you’re only subscribed to your team’s answers. You’re of course free to subscribe to other team check-ins, but you’re not obligated to do so if you find it too noisy.\n\n* Every team submits a *Kickoff* for the upcoming cycle, and they’re due the second Friday of the cooldown period. Teams use their kickoff to summarize the work they have scheduled for the upcoming cycle.\n* *Heartbeats* are required of every team, and they’re",
+            "score": 0.5840057730674744,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "s and Kickoffs are assigned to team leads well in advance of every cycle. Heartbeats, kickoffs, and automatic check-in answers can all be found in the What Works project for the current year.\n\n## Asynchronously\n\nMost of the work you do at 37signals shouldn’t require you to be in constant communication throughout the entire day with someone.\n\nYou should collaborate as though most things you ask of others will get an answer eventually, but not necessarily right this second. Your first choice of ac",
+            "score": 0.5467951893806458,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ork together to free individuals and teams to run their days and cycles with confidence and independence. We have six opportunities per year to make big decisions about what to work on, and the rest of the time should chiefly be spent carrying out those short-term plans. By having clear expectations for communication, it’s easier for everyone to build trust in where we’re going and why.\n\nHeartbeats and Kickoffs are assigned to team leads well in advance of every cycle. Heartbeats, kickoffs, and ",
+            "score": 0.468144029378891,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "tions during planning/scoping. | Provides critical, actionable feedback on pull requests which ensures quality and consistency is upheld across the team. Demonstrates project management best practices. Ensures leadership is informed on team progress. Writes Heartbeats and Kickoffs. | Demonstrates long-term strategic thinking, working with leadership to communicate our engineering vision across teams and disciplines. |\n| *Planning* | Prioritizes daily work against team/project needs with regular ",
+            "score": 0.3856368958950043,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 643,
+    "output_tokens": 45,
+    "total_tokens": 688,
+    "embedding_cost": 5.2e-07,
+    "llm_cost": 0.00012345,
+    "total_cost_per_query": 0.00012397
+}
+{
+    "id": "g039",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.198545455932617,
+    "ideal_answer": "Shares max out after 6 years in the profit-sharing program, but they continue accruing up to 10 years for the liquidity pool.",
+    "generated_answer": "In the employee profit-sharing program, you max out your shares after 6 years, while in the employee liquidity pool, you max out your shares after 10 years.",
+    "question": "How does the maximum share accrual timeline differ between the employee profit-sharing program and the employee liquidity pool?",
+    "retrieved_context": [
+        {
+            "chunk": " distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees are eligible for shares in the liquidity pool after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary, and you max out your shares after 10 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January.\n\nThis Program does not have any set expiration date, but the company reserves the r",
+            "score": 0.601633608341217,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "sharing program if you resign or are terminated from 37signals before the distribution date.\n\n## Employee Liquidity Pool\n\nThere are no plans to sell 37signals or take the company public! But, in the slight chance of that happening, employees may be eligible to receive a portion of 10% of the value of the company if 37signals is sold or made public. That 10% would be divided into shares, and shares distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees ar",
+            "score": 0.5667880773544312,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "rom this program as not something to be counted upon, not something to be budgeted with, but as a true bonus. Year to year, profits and therefore the amount we’re able to share with employees may swing wildly or not be paid out at all.\n\nThis Program does not have any set expiration date, but the company reserves the right to amend it or cancel it at any time. You forfeit your shares in the profit sharing program if you resign or are terminated from 37signals before the distribution date.\n\n## Emp",
+            "score": 0.5311405658721924,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employees, which is distributed in shares based on tenure. Profits are distributed after the books are closed on the previous fiscal year, usually around March (e.g. 2025 profits distributed in March 2026).\n\nYou’re eligible to participate in profit sharing after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary at 37signals, and you’ll max out your ",
+            "score": 0.5296844840049744,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ccrue one share per month starting on your second anniversary at 37signals, and you’ll max out your shares at 6 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January. When you celebrate your 10th anniversary with the company, you receive an additional 10 bonus shares for the occasion. \n\nWe ask that you think of any compensation from this program as not something to be counted upon, not something to be budgeted with, but as a tr",
+            "score": 0.4649415612220764,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 667,
+    "output_tokens": 34,
+    "total_tokens": 701,
+    "embedding_cost": 4.2e-07,
+    "llm_cost": 0.00012044999999999999,
+    "total_cost_per_query": 0.00012086999999999999
+}
+{
+    "id": "g040",
+    "task_success": 0.2,
+    "groundedness": 0.6,
+    "retrieval_hit": 0.7,
+    "level": "hard_path",
+    "latency": 4.3666698932647705,
+    "ideal_answer": "A Junior Designer handles small-batch 2-week projects with a programmer, while a Lead Designer runs big-batch 4-6 week projects autonomously.",
+    "generated_answer": "A Junior Designer (L1) does not have specified project scope responsibilities, while a Lead Designer (L4) is responsible for managing complex, critical projects from concept to shipping with minimal oversight.",
+    "question": "According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?",
+    "retrieved_context": [
+        {
+            "chunk": "rs\n\n| Category | Designer (L2) | Senior Designer (L3) | Lead Designer (L4) | Principal Designer (L5) |\n| ----- | ----- | ----- | ----- | ----- |\n| **Skill** |  |  |  |  |\n| *Technical* | Your design sensibilities align with the 37signals brand and guiding principles but occasionally need some correcting from more senior designers. | Your design sensibilities align with the 37signals brand and guiding principles. | Your design sensibilities align with the 37signals brand and guiding principles. Y",
+            "score": 0.605009913444519,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "trengths and areas for development. Provides specific, well-considered feedback within area of expertise, when asked. Is able to disagree and commit. | Seeks constructive feedback on own work with a growth mindset. Has self-awareness about core strengths and areas for development. Provides developing oversight to senior, mid, and junior QA testers. Can disagree and commit. |\n\n\n# Titles for Designers\n\n| Category | Designer (L2) | Senior Designer (L3) | Lead Designer (L4) | Principal Designer (L5)",
+            "score": 0.5619679689407349,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "fic, material, constructive feedback on the work of more junior designers that deepens their knowledge across broad areas. | You define team standards and guidance. You're consistently sought by colleagues across the company for assistance with critical work or decisions. |\n\n\n# Titles for Ops\n\n| Category | Junior SRE (L1) | SRE (L2) | Senior SRE (L3) | Lead SRE (L4) | Principal SRE (L5) |\n| ----- | ----- | ----- | ----- | ----- | ----- |\n| **Skill** |  |  |  |  |  |\n| *Mastery* | Competent in 1-",
+            "score": 0.5396531820297241,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "r most complex, critical, big-batch projects (including new products and major product redesigns), taking them from concept to shipping as the sole designer (alongside one or more programmers). |\n| *Judgment* | You can set scope and manage small projects with minimal oversight or approval. You may need help determining how and when to cut scope. | You can set scope and manage your projects with minimal oversight or approval. You have a good sense for when to cut scope to deliver projects on time",
+            "score": 0.4915591776371002,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "d we'll decide to part ways.\n\nOnce you reach Senior, there is no expectation of further progression to Lead or Principal. In fact, most people will not achieve the Principal title! We see that level as reserved for people whose innovative work creates a resounding impact across the organization and even the industry. Those who do end up progressing all the way through our path usually have worked at 37signals for a decade or more.\n\nThe proficiencies expected of all of our major teams by level ar",
+            "score": 0.4788057804107666,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 709,
+    "output_tokens": 39,
+    "total_tokens": 748,
+    "embedding_cost": 5e-07,
+    "llm_cost": 0.00012974999999999998,
+    "total_cost_per_query": 0.00013025
+}
+{
+    "id": "g041",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.376983404159546,
+    "ideal_answer": "You may receive up to 24 weeks of combined monetary benefits from the Temporary Disability and Family Leave Insurance programs.",
+    "generated_answer": "As an expectant mother living in New Jersey, you might receive up to 24 weeks of combined monetary benefits from the Temporary Disability and Family Leave Insurance programs.",
+    "question": "If I am an expectant mother living in New Jersey, how many combined weeks of monetary benefits might I receive from the available state maternity programs?",
+    "retrieved_context": [
+        {
+            "chunk": "ty/), which may be comprised of two programs: Temporary Disability for expectant mothers when they need to stop working before and after giving birth; and Family Leave Insurance for newborn bonding. Together, these programs may provide up to 24 weeks of monetary benefits; job protection may be available under other laws.\n* [Family Leave Insurance](https://www.nj.gov/labor/myleavebenefits/worker/fli/index.shtml?open=caregiver) to care for a loved one, bond with a new child, or cope with domestic ",
+            "score": 0.6773677468299866,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "overed service personnel is deployed or about to be deployed on active duty, up to 12 weeks per benefit year, *or* to care for a family member who is service personnel with a serious health condition, up to 26 weeks per benefit year.\n\n## New Jersey Medical and Family Leave\n* Residents of New Jersey may be eligible for continuous or intermittent leave to care for themselves, a child, or other family member.\n* [Temporary Disability Insurance](https://www.nj.gov/labor/myleavebenefits/worker/tdi/) t",
+            "score": 0.5292424559593201,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "y member.\n* [Temporary Disability Insurance](https://www.nj.gov/labor/myleavebenefits/worker/tdi/) to manage your own physical or mental health condition unrelated to your work (including pregnancy and childbirth recovery). Temporary Disability Insurance provides monetary benefits but not job protection, up to 26 weeks.\n* [Maternity Coverage](https://www.nj.gov/labor/myleavebenefits/worker/maternity/), which may be comprised of two programs: Temporary Disability for expectant mothers when they n",
+            "score": 0.5098230838775635,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "-own-serious-health-condition) to manage your own serious health condition, up to 20 weeks per benefit year.\n* [Paid Family Leave for Family Care](https://www.mass.gov/info-details/pfml-about-family-leave-to-care-for-a-family-member) to care for a loved one with a serious health condition, up to 12 weeks per benefit year.\n* [Paid Family Leave for Bonding](https://www.mass.gov/info-details/pfml-about-family-leave-to-bond-with-a-child) with a child during the first 12 months after the child’s birt",
+            "score": 0.43396463990211487,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "nce](https://edd.ca.gov/en/disability/disability_insurance/) for when you're unable to work and lose wages due to a non-work-related illness or injury, pregnancy, childbirth, surgery, or alcohol or drug rehabilitation, up to 52 weeks. CA-DI offers monetary benefits, but not job protection.\n* [Paid Family Leave for Bonding](https://edd.ca.gov/en/disability/paid-family-leave/) with a new baby or after the placement of an adopted or foster child. CA-PFL does not provide job protection, only monetar",
+            "score": 0.42566511034965515,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 717,
+    "output_tokens": 32,
+    "total_tokens": 749,
+    "embedding_cost": 5.800000000000001e-07,
+    "llm_cost": 0.00012675,
+    "total_cost_per_query": 0.00012733
+}
+{
+    "id": "g042",
+    "task_success": 0.9,
+    "groundedness": 0.7,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.2550318241119385,
+    "ideal_answer": "Their coverage will end on the last day of the month in which their separation date falls.",
+    "generated_answer": "The company medical insurance coverage will terminate on the last day of the month of the employee's separation date, which is the 30th of that month.",
+    "question": "If an employee resigns on the 10th of the month, on what exact date will their company medical insurance coverage terminate?",
+    "retrieved_context": [
+        {
+            "chunk": "erminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\nEach pay period, you’ll see a payroll deduction for medical insurance:\n\n* Employee-only medical coverage: $96.05\n* Employee-partner medical coverage: $197.27\n* Employee-child(ren) medical coverage: $186.44\n* Employee-family medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through ",
+            "score": 0.5437483787536621,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Health Insurance for Staff Outside the US\n\nIf you’re outside of the US and pay out of pocket for health insurance, you can request reimbursement for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at ",
+            "score": 0.5163460969924927,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "r coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Vision Insurance\n\nVision insurance in the US is provided through MetLife. The company pays 100% of the premium. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered equally. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37si",
+            "score": 0.5034714937210083,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "979274).\n\n### Medical Insurance\n\nIn the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The company pays 75% of the premium and the employee pays the other 25%. Open enrollment is in November every year, with new coverage beginning December 1. Marriages and domestic partnerships are covered. You’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your sepa",
+            "score": 0.495380163192749,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatically on your final day of employment. Open enrollment is in November every year, and participants are auto-enrolled at that time.\n\n### Disability Insurance\n\n37signals provides MetLife Short Term and Long Term Disability policies to all US employees, at no cost to the employee. The Short Term policy may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calenda",
+            "score": 0.4390868544578552,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 677,
+    "output_tokens": 31,
+    "total_tokens": 708,
+    "embedding_cost": 5.2e-07,
+    "llm_cost": 0.00012014999999999999,
+    "total_cost_per_query": 0.00012067
+}
+{
+    "id": "g043",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.473574161529541,
+    "ideal_answer": "The company calculates shares based on exact months of tenure rather than full calendar years to prevent an unfair cliff.",
+    "generated_answer": "The profit-sharing calculation ensures fairness by basing shares on months of tenure, eliminating any unfair cliff between employees hired in December versus January. This means all employees accrue shares consistently regardless of their hire month.",
+    "question": "How does the profit-sharing calculation ensure that an employee hired in December isn't unfairly disadvantaged compared to one hired in January?",
+    "retrieved_context": [
+        {
+            "chunk": " policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employees, which is distributed in shares based on tenure. Profits are distributed after the books are closed on the previous fiscal year, usually around March (e.g. 2025 profits distributed in March 2026).\n\nYou’re eligible to participate in profit sharing after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary at 37signals, and you’ll max out your ",
+            "score": 0.5500006079673767,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees are eligible for shares in the liquidity pool after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary, and you max out your shares after 10 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January.\n\nThis Program does not have any set expiration date, but the company reserves the r",
+            "score": 0.5186089277267456,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ccrue one share per month starting on your second anniversary at 37signals, and you’ll max out your shares at 6 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January. When you celebrate your 10th anniversary with the company, you receive an additional 10 bonus shares for the occasion. \n\nWe ask that you think of any compensation from this program as not something to be counted upon, not something to be budgeted with, but as a tr",
+            "score": 0.49071183800697327,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "rom this program as not something to be counted upon, not something to be budgeted with, but as a true bonus. Year to year, profits and therefore the amount we’re able to share with employees may swing wildly or not be paid out at all.\n\nThis Program does not have any set expiration date, but the company reserves the right to amend it or cancel it at any time. You forfeit your shares in the profit sharing program if you resign or are terminated from 37signals before the distribution date.\n\n## Emp",
+            "score": 0.4814959168434143,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "our manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet insurance through Figo at a 10% discount. There are no set rates, and you can visit our portal on [Figo’s website](https://figopetinsurance.com) to get your quote and sign up. There’s no open enrollment period to sign up for pet insurance, and 37signals doesn't administer or contribute towards your policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employ",
+            "score": 0.4385365843772888,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 672,
+    "output_tokens": 40,
+    "total_tokens": 712,
+    "embedding_cost": 4.800000000000001e-07,
+    "llm_cost": 0.0001248,
+    "total_cost_per_query": 0.00012528
+}
+{
+    "id": "g044",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.437846899032593,
+    "ideal_answer": "A SIP Coordinator is additionally responsible for setting cycle priorities, liaising with other project teams, and maintaining general oversight of team resources.",
+    "generated_answer": "A SIP Coordinator is responsible for setting cycle priorities, liaising with other project teams, and maintaining general oversight of team resources, which are specific administrative responsibilities not typically held by a regular tech lead.",
+    "question": "What specific administrative responsibilities does a SIP Coordinator have that a regular tech lead does not?",
+    "retrieved_context": [
+        {
+            "chunk": "ect.\n- Reviewing a report's on-call work and handoff after every shift.\n- Providing People Ops with the key input to annual performance reviews.\n- Identifying and escalating slips in performance or process to People Ops.\n\nA tech lead on the SIP team also acts as SIP Coordinator. They're responsible for setting cycle priorities, liaising with other project teams, and maintaining general oversight of team resources.\n\n## Individual Contributor Expectations\n\n| Category | Junior Programmer (L1) | Pro",
+            "score": 0.692308783531189,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "roblem. Significant technical contributor to problem resolution; demonstrates consistent maturity in communication and demeanor under stress. | Fully capable of leading critical incident response. Coordinates internal and external responses to major issues. Leads problem resolution via emergency procedures. |\n| *Tech and Tooling* | Uses our most common tools & systems in day to day work. | Familiar with all the major tools, systems, and documentation. | Subject matter expert in at least one of o",
+            "score": 0.4812221825122833,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "s. | Oversees performance management for CS Managers. Assists Managers with administering PIPs, performing terminations, onboarding & training new hires, recommending promotions, and managing performance lags. Able to act as ultimate authority for all team performance management and make accurate judgment calls that reflect the needs of the team & company. |\n| *Mastery* | Capable of shaping, pitching, and executing support projects that add value to team skills and tooling, team/company processe",
+            "score": 0.4748958945274353,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "l issues independently, with support from on-call. | Able to diagnose and escalate all technical issues appropriately. Capable of correcting many customer technical issues independently. |\n| *Scope* | Works primarily on customer communication; no project work or limited involvement. | Participates in project work with oversight from a senior teammate. | Works independently on small projects and are a reliable contributor to larger projects. | Elevates team and company standards through developin",
+            "score": 0.47343114018440247,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "issues across multiple systems with minimal assistance. Can be relied upon to lead the resolution of bugs or minor incidents related to their work or area of expertise. | Can recognize and raise major incidents and lead the response from inception to resolution. | Can lead the resolution of any engineering problem in their discipline. Is a significant technical contributor to problem resolution; demonstrates consistent maturity in communication and demeanor under stress. | Fully capable of leadi",
+            "score": 0.47191187739372253,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 596,
+    "output_tokens": 39,
+    "total_tokens": 635,
+    "embedding_cost": 3.4000000000000003e-07,
+    "llm_cost": 0.00011279999999999999,
+    "total_cost_per_query": 0.00011313999999999999
+}
+{
+    "id": "g045",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "hard_path",
+    "latency": 4.0989251136779785,
+    "ideal_answer": "The maximum severance payout an employee can receive is capped at 4 months of severance pay.",
+    "generated_answer": "The absolute maximum severance payout duration an employee can receive is 4 months, which is equivalent to 16 weeks of pay.",
+    "question": "Based on the severance calculation of 2 additional weeks per year of service after the first year, what is the absolute maximum severance payout duration an employee can receive?",
+    "retrieved_context": [
+        {
+            "chunk": "ble for a severance package. In most cases, if you've been with the company for less than 1 year, you'll be offered a lump sum payment equivalent to 4 weeks pay. If you've been with the company for over 1 year, you'll be offered an additional 2 weeks pay for every year of employment, with a maximum of 4 months of severance pay.\n\nThe package will also include health insurance for you and your dependents if you’ve been on our policies for the same time periods, compensation for unused vacation tim",
+            "score": 0.6260476112365723,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "may replace up to 70% of your salary, up to 12 weeks and up to $3,000 per week. There is a 7-calendar-day waiting period for Short Term Disability. The Long Term policy may replace up to 60% of your salary, up to $12,000 per month. There's a 90 day waiting period for Long Term Disability.\n\nYou’re eligible for coverage on your first day of employment, and the policies will terminate on your final day of employment.\n\nMore information about the policies and filing claims can be found [in Basecamp](",
+            "score": 0.4478051960468292,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.4279841184616089,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees are eligible for shares in the liquidity pool after two years of working at 37signals. You’ll accrue one share per month starting on your second anniversary, and you max out your shares after 10 years. We calculate shares based on months of tenure so there’s no unfair cliff between being hired in December vs January.\n\nThis Program does not have any set expiration date, but the company reserves the r",
+            "score": 0.42194047570228577,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "overed service personnel is deployed or about to be deployed on active duty, up to 12 weeks per benefit year, *or* to care for a family member who is service personnel with a serious health condition, up to 26 weeks per benefit year.\n\n## New Jersey Medical and Family Leave\n* Residents of New Jersey may be eligible for continuous or intermittent leave to care for themselves, a child, or other family member.\n* [Temporary Disability Insurance](https://www.nj.gov/labor/myleavebenefits/worker/tdi/) t",
+            "score": 0.4170066714286804,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 689,
+    "output_tokens": 26,
+    "total_tokens": 715,
+    "embedding_cost": 6.800000000000001e-07,
+    "llm_cost": 0.00011894999999999999,
+    "total_cost_per_query": 0.00011962999999999999
+}
+{
+    "id": "g046",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "edge_path",
+    "latency": 4.162656784057617,
+    "ideal_answer": "No, the company does not pay out for unused sick time upon resignation or termination.",
+    "generated_answer": "No, 37signals does not pay out for unused sick time upon resignation or termination.",
+    "question": "Will the company pay me for my accumulated, unused sick time if I decide to resign next month?",
+    "retrieved_context": [
+        {
+            "chunk": " they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37signals will pay you the monetary equivalent of those unused days only if your unused sabbatical was earned within the previous 12 months.\n\n### Paid Sick Time\n\nWe don’t offer a bank of sick days, nor do we ask you to track your sick days. When you’re sick, please notify your manager as soon as you know you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness o",
+            "score": 0.6279807090759277,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " you’ll be out, and for how long you expect to be out.\n\nIf you’ll be away from work due to illness or injury for more than 7 consecutive work days, you may be required to file a short-term disability claim.\n\n37signals does not pay out for unused sick time upon resignation or termination.\n\nYour manager will check in with you if you’re taking frequent unplanned sick days. Excessive use of sick time may result in disciplinary measures. If you have a medical condition that you know will take you awa",
+            "score": 0.57375568151474,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.5656105279922485,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "from 37signals with vacation days in your bank, you’ll be paid the monetary equivalent for those unused days (prorated at the time of your departure). Unused holidays are not paid upon termination or resignation.\n\n### Sabbatical\n\nIn addition to annual PTO and holidays, every *three* years employees may take a 6-week paid sabbatical. Give your team a heads-up, preferably three months in advance, so they can coordinate. If you’re terminated or resign from 37signals with an unused sabbatical, 37sig",
+            "score": 0.5388387441635132,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ble for a severance package. In most cases, if you've been with the company for less than 1 year, you'll be offered a lump sum payment equivalent to 4 weeks pay. If you've been with the company for over 1 year, you'll be offered an additional 2 weeks pay for every year of employment, with a maximum of 4 months of severance pay.\n\nThe package will also include health insurance for you and your dependents if you’ve been on our policies for the same time periods, compensation for unused vacation tim",
+            "score": 0.5072465538978577,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 683,
+    "output_tokens": 18,
+    "total_tokens": 701,
+    "embedding_cost": 4e-07,
+    "llm_cost": 0.00011325,
+    "total_cost_per_query": 0.00011365
+}
+{
+    "id": "g047",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "edge_path",
+    "latency": 4.437020540237427,
+    "ideal_answer": "No, Android devices are unmanaged, and company policy strictly forbids storing code or secrets on unmanaged devices.",
+    "generated_answer": "No, it is not permissible to clone the company's code repository onto your personal Android tablet, as it is an unmanaged device and storing 37signals code or secrets on it is not allowed. You should only access secure systems on a Kandji-managed Mac or an Omarchy Linux machine.",
+    "question": "Is it permissible to clone the company's code repository onto my personal Android tablet if I just want to fix a bug over the weekend?",
+    "retrieved_context": [
+        {
+            "chunk": "al data on your 37signals-issued computer. You should maintain a separate, personally-owned machine if you need a home computer. The company reserves the right to, and may be required to, seize your computer or its data at any point in response to subpoenas, lawsuits, or security incidents.\n\n## Mobile devices and Windows\n\nDevices running Android, iOS/iPadOS, and Windows are currently unmanaged. It’s fine to install our BC4 and HEY apps on these devices to access work projects and email, but sinc",
+            "score": 0.4330654442310333,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " managed process like Kandji.\n\n## Access to code and secrets\n\nKnowing our devices are safe and secure allows us to entrust our work computers with access to sensitive systems like Queenbee, and our internal VPN and remote servers. This means installing the VPN, checking out 37signals code, and storing secrets must only be done on a work device, not a personal device.\n\nPlease do not keep any personal data on your 37signals-issued computer. You should maintain a separate, personally-owned machine ",
+            "score": 0.40191906690597534,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "’s fine to install our BC4 and HEY apps on these devices to access work projects and email, but since they’re unmanaged – and therefore ‘untrusted’ – it’s not okay to store 37signals code or secrets on them. If you're coding or accessing secure systems, you should be doing so on a Kandji-managed Mac or an Omarchy Linux machine.\n\n## FAQ\n\nThere are many questions that arise from IT policies such as this, so we've written [an FAQ in BC4](https://3.basecamp.com/2914079/buckets/31986799/documents/604",
+            "score": 0.3733033537864685,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ool for ensuring your work Mac laptop is safe and secure. We still run it, but it's gradually being superceded by Kandji. When you’re given access to the company’s GitHub account, you can run Shipshape to be sure you’re up to code. Shipshape will also test your machine periodically to let you know (and our SIP team know) if your machine springs a leak and needs bailing out.\n\n[github.com/basecamp/shipshape 🔒](https://github.com/basecamp/shipshape)\n\n\n# Our Rituals\n\n## Meet-ups\n\nThe entire company ",
+            "score": 0.3610534071922302,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "me?\n* Does it require you to be away during times when you’re needed at work?\n* Is it another paid gig that employs the same skills 37signals is paying you for?\n\nIn general, we’d like to be lenient within reason, but we’re going to be strict if we see it impact your time, attention, or performance here at work.\n\nIt’s hard to come up with one-size fits all rules. If you’re in doubt, please reach out to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the diff",
+            "score": 0.3246040642261505,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 712,
+    "output_tokens": 57,
+    "total_tokens": 769,
+    "embedding_cost": 5.4e-07,
+    "llm_cost": 0.00014099999999999998,
+    "total_cost_per_query": 0.00014153999999999998
+}
+{
+    "id": "g048",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "edge_path",
+    "latency": 4.237318754196167,
+    "ideal_answer": "No, taking on outside work that pulls your attention or requires timely support during your standard workday is a conflict of interest and is not allowed.",
+    "generated_answer": "No, launching a side business app that requires providing timely customer support will impact your performance at work, which is a problem.",
+    "question": "Can I launch a side business app if I just need to quickly answer a few customer support emails for it during my normal work hours?",
+    "retrieved_context": [
+        {
+            "chunk": " business that’s different from your day job, as long as the commitment is only a few hours a week. If you come to work exhausted because you’re trying to start a full-time business on the side, it’s going to impact your performance here.\n4. Serve as an advisor for another company, or be on a board, as long as there’s no conflict of interest. The time commitment must be under a few hours a month. And if there’s a scheduling conflict, 37signals gets priority.\n5. Do volunteer or occasional pro-bon",
+            "score": 0.5711897015571594,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ttention from work. For example, if you wanted to launch an app, but the app requires providing timely customer support to people who use the app, that’s going to eat into your day here at work. That would ultimately be a problem.\n\n## In general\n\nHere are a few guiding principles about whether something could be a problem:\n\n* Is it competitive?\n* Does it occupy a disproportionate amount of your time?\n* Does it require you to be away during times when you’re needed at work?\n* Is it another paid g",
+            "score": 0.5471410155296326,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "ere there may be a conflict of interest (a competitor, a product tangentially related to 37signals, etc).\n4. Be aggressive in marketing your availability for side work. If something comes to you through a friend or some connection, fine, but aggressively promoting something on the side will ultimately result in a conflict of interest here at work.\n5. Take on anything outside of work that’ll pull attention from work. For example, if you wanted to launch an app, but the app requires providing time",
+            "score": 0.5265911221504211,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " you know. For example, if you want to work on a friend’s website, or a design or writing project for something you’re involved with, that’s fine.\n2. An occasional speaking gig, free or paid. Someone’s going to pay you to give a talk somewhere? That’s fine as long as it doesn’t involve multiple days off for travel (unless you use your own personal vacation time against this travel time).\n3. A side business that’s different from your day job, as long as the commitment is only a few hours a week. ",
+            "score": 0.4845864772796631,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "me?\n* Does it require you to be away during times when you’re needed at work?\n* Is it another paid gig that employs the same skills 37signals is paying you for?\n\nIn general, we’d like to be lenient within reason, but we’re going to be strict if we see it impact your time, attention, or performance here at work.\n\nIt’s hard to come up with one-size fits all rules. If you’re in doubt, please reach out to your manager.\n\n\n# Our Internal Systems\n\nBesides the customer-facing applications, like the diff",
+            "score": 0.4579422175884247,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 702,
+    "output_tokens": 25,
+    "total_tokens": 727,
+    "embedding_cost": 5.4e-07,
+    "llm_cost": 0.0001203,
+    "total_cost_per_query": 0.00012084
+}
+{
+    "id": "g049",
+    "task_success": 1.0,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "edge_path",
+    "latency": 4.102722883224487,
+    "ideal_answer": "You will not be eligible for severance if terminated for cause, such as insubordination, unless management determines otherwise.",
+    "generated_answer": "If you are fired for insubordination, you will not be eligible for a severance package unless otherwise determined by management.",
+    "question": "If I am fired for insubordination after working at the company for five years, what severance package will I receive?",
+    "retrieved_context": [
+        {
+            "chunk": "ble for a severance package. In most cases, if you've been with the company for less than 1 year, you'll be offered a lump sum payment equivalent to 4 weeks pay. If you've been with the company for over 1 year, you'll be offered an additional 2 weeks pay for every year of employment, with a maximum of 4 months of severance pay.\n\nThe package will also include health insurance for you and your dependents if you’ve been on our policies for the same time periods, compensation for unused vacation tim",
+            "score": 0.6243622899055481,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "dents if you’ve been on our policies for the same time periods, compensation for unused vacation time, and compensation for unused sabbatical time if applicable (1 year look back).\n\nCompensation for unused PTO is calculated using your hourly rate. In return, you’ll be asked for a general release of liabilities and other standard employment termination terms. If you're terminated for cause; such as misconduct, violation of company policies, insubordination or substance abuse while working, you wi",
+            "score": 0.5109429359436035,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": " misconduct, violation of company policies, insubordination or substance abuse while working, you will not be eligible for severance unless otherwise determined by management.\n\n\n# State Medical and Family Leave Provisions\n\nBelow are states that have Paid Medical and Family Leave provisions and in which 37signals has employees. If you work in one of the following states and contribute to these programs, you may qualify for leave. More detailed explanations of these benefits and their workplace po",
+            "score": 0.49868276715278625,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "sharing program if you resign or are terminated from 37signals before the distribution date.\n\n## Employee Liquidity Pool\n\nThere are no plans to sell 37signals or take the company public! But, in the slight chance of that happening, employees may be eligible to receive a portion of 10% of the value of the company if 37signals is sold or made public. That 10% would be divided into shares, and shares distributed amongst employees based on their tenure at the time of the sale/offering.\n\nEmployees ar",
+            "score": 0.4410812258720398,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "Everyone on Support (EOS). Talking directly to customers helps us realize what’s wrong and what’s right with our products. You’ll always have access to our wonderful Support team if you need help writing clear and correct answers to customer questions through Help Scout, our support response tool.\n\n\n# Severance Packages\n\nIf your employment or contract with 37signals is terminated, you may be eligible for a severance package. In most cases, if you've been with the company for less than 1 year, yo",
+            "score": 0.43477120995521545,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 651,
+    "output_tokens": 25,
+    "total_tokens": 676,
+    "embedding_cost": 5e-07,
+    "llm_cost": 0.00011265,
+    "total_cost_per_query": 0.00011315
+}
+{
+    "id": "g050",
+    "task_success": 0.95,
+    "groundedness": 1.0,
+    "retrieval_hit": 1.0,
+    "level": "edge_path",
+    "latency": 4.221581935882568,
+    "ideal_answer": "No, the company only offers access to a 10% discount and does not administer or contribute financially toward the policy.",
+    "generated_answer": "No, 37signals does not administer or contribute towards your pet insurance policy purchased through Figo.",
+    "question": "Does 37signals provide a matching contribution if I purchase pet insurance through Figo?",
+    "retrieved_context": [
+        {
+            "chunk": "our manager to discuss that special case.\n\n## Pet Insurance\n\nEveryone has the option to purchase pet insurance through Figo at a 10% discount. There are no set rates, and you can visit our portal on [Figo’s website](https://figopetinsurance.com) to get your quote and sign up. There’s no open enrollment period to sign up for pet insurance, and 37signals doesn't administer or contribute towards your policy.\n\n## Employee Profit Sharing\n\n37signals shares 10% of its annual company profits with employ",
+            "score": 0.7220350503921509,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "side the US, 37signals will match what you contribute to a retirement account in your home country, up to 6% of your salary. In these cases, 37signals will pay you directly via your monthly invoice. It’s up to you to invest that payment and maintain administration of the retirement account and its taxes. You may be asked to provide documentation to support your request for a match.\n\n## Flexible Spending Account (FSA)\n\nThe FSA is an account where you can set aside pre-tax money for out-of-pocket ",
+            "score": 0.5645881295204163,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at the amount 37signals pays per employee per month on the US employee group plan. You may be asked to provide documentation to support your request for reimbursement.\n\n### Life Insurance\n\n37signals offers a $400,000 life insurance/AD+D policy to all staff through MetLife. The company pays 100% of the premium. You’re eligible for coverage on your first day of employment, and it’s terminated automatic",
+            "score": 0.5531499981880188,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "’re eligible for coverage on your first day of employment. If you are terminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\n### Health Insurance for Staff Outside the US\n\nIf you’re outside of the US and pay out of pocket for health insurance, you can request reimbursement for 75% of your insurance payments on your monthly invoice. Your monthly reimbursement is capped at ",
+            "score": 0.5064284205436707,
+            "filename": "basecamp_handbook.md"
+        },
+        {
+            "chunk": "erminated or resign from 37signals, your coverage will end on the last day of the month of your separation date and you may be eligible for continued coverage after that (COBRA).\n\nEach pay period, you’ll see a payroll deduction for medical insurance:\n\n* Employee-only medical coverage: $96.05\n* Employee-partner medical coverage: $197.27\n* Employee-child(ren) medical coverage: $186.44\n* Employee-family medical coverage: $287.65\n\n### Dental Insurance\n\nDental insurance in the US is provided through ",
+            "score": 0.496064692735672,
+            "filename": "basecamp_handbook.md"
+        }
+    ],
+    "input_tokens": 672,
+    "output_tokens": 20,
+    "total_tokens": 692,
+    "embedding_cost": 3.4000000000000003e-07,
+    "llm_cost": 0.0001128,
+    "total_cost_per_query": 0.00011314
+}

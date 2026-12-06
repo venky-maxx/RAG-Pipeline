@@ -22,8 +22,10 @@ from abc import ABC, abstractmethod
 from importlib.resources import path
 import os
 import json
+from time import time
 
 import aiofiles
+from httpx2 import query
 from sympy import denom
 from torch import chunk
 from config.settings import settings
@@ -42,18 +44,16 @@ class BaseRetriever(ABC):
 class DenseRetriever(BaseRetriever):
 
     def __init__(self, reranker=None):
-        #self.vector_store = vector_store
-        self.reranker = reranker
+        pass
 
 
     async def retrieve(self, query: str, top_k: int = 5) -> list[dict]:
-    
-        logger.info(f"Retrieving results for query: '{query}'")
 
         try:
             fetch_k = top_k * 4 if settings.RERANKER_USE else top_k
-            query_embedding = await ModelSelector.query_get_embedded(query)
-            logger.info(f"Query is embedded")
+            query_embedding = (await ModelSelector.query_get_embedded(query)).data[0].embedding
+            query_embedding_tokens = (await ModelSelector.query_get_embedded(query)).usage.prompt_tokens
+            logger.info(f"Embedded for the query '{query}'")
 
             async def _load_vector_store(path: str) -> dict:
                 if not os.path.exists(path):
@@ -99,28 +99,31 @@ class DenseRetriever(BaseRetriever):
                 encoder_results.sort(key=lambda x: x["score"], reverse=True)
                 return encoder_results[:fetch_k] if fetch_k is not None else encoder_results
             
-            
-
             # If a reranker is defined, re-rank the results
 
-            if settings.RERANKER_USE:   
+            if settings.RERANKER_USE:
+                logger.info("Reranker is enabled")   
                 encoder_results = await _chunks_scores(query_embedding, fetch_k)
                 results_k = CrossEncoderReranker(settings.RERANKER_MODEL).rerank(query, encoder_results, fetch_k)
                 top_retrieved = results_k
             else:
-                logger.info("Reranker is disabled")
                 encoder_results = await _chunks_scores(query_embedding, fetch_k)
-                logger.info(f"Top score is {encoder_results[0]["score"]}")
                 top_retrieved = encoder_results[:fetch_k]
 
-            return top_retrieved
+            logger.info(f"Top chunks retrieved for the query '{query}'")
+            return top_retrieved, query_embedding_tokens
         
         except Exception as e:
             logger.error(f"Error retrieving results for query '{query}': {str(e)}")
             raise
 
+        
+
 
 if __name__ == "__main__":
+    start_time = time()
     app = DenseRetriever()
     asyncio.run(app.retrieve("Your query here", top_k=settings.TOP_K))
+    end_time = time()
+    logger.info(f"Total execution time: {end_time - start_time} seconds")
 

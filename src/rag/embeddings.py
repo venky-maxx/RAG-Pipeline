@@ -1,10 +1,18 @@
+from time import time
+
+
 from abc import ABC, abstractmethod
 import ollama
+start_time = time()
 from config.settings import settings
 from openai import AsyncOpenAI, api_key, base_url
+import asyncio
+
 
 from config.logging_config import logger
 
+end_time = time()
+logger.info(f"Total execution time for imports: {end_time - start_time} seconds")
 
 class BaseEmbedding(ABC):
 
@@ -35,7 +43,8 @@ class OpenAIEmbedding(BaseEmbedding):
             input = chunk,
             model = settings.OPENAI_EMBEDDING_MODEL
             )
-        return response.data[0].embedding
+        #return response.data[0].embedding
+        return response
 class OllamaEmbedding(BaseEmbedding):
 
     def __init__(self):
@@ -72,3 +81,12 @@ class ModelSelector:
 
         embedding = await model.query_embeddings(query)
         return embedding
+
+
+if __name__ == "__main__":
+    
+    query = "This is a query."
+    asyncio.run(ModelSelector.query_get_embedded(query))
+    end_time = time()
+    logger.info(f"Total execution time: {end_time - start_time} seconds")
+

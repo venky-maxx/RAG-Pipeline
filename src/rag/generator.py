@@ -15,7 +15,7 @@ Methods:
 """
 
 import math
-import sys
+from time import time
 import token
 
 from rag.retriever import DenseRetriever
@@ -65,8 +65,10 @@ class LLMGenerator:
 
 
 
-    async def generate_text(self, prompt: str) -> str:
+    async def generate_text(self, query: str, retrieved_context: list[dict]) -> str:
         """Generic method to generate text given a prompt (e.g. for query augmentation)."""
+        
+        prompt, final_context_str = self._build_prompt(query, retrieved_context)
         logger.info(f"Generating text using {self.source} ({self.model})")
         try:
             if self.source == "openai":
@@ -91,6 +93,7 @@ class LLMGenerator:
     async def generate_answer(
         self, query: str, retrieved_context: list[dict], return_usage: bool = False
     ):
+        
         prompt, final_context_str = self._build_prompt(query, retrieved_context)
         logger.info(f"Generating answer using {self.source} ({self.model})")
 
@@ -102,7 +105,10 @@ class LLMGenerator:
                     temperature=settings.OPENAI_TEMPERATURE,
                     logprobs=True,
                 )
-                answer = response.choices[0].message.content
+                answer = response
+                #answer = response.choices[0].message.content
+                return answer
+        
 
                 confidence = 1.0
                 if (
@@ -164,6 +170,7 @@ class LLMGenerator:
             logger.error(f"Error generating answer: {e}")
             raise
 
+
     async def generate_stream(self, query: str, retrieved_context: list[dict]):
         prompt, final_context_str = self._build_prompt(query, retrieved_context)
 
@@ -190,9 +197,13 @@ class LLMGenerator:
 
 
 if __name__ == "__main__":
+    start_time = time()
     import asyncio
     from config.settings import settings
-
+    end_time = time()
+    logger.info(f"Total execution time: {end_time - start_time} seconds")
+    
+    start_time = time()
     async def main():
         generator = LLMGenerator()
         query = "I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?"
@@ -202,3 +213,5 @@ if __name__ == "__main__":
 
 
     asyncio.run(main())
+    end_time = time()
+    logger.info(f"Total execution time: {end_time - start_time} seconds")

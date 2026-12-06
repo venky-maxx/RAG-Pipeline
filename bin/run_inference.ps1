@@ -47,5 +47,5 @@ Write-Host "=========================================="
 # Run the python pipeline script
 #python -m pipeline.inference $args[0]
 
-$Query = "I heard dental insurance covering 90% of premium, does medical insurance also converd 90%? or anything to be paid from my side?"
+$Query = "I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?"
 python -m pipeline.inference $Query
