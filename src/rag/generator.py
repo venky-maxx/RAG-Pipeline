@@ -209,8 +209,8 @@ if __name__ == "__main__":
         query = "I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?"
         
         retrieved_context = await DenseRetriever().retrieve(query, top_k=settings.TOP_K)  # Replace with actual retrieved context if available
-        print(await generator.generate_answer(query, retrieved_context))
-
+        answer = await generator.generate_answer(query, retrieved_context)
+        print(answer.choices[0].message.content)
 
     asyncio.run(main())
     end_time = time()

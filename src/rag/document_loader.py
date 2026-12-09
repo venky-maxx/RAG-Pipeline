@@ -55,3 +55,5 @@ class DocumentLoaderFactory:
             md_ldr = MarkdownLoader()    
             return await md_ldr.load(file_path)         
 
+if __name__ == "__main__":
+    doc = asyncio.run(DocumentLoaderFactory.get_loader("data/temp/basecamp_handbook.md"))

@@ -177,11 +177,9 @@ def aggregate_metrics(results):
 
 if __name__ == "__main__":
     
-    golden_dataset = load_golden_set(Path(settings.GOLDEN_SET_PATH)) 
+    golden_dataset = load_golden_set(Path(settings.GOLDEN_SET)) 
+    golden_dataset = golden_dataset[:2]  # Limit to first 2 entries for testing
     results = asyncio.run(run_golden_inference(golden_dataset))   # Inferencing golden dataset + Judge evaluation
 
-    with open(Path(settings.GOLDEN_SET_PATH_EVAL), "r", encoding="utf-8") as f:
-        golden_dataset = [json.loads(line) for line in f]
-
-    aggregated_metrics = aggregate_metrics(golden_dataset)
+    aggregated_metrics = aggregate_metrics(results)
     logger.info(f"Aggregated metrics: {aggregated_metrics}")

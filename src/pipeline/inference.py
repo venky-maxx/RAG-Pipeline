@@ -18,14 +18,15 @@ class InferencePipeline:
 
             response = await generator.generate_answer(query, retrieved_context)
             logger.info(f"Generated answer: {response.choices[0].message.content}")
+            return response.choices[0].message.content
 
         except Exception as e:
             logger.error(f"Error running inference pipeline: {e}")
 
         
 async def main():
-    query = sys.argv[1]
-    #query = "What is the capital of France?"
+    #query = sys.argv[1]
+    query = "What is the medicalinsurance in our company ?"
     pipeline = InferencePipeline()
     await pipeline.run(query)
     

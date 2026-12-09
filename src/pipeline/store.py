@@ -21,7 +21,7 @@ from config.settings import settings
 from rag.embeddings import ModelSelector
 from pathlib import Path
 import os
-from rag.vector_store import JsonVectorStore
+from rag.vector_store import VectorStoreFactory
 from config.logging_config import logger
 
 class DocumentIngestionPipeline:
@@ -29,11 +29,11 @@ class DocumentIngestionPipeline:
     def __init__(self):
         print("Document Ingestion Pipeline initialized!")
 
-    async def ingest_file(self, file_path: str):
-        file_path = Path(file_path)
+    async def ingest_file(self, file: str):
+        filepath = Path(file)
         
         logger.info(f"Ingesting file....")
-        get_content = await DocumentLoaderFactory.get_loader(file_path)
+        get_content = await DocumentLoaderFactory.get_loader(filepath)
 
         logger.info(f"Chunking file....")
         chunker = SlidingWindowChunking(chunk_size = settings.CHUNK_SIZE, overlap = settings.CHUNK_OVERLAP)
@@ -43,8 +43,8 @@ class DocumentIngestionPipeline:
         embeddings = await ModelSelector.get_embedded(chunks)
 
         logger.info(f"Vector store initialized....")
-        vector_store = JsonVectorStore(settings.VECTOR_STORE_PATH, chunks, embeddings, file_path)
-        vector_store.store()
+        vector_store = VectorStoreFactory.get_vector_store()
+        vector_store.store(filepath, chunks, embeddings)
         logger.info("Vector stored")
 
         
@@ -53,7 +53,7 @@ class DocumentIngestionPipeline:
         files = list(files_path.rglob("*"))  # Recursively find all files
         
         for file in files:
-            if file.is_file():
+            if file.is_file() and file.name != ".gitkeep":
                 await self.ingest_file(file)
                 
 async def main():

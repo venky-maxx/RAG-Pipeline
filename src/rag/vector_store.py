@@ -37,17 +37,14 @@ class JsonVectorStore(BaseVectorStore):
         
     #checking the existence of the vector store file and loading the existing data if present.
 
-    def __init__(self, vector_store_path, chunks, embeddings, raw_doc_file_path):
-        self.vector_store_path = vector_store_path
-        self.chunks = chunks
-        self.embeddings = embeddings
-        self.raw_doc_file_path = raw_doc_file_path
-
-    def store(self):
+    def __init__(self, json_vector_store_path):
+        self.json_vector_store_path = json_vector_store_path
+        
+    def store(self, filepath: Path, chunks: list[str], embeddings: list[list[float]]):
         #checking the existence of the vector store file and loading the existing data if present.
         data = {}
-        if os.path.exists(settings.VECTOR_STORE_PATH):
-            with open(settings.VECTOR_STORE_PATH, 'r', encoding="utf-8") as f:
+        if os.path.exists(self.json_vector_store_path):
+            with open(self.json_vector_store_path, 'r', encoding="utf-8") as f:
                 try:
                     data = json.load(f)
                 except json.JSONDecodeError: 
@@ -55,12 +52,12 @@ class JsonVectorStore(BaseVectorStore):
 
         #creating a record of chunks and embeddings to store in the vector store.
         record = []
-        for chunk, embedding in zip(self.chunks, self.embeddings):
+        for chunk, embedding in zip(chunks, embeddings):
             record.append({"chunk": chunk, "embedding": embedding})
         
         
-            file_name = self.raw_doc_file_path.name
-            file_type = self.raw_doc_file_path.suffix.lower().lstrip('.')
+            file_name = filepath.name
+            file_type = filepath.suffix.lower().lstrip('.')
         
             data[file_name] = {
                 "file_name": file_name,
@@ -69,11 +66,63 @@ class JsonVectorStore(BaseVectorStore):
             }
         
             #writing the updated data back to the vector store file.
-            with open(settings.VECTOR_STORE_PATH, 'w', encoding="utf-8") as f:
+            with open(self.json_vector_store_path, 'w', encoding="utf-8") as f:
                 json.dump(data, f, indent=4, ensure_ascii=False)
             
 
+class ChromaDBStore(BaseVectorStore):
+    def __init__(self, persist_directory):
+        import chromadb
+        self.persist_directory = persist_directory
+        os.makedirs(self.persist_directory, exist_ok=True)
+        self.client = chromadb.PersistentClient(path=self.persist_directory)
+        self.collection = self.client.get_or_create_collection(settings.CHROMA_DB_COLLECTION_NAME)
+
+    def store(self, filename:Path, chunks:list[str], embeddings:list[list[float]]):
+
+        file_name = filename.name
+        # Prepare the data for insertion
+        ids = [f"{file_name}_{i}" for i in range(len(chunks))]
+        metadatas = [{"filename": file_name} for i in range(len(chunks))]
+
+        self.collection.upsert(
+            ids=ids,
+            embeddings=embeddings,
+            metadatas=metadatas,
+            documents=chunks
+        )
 
 
-   
+class PineconeStore(BaseVectorStore):
+    pass
 
+class QdrantStore(BaseVectorStore):
+    pass
+
+
+class VectorStoreFactory:
+    @staticmethod
+    def get_vector_store() -> BaseVectorStore:
+        from config.settings import settings
+
+        store_type = getattr(settings, "VECTOR_STORE_TYPE").lower()
+
+        if store_type == "json":
+            return JsonVectorStore(json_vector_store_path=settings.JSON_VECTOR_STORE_PATH)
+        elif store_type == "chromadb":
+            return ChromaDBStore(persist_directory=settings.CHROMA_DB_PERSIST_DIRECTORY)
+        
+        
+        elif store_type == "pinecone":
+            return PineconeStore(
+                api_key=settings.PINECONE_API_KEY,
+                index_name=settings.PINECONE_INDEX_NAME,
+            )
+        elif store_type == "qdrant":
+            return QdrantStore(
+                url=settings.QDRANT_URL,
+                api_key=settings.QDRANT_API_KEY,
+                collection_name=settings.QDRANT_COLLECTION,
+            )
+        else:
+            raise ValueError(f"Unknown vector store type: {store_type}")

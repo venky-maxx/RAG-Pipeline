@@ -15,7 +15,12 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ENV_FILE_PATH, env_file_encoding="utf-8", extra="ignore")
 
     FILES_PATH: str=""
-    VECTOR_STORE_PATH: str=""
+    VECTOR_STORE_TYPE: str="json"
+    JSON_VECTOR_STORE_PATH: str=""
+
+    CHROMA_DB_PERSIST_DIRECTORY: str=""
+    CHROMA_DB_COLLECTION_NAME: str=""
+
     GOLDEN_SET: str=""
     GOLDEN_SET_EVAL_RESULTS: str=""
     THRESHOLD_DICT: str=""

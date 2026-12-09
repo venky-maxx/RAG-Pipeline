@@ -45,6 +45,7 @@ class OpenAIEmbedding(BaseEmbedding):
             )
         #return response.data[0].embedding
         return response
+    
 class OllamaEmbedding(BaseEmbedding):
 
     def __init__(self):
