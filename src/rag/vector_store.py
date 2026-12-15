@@ -21,6 +21,7 @@ from abc import ABC, abstractmethod
 import json
 import os
 from config.settings import settings
+from config.logging_config import logger
 from pathlib import Path
 
 class BaseVectorStore(ABC):
@@ -97,7 +98,48 @@ class PineconeStore(BaseVectorStore):
     pass
 
 class QdrantStore(BaseVectorStore):
-    pass
+
+    def __init__(self, url:str, api_key:str, collection_name:str):
+        from qdrant_client import QdrantClient
+        self.collection_name = collection_name
+        self.client = QdrantClient(url=url, api_key=api_key)
+        self.collection_exist = False
+
+    def store(self, filename:Path, chunks:list[str], embeddings:list[list[float]]):
+
+        if not chunks or not embeddings:
+            return
+        
+        import uuid
+        from qdrant_client.models import PointStruct, VectorParams, Distance
+
+        # Check if the collection exists, if not, create it with the appropriate vector size.
+        if not self.collection_exist:
+            try:
+                self.client.get_collection(collection_name=self.collection_name)
+                self.collection_exist = True
+            except Exception:
+                vector_size = len(embeddings[0])
+                self.client.recreate_collection(
+                    collection_name=self.collection_name,
+                    vectors_config=VectorParams(size=vector_size, distance=Distance.COSINE)
+                )
+                self.collection_exist = True
+
+        points = [
+            PointStruct(
+                id=str(uuid.uuid5(uuid.NAMESPACE_DNS, f"{filename.name}_{i}")),
+                vector=embedding,
+                payload={"chunk": chunk, "filename": filename.name, "filetype": filename.suffix.lower()}
+            )
+            for i, (chunk, embedding) in enumerate(zip(chunks, embeddings))
+        ]
+
+        self.client.upsert(
+            collection_name=self.collection_name,
+            points=points
+        )
+
 
 
 class VectorStoreFactory:
@@ -122,7 +164,7 @@ class VectorStoreFactory:
             return QdrantStore(
                 url=settings.QDRANT_URL,
                 api_key=settings.QDRANT_API_KEY,
-                collection_name=settings.QDRANT_COLLECTION,
+                collection_name=settings.QDRANT_COLLECTION_NAME,
             )
         else:
             raise ValueError(f"Unknown vector store type: {store_type}")

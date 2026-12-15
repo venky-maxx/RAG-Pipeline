@@ -4799,3 +4799,785 @@
 2026-12-09 09:54:49,897 - AIRAG - INFO - golden - Parsed evaluation metrics: task_success=0.95, groundedness=1.0, retrieval_hit=1.0
 2026-12-09 09:54:49,901 - AIRAG - INFO - run_rag_eval - Aggregated Metrics: {'Total Count': 50, 'Task Success Rate': '97.10%', 'Groundedness': '100.00%', 'Retrieval Hit Rate': '98.00%', 'Cost / Query': '$0.00012', 'Latency (p50)': '4.61s', 'Latency (p95)': '5.63s'}
 2026-12-09 09:54:49,933 - AIRAG - INFO - run_rag_eval - Generating evaluation report...
+2026-12-13 12:28:34,976 - AIRAG - INFO - embeddings - Total execution time for imports: 1.398484706878662 seconds
+2026-12-13 12:28:34,981 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 12:29:00,972 - AIRAG - INFO - embeddings - Total execution time for imports: 1.2098536491394043 seconds
+2026-12-13 12:29:00,978 - AIRAG - INFO - store - Ingesting file....
+2026-12-13 12:29:00,997 - AIRAG - INFO - store - Chunking file....
+2026-12-13 12:29:00,998 - AIRAG - INFO - chunking - Total Chunks created: 260
+2026-12-13 12:29:00,998 - AIRAG - INFO - store - embedding file....
+2026-12-13 12:29:02,718 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-13 12:29:03,417 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-13 12:29:04,141 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-13 12:29:04,858 - AIRAG - INFO - embeddings - Chunk 4 is embedded
+2026-12-13 12:29:05,612 - AIRAG - INFO - embeddings - Chunk 5 is embedded
+2026-12-13 12:29:06,411 - AIRAG - INFO - embeddings - Chunk 6 is embedded
+2026-12-13 12:29:07,180 - AIRAG - INFO - embeddings - Chunk 7 is embedded
+2026-12-13 12:29:07,840 - AIRAG - INFO - embeddings - Chunk 8 is embedded
+2026-12-13 12:29:08,517 - AIRAG - INFO - embeddings - Chunk 9 is embedded
+2026-12-13 12:29:09,202 - AIRAG - INFO - embeddings - Chunk 10 is embedded
+2026-12-13 12:29:09,999 - AIRAG - INFO - embeddings - Chunk 11 is embedded
+2026-12-13 12:29:10,688 - AIRAG - INFO - embeddings - Chunk 12 is embedded
+2026-12-13 12:29:11,380 - AIRAG - INFO - embeddings - Chunk 13 is embedded
+2026-12-13 12:29:12,115 - AIRAG - INFO - embeddings - Chunk 14 is embedded
+2026-12-13 12:29:12,838 - AIRAG - INFO - embeddings - Chunk 15 is embedded
+2026-12-13 12:29:13,562 - AIRAG - INFO - embeddings - Chunk 16 is embedded
+2026-12-13 12:29:14,237 - AIRAG - INFO - embeddings - Chunk 17 is embedded
+2026-12-13 12:29:14,962 - AIRAG - INFO - embeddings - Chunk 18 is embedded
+2026-12-13 12:29:15,678 - AIRAG - INFO - embeddings - Chunk 19 is embedded
+2026-12-13 12:29:16,386 - AIRAG - INFO - embeddings - Chunk 20 is embedded
+2026-12-13 12:29:17,083 - AIRAG - INFO - embeddings - Chunk 21 is embedded
+2026-12-13 12:29:17,818 - AIRAG - INFO - embeddings - Chunk 22 is embedded
+2026-12-13 12:29:18,508 - AIRAG - INFO - embeddings - Chunk 23 is embedded
+2026-12-13 12:29:19,228 - AIRAG - INFO - embeddings - Chunk 24 is embedded
+2026-12-13 12:29:19,964 - AIRAG - INFO - embeddings - Chunk 25 is embedded
+2026-12-13 12:29:20,682 - AIRAG - INFO - embeddings - Chunk 26 is embedded
+2026-12-13 12:29:21,360 - AIRAG - INFO - embeddings - Chunk 27 is embedded
+2026-12-13 12:29:22,051 - AIRAG - INFO - embeddings - Chunk 28 is embedded
+2026-12-13 12:29:22,777 - AIRAG - INFO - embeddings - Chunk 29 is embedded
+2026-12-13 12:29:23,462 - AIRAG - INFO - embeddings - Chunk 30 is embedded
+2026-12-13 12:29:24,148 - AIRAG - INFO - embeddings - Chunk 31 is embedded
+2026-12-13 12:29:24,879 - AIRAG - INFO - embeddings - Chunk 32 is embedded
+2026-12-13 12:29:25,567 - AIRAG - INFO - embeddings - Chunk 33 is embedded
+2026-12-13 12:29:26,263 - AIRAG - INFO - embeddings - Chunk 34 is embedded
+2026-12-13 12:29:26,987 - AIRAG - INFO - embeddings - Chunk 35 is embedded
+2026-12-13 12:29:27,676 - AIRAG - INFO - embeddings - Chunk 36 is embedded
+2026-12-13 12:29:28,413 - AIRAG - INFO - embeddings - Chunk 37 is embedded
+2026-12-13 12:29:29,131 - AIRAG - INFO - embeddings - Chunk 38 is embedded
+2026-12-13 12:29:29,830 - AIRAG - INFO - embeddings - Chunk 39 is embedded
+2026-12-13 12:29:30,541 - AIRAG - INFO - embeddings - Chunk 40 is embedded
+2026-12-13 12:29:31,232 - AIRAG - INFO - embeddings - Chunk 41 is embedded
+2026-12-13 12:29:31,913 - AIRAG - INFO - embeddings - Chunk 42 is embedded
+2026-12-13 12:29:32,629 - AIRAG - INFO - embeddings - Chunk 43 is embedded
+2026-12-13 12:29:33,357 - AIRAG - INFO - embeddings - Chunk 44 is embedded
+2026-12-13 12:29:34,036 - AIRAG - INFO - embeddings - Chunk 45 is embedded
+2026-12-13 12:29:34,719 - AIRAG - INFO - embeddings - Chunk 46 is embedded
+2026-12-13 12:29:35,962 - AIRAG - INFO - embeddings - Chunk 47 is embedded
+2026-12-13 12:29:36,658 - AIRAG - INFO - embeddings - Chunk 48 is embedded
+2026-12-13 12:29:37,367 - AIRAG - INFO - embeddings - Chunk 49 is embedded
+2026-12-13 12:29:38,065 - AIRAG - INFO - embeddings - Chunk 50 is embedded
+2026-12-13 12:29:38,750 - AIRAG - INFO - embeddings - Chunk 51 is embedded
+2026-12-13 12:29:39,477 - AIRAG - INFO - embeddings - Chunk 52 is embedded
+2026-12-13 12:29:40,175 - AIRAG - INFO - embeddings - Chunk 53 is embedded
+2026-12-13 12:29:40,851 - AIRAG - INFO - embeddings - Chunk 54 is embedded
+2026-12-13 12:29:41,559 - AIRAG - INFO - embeddings - Chunk 55 is embedded
+2026-12-13 12:29:42,272 - AIRAG - INFO - embeddings - Chunk 56 is embedded
+2026-12-13 12:29:42,993 - AIRAG - INFO - embeddings - Chunk 57 is embedded
+2026-12-13 12:29:43,673 - AIRAG - INFO - embeddings - Chunk 58 is embedded
+2026-12-13 12:29:44,385 - AIRAG - INFO - embeddings - Chunk 59 is embedded
+2026-12-13 12:29:45,110 - AIRAG - INFO - embeddings - Chunk 60 is embedded
+2026-12-13 12:29:45,893 - AIRAG - INFO - embeddings - Chunk 61 is embedded
+2026-12-13 12:29:46,563 - AIRAG - INFO - embeddings - Chunk 62 is embedded
+2026-12-13 12:29:47,308 - AIRAG - INFO - embeddings - Chunk 63 is embedded
+2026-12-13 12:29:48,000 - AIRAG - INFO - embeddings - Chunk 64 is embedded
+2026-12-13 12:29:48,731 - AIRAG - INFO - embeddings - Chunk 65 is embedded
+2026-12-13 12:29:49,426 - AIRAG - INFO - embeddings - Chunk 66 is embedded
+2026-12-13 12:29:50,137 - AIRAG - INFO - embeddings - Chunk 67 is embedded
+2026-12-13 12:29:50,861 - AIRAG - INFO - embeddings - Chunk 68 is embedded
+2026-12-13 12:29:51,584 - AIRAG - INFO - embeddings - Chunk 69 is embedded
+2026-12-13 12:29:52,401 - AIRAG - INFO - embeddings - Chunk 70 is embedded
+2026-12-13 12:29:53,058 - AIRAG - INFO - embeddings - Chunk 71 is embedded
+2026-12-13 12:29:53,763 - AIRAG - INFO - embeddings - Chunk 72 is embedded
+2026-12-13 12:29:54,459 - AIRAG - INFO - embeddings - Chunk 73 is embedded
+2026-12-13 12:29:55,142 - AIRAG - INFO - embeddings - Chunk 74 is embedded
+2026-12-13 12:29:55,852 - AIRAG - INFO - embeddings - Chunk 75 is embedded
+2026-12-13 12:29:56,600 - AIRAG - INFO - embeddings - Chunk 76 is embedded
+2026-12-13 12:29:57,312 - AIRAG - INFO - embeddings - Chunk 77 is embedded
+2026-12-13 12:29:58,029 - AIRAG - INFO - embeddings - Chunk 78 is embedded
+2026-12-13 12:29:58,727 - AIRAG - INFO - embeddings - Chunk 79 is embedded
+2026-12-13 12:29:59,420 - AIRAG - INFO - embeddings - Chunk 80 is embedded
+2026-12-13 12:30:00,163 - AIRAG - INFO - embeddings - Chunk 81 is embedded
+2026-12-13 12:30:00,864 - AIRAG - INFO - embeddings - Chunk 82 is embedded
+2026-12-13 12:30:01,569 - AIRAG - INFO - embeddings - Chunk 83 is embedded
+2026-12-13 12:30:02,242 - AIRAG - INFO - embeddings - Chunk 84 is embedded
+2026-12-13 12:30:02,944 - AIRAG - INFO - embeddings - Chunk 85 is embedded
+2026-12-13 12:30:03,611 - AIRAG - INFO - embeddings - Chunk 86 is embedded
+2026-12-13 12:30:04,381 - AIRAG - INFO - embeddings - Chunk 87 is embedded
+2026-12-13 12:30:05,223 - AIRAG - INFO - embeddings - Chunk 88 is embedded
+2026-12-13 12:30:06,132 - AIRAG - INFO - embeddings - Chunk 89 is embedded
+2026-12-13 12:30:07,108 - AIRAG - INFO - embeddings - Chunk 90 is embedded
+2026-12-13 12:30:08,007 - AIRAG - INFO - embeddings - Chunk 91 is embedded
+2026-12-13 12:30:08,756 - AIRAG - INFO - embeddings - Chunk 92 is embedded
+2026-12-13 12:30:09,466 - AIRAG - INFO - embeddings - Chunk 93 is embedded
+2026-12-13 12:30:10,211 - AIRAG - INFO - embeddings - Chunk 94 is embedded
+2026-12-13 12:30:10,951 - AIRAG - INFO - embeddings - Chunk 95 is embedded
+2026-12-13 12:30:11,680 - AIRAG - INFO - embeddings - Chunk 96 is embedded
+2026-12-13 12:30:12,413 - AIRAG - INFO - embeddings - Chunk 97 is embedded
+2026-12-13 12:30:13,137 - AIRAG - INFO - embeddings - Chunk 98 is embedded
+2026-12-13 12:30:13,825 - AIRAG - INFO - embeddings - Chunk 99 is embedded
+2026-12-13 12:30:14,541 - AIRAG - INFO - embeddings - Chunk 100 is embedded
+2026-12-13 12:30:15,252 - AIRAG - INFO - embeddings - Chunk 101 is embedded
+2026-12-13 12:30:15,922 - AIRAG - INFO - embeddings - Chunk 102 is embedded
+2026-12-13 12:30:16,641 - AIRAG - INFO - embeddings - Chunk 103 is embedded
+2026-12-13 12:30:17,462 - AIRAG - INFO - embeddings - Chunk 104 is embedded
+2026-12-13 12:30:18,151 - AIRAG - INFO - embeddings - Chunk 105 is embedded
+2026-12-13 12:30:18,907 - AIRAG - INFO - embeddings - Chunk 106 is embedded
+2026-12-13 12:30:19,677 - AIRAG - INFO - embeddings - Chunk 107 is embedded
+2026-12-13 12:30:20,362 - AIRAG - INFO - embeddings - Chunk 108 is embedded
+2026-12-13 12:30:21,067 - AIRAG - INFO - embeddings - Chunk 109 is embedded
+2026-12-13 12:30:21,777 - AIRAG - INFO - embeddings - Chunk 110 is embedded
+2026-12-13 12:30:22,657 - AIRAG - INFO - embeddings - Chunk 111 is embedded
+2026-12-13 12:30:23,359 - AIRAG - INFO - embeddings - Chunk 112 is embedded
+2026-12-13 12:30:24,001 - AIRAG - INFO - embeddings - Chunk 113 is embedded
+2026-12-13 12:30:24,709 - AIRAG - INFO - embeddings - Chunk 114 is embedded
+2026-12-13 12:30:25,429 - AIRAG - INFO - embeddings - Chunk 115 is embedded
+2026-12-13 12:30:26,152 - AIRAG - INFO - embeddings - Chunk 116 is embedded
+2026-12-13 12:30:26,842 - AIRAG - INFO - embeddings - Chunk 117 is embedded
+2026-12-13 12:30:27,588 - AIRAG - INFO - embeddings - Chunk 118 is embedded
+2026-12-13 12:30:28,387 - AIRAG - INFO - embeddings - Chunk 119 is embedded
+2026-12-13 12:30:29,119 - AIRAG - INFO - embeddings - Chunk 120 is embedded
+2026-12-13 12:30:29,836 - AIRAG - INFO - embeddings - Chunk 121 is embedded
+2026-12-13 12:30:30,540 - AIRAG - INFO - embeddings - Chunk 122 is embedded
+2026-12-13 12:30:31,260 - AIRAG - INFO - embeddings - Chunk 123 is embedded
+2026-12-13 12:30:31,955 - AIRAG - INFO - embeddings - Chunk 124 is embedded
+2026-12-13 12:30:32,650 - AIRAG - INFO - embeddings - Chunk 125 is embedded
+2026-12-13 12:30:33,373 - AIRAG - INFO - embeddings - Chunk 126 is embedded
+2026-12-13 12:30:34,101 - AIRAG - INFO - embeddings - Chunk 127 is embedded
+2026-12-13 12:30:34,821 - AIRAG - INFO - embeddings - Chunk 128 is embedded
+2026-12-13 12:30:35,544 - AIRAG - INFO - embeddings - Chunk 129 is embedded
+2026-12-13 12:30:36,277 - AIRAG - INFO - embeddings - Chunk 130 is embedded
+2026-12-13 12:30:37,017 - AIRAG - INFO - embeddings - Chunk 131 is embedded
+2026-12-13 12:30:37,727 - AIRAG - INFO - embeddings - Chunk 132 is embedded
+2026-12-13 12:30:38,451 - AIRAG - INFO - embeddings - Chunk 133 is embedded
+2026-12-13 12:30:39,127 - AIRAG - INFO - embeddings - Chunk 134 is embedded
+2026-12-13 12:30:39,838 - AIRAG - INFO - embeddings - Chunk 135 is embedded
+2026-12-13 12:30:40,565 - AIRAG - INFO - embeddings - Chunk 136 is embedded
+2026-12-13 12:30:41,252 - AIRAG - INFO - embeddings - Chunk 137 is embedded
+2026-12-13 12:30:41,919 - AIRAG - INFO - embeddings - Chunk 138 is embedded
+2026-12-13 12:30:42,661 - AIRAG - INFO - embeddings - Chunk 139 is embedded
+2026-12-13 12:30:43,349 - AIRAG - INFO - embeddings - Chunk 140 is embedded
+2026-12-13 12:30:44,074 - AIRAG - INFO - embeddings - Chunk 141 is embedded
+2026-12-13 12:30:44,765 - AIRAG - INFO - embeddings - Chunk 142 is embedded
+2026-12-13 12:30:45,479 - AIRAG - INFO - embeddings - Chunk 143 is embedded
+2026-12-13 12:30:46,175 - AIRAG - INFO - embeddings - Chunk 144 is embedded
+2026-12-13 12:30:46,870 - AIRAG - INFO - embeddings - Chunk 145 is embedded
+2026-12-13 12:30:47,558 - AIRAG - INFO - embeddings - Chunk 146 is embedded
+2026-12-13 12:30:48,303 - AIRAG - INFO - embeddings - Chunk 147 is embedded
+2026-12-13 12:30:48,989 - AIRAG - INFO - embeddings - Chunk 148 is embedded
+2026-12-13 12:30:50,085 - AIRAG - INFO - embeddings - Chunk 149 is embedded
+2026-12-13 12:30:50,787 - AIRAG - INFO - embeddings - Chunk 150 is embedded
+2026-12-13 12:30:51,549 - AIRAG - INFO - embeddings - Chunk 151 is embedded
+2026-12-13 12:30:52,447 - AIRAG - INFO - embeddings - Chunk 152 is embedded
+2026-12-13 12:30:53,151 - AIRAG - INFO - embeddings - Chunk 153 is embedded
+2026-12-13 12:30:53,886 - AIRAG - INFO - embeddings - Chunk 154 is embedded
+2026-12-13 12:30:54,601 - AIRAG - INFO - embeddings - Chunk 155 is embedded
+2026-12-13 12:30:55,331 - AIRAG - INFO - embeddings - Chunk 156 is embedded
+2026-12-13 12:30:56,042 - AIRAG - INFO - embeddings - Chunk 157 is embedded
+2026-12-13 12:30:56,750 - AIRAG - INFO - embeddings - Chunk 158 is embedded
+2026-12-13 12:30:57,464 - AIRAG - INFO - embeddings - Chunk 159 is embedded
+2026-12-13 12:30:58,178 - AIRAG - INFO - embeddings - Chunk 160 is embedded
+2026-12-13 12:30:58,851 - AIRAG - INFO - embeddings - Chunk 161 is embedded
+2026-12-13 12:30:59,548 - AIRAG - INFO - embeddings - Chunk 162 is embedded
+2026-12-13 12:31:00,266 - AIRAG - INFO - embeddings - Chunk 163 is embedded
+2026-12-13 12:31:01,017 - AIRAG - INFO - embeddings - Chunk 164 is embedded
+2026-12-13 12:31:01,722 - AIRAG - INFO - embeddings - Chunk 165 is embedded
+2026-12-13 12:31:02,434 - AIRAG - INFO - embeddings - Chunk 166 is embedded
+2026-12-13 12:31:03,128 - AIRAG - INFO - embeddings - Chunk 167 is embedded
+2026-12-13 12:31:03,846 - AIRAG - INFO - embeddings - Chunk 168 is embedded
+2026-12-13 12:31:04,659 - AIRAG - INFO - embeddings - Chunk 169 is embedded
+2026-12-13 12:31:05,404 - AIRAG - INFO - embeddings - Chunk 170 is embedded
+2026-12-13 12:31:06,278 - AIRAG - INFO - embeddings - Chunk 171 is embedded
+2026-12-13 12:31:07,126 - AIRAG - INFO - embeddings - Chunk 172 is embedded
+2026-12-13 12:31:07,902 - AIRAG - INFO - embeddings - Chunk 173 is embedded
+2026-12-13 12:31:08,596 - AIRAG - INFO - embeddings - Chunk 174 is embedded
+2026-12-13 12:31:09,341 - AIRAG - INFO - embeddings - Chunk 175 is embedded
+2026-12-13 12:31:10,057 - AIRAG - INFO - embeddings - Chunk 176 is embedded
+2026-12-13 12:31:10,728 - AIRAG - INFO - embeddings - Chunk 177 is embedded
+2026-12-13 12:31:11,423 - AIRAG - INFO - embeddings - Chunk 178 is embedded
+2026-12-13 12:31:12,138 - AIRAG - INFO - embeddings - Chunk 179 is embedded
+2026-12-13 12:31:12,867 - AIRAG - INFO - embeddings - Chunk 180 is embedded
+2026-12-13 12:31:13,629 - AIRAG - INFO - embeddings - Chunk 181 is embedded
+2026-12-13 12:31:14,318 - AIRAG - INFO - embeddings - Chunk 182 is embedded
+2026-12-13 12:31:15,000 - AIRAG - INFO - embeddings - Chunk 183 is embedded
+2026-12-13 12:31:15,667 - AIRAG - INFO - embeddings - Chunk 184 is embedded
+2026-12-13 12:31:16,398 - AIRAG - INFO - embeddings - Chunk 185 is embedded
+2026-12-13 12:31:17,104 - AIRAG - INFO - embeddings - Chunk 186 is embedded
+2026-12-13 12:31:17,834 - AIRAG - INFO - embeddings - Chunk 187 is embedded
+2026-12-13 12:31:18,525 - AIRAG - INFO - embeddings - Chunk 188 is embedded
+2026-12-13 12:31:19,208 - AIRAG - INFO - embeddings - Chunk 189 is embedded
+2026-12-13 12:31:19,964 - AIRAG - INFO - embeddings - Chunk 190 is embedded
+2026-12-13 12:31:20,670 - AIRAG - INFO - embeddings - Chunk 191 is embedded
+2026-12-13 12:31:21,388 - AIRAG - INFO - embeddings - Chunk 192 is embedded
+2026-12-13 12:31:22,091 - AIRAG - INFO - embeddings - Chunk 193 is embedded
+2026-12-13 12:31:22,738 - AIRAG - INFO - embeddings - Chunk 194 is embedded
+2026-12-13 12:31:23,413 - AIRAG - INFO - embeddings - Chunk 195 is embedded
+2026-12-13 12:31:24,114 - AIRAG - INFO - embeddings - Chunk 196 is embedded
+2026-12-13 12:31:24,822 - AIRAG - INFO - embeddings - Chunk 197 is embedded
+2026-12-13 12:31:25,543 - AIRAG - INFO - embeddings - Chunk 198 is embedded
+2026-12-13 12:31:26,303 - AIRAG - INFO - embeddings - Chunk 199 is embedded
+2026-12-13 12:31:26,995 - AIRAG - INFO - embeddings - Chunk 200 is embedded
+2026-12-13 12:31:27,749 - AIRAG - INFO - embeddings - Chunk 201 is embedded
+2026-12-13 12:31:28,429 - AIRAG - INFO - embeddings - Chunk 202 is embedded
+2026-12-13 12:31:29,150 - AIRAG - INFO - embeddings - Chunk 203 is embedded
+2026-12-13 12:31:29,875 - AIRAG - INFO - embeddings - Chunk 204 is embedded
+2026-12-13 12:31:30,589 - AIRAG - INFO - embeddings - Chunk 205 is embedded
+2026-12-13 12:31:31,336 - AIRAG - INFO - embeddings - Chunk 206 is embedded
+2026-12-13 12:31:32,098 - AIRAG - INFO - embeddings - Chunk 207 is embedded
+2026-12-13 12:31:32,857 - AIRAG - INFO - embeddings - Chunk 208 is embedded
+2026-12-13 12:31:33,604 - AIRAG - INFO - embeddings - Chunk 209 is embedded
+2026-12-13 12:31:34,304 - AIRAG - INFO - embeddings - Chunk 210 is embedded
+2026-12-13 12:31:34,972 - AIRAG - INFO - embeddings - Chunk 211 is embedded
+2026-12-13 12:31:35,639 - AIRAG - INFO - embeddings - Chunk 212 is embedded
+2026-12-13 12:31:36,356 - AIRAG - INFO - embeddings - Chunk 213 is embedded
+2026-12-13 12:31:37,074 - AIRAG - INFO - embeddings - Chunk 214 is embedded
+2026-12-13 12:31:37,855 - AIRAG - INFO - embeddings - Chunk 215 is embedded
+2026-12-13 12:31:38,564 - AIRAG - INFO - embeddings - Chunk 216 is embedded
+2026-12-13 12:31:39,283 - AIRAG - INFO - embeddings - Chunk 217 is embedded
+2026-12-13 12:31:40,027 - AIRAG - INFO - embeddings - Chunk 218 is embedded
+2026-12-13 12:31:40,701 - AIRAG - INFO - embeddings - Chunk 219 is embedded
+2026-12-13 12:31:41,437 - AIRAG - INFO - embeddings - Chunk 220 is embedded
+2026-12-13 12:31:42,158 - AIRAG - INFO - embeddings - Chunk 221 is embedded
+2026-12-13 12:31:42,846 - AIRAG - INFO - embeddings - Chunk 222 is embedded
+2026-12-13 12:31:43,543 - AIRAG - INFO - embeddings - Chunk 223 is embedded
+2026-12-13 12:31:44,213 - AIRAG - INFO - embeddings - Chunk 224 is embedded
+2026-12-13 12:31:44,936 - AIRAG - INFO - embeddings - Chunk 225 is embedded
+2026-12-13 12:31:45,803 - AIRAG - INFO - embeddings - Chunk 226 is embedded
+2026-12-13 12:31:46,503 - AIRAG - INFO - embeddings - Chunk 227 is embedded
+2026-12-13 12:31:47,213 - AIRAG - INFO - embeddings - Chunk 228 is embedded
+2026-12-13 12:31:47,936 - AIRAG - INFO - embeddings - Chunk 229 is embedded
+2026-12-13 12:31:48,647 - AIRAG - INFO - embeddings - Chunk 230 is embedded
+2026-12-13 12:31:49,376 - AIRAG - INFO - embeddings - Chunk 231 is embedded
+2026-12-13 12:31:50,076 - AIRAG - INFO - embeddings - Chunk 232 is embedded
+2026-12-13 12:31:50,838 - AIRAG - INFO - embeddings - Chunk 233 is embedded
+2026-12-13 12:31:51,655 - AIRAG - INFO - embeddings - Chunk 234 is embedded
+2026-12-13 12:31:52,391 - AIRAG - INFO - embeddings - Chunk 235 is embedded
+2026-12-13 12:31:53,105 - AIRAG - INFO - embeddings - Chunk 236 is embedded
+2026-12-13 12:31:53,832 - AIRAG - INFO - embeddings - Chunk 237 is embedded
+2026-12-13 12:31:54,576 - AIRAG - INFO - embeddings - Chunk 238 is embedded
+2026-12-13 12:31:55,303 - AIRAG - INFO - embeddings - Chunk 239 is embedded
+2026-12-13 12:31:56,031 - AIRAG - INFO - embeddings - Chunk 240 is embedded
+2026-12-13 12:31:56,707 - AIRAG - INFO - embeddings - Chunk 241 is embedded
+2026-12-13 12:31:57,412 - AIRAG - INFO - embeddings - Chunk 242 is embedded
+2026-12-13 12:31:58,142 - AIRAG - INFO - embeddings - Chunk 243 is embedded
+2026-12-13 12:31:58,874 - AIRAG - INFO - embeddings - Chunk 244 is embedded
+2026-12-13 12:31:59,586 - AIRAG - INFO - embeddings - Chunk 245 is embedded
+2026-12-13 12:32:00,288 - AIRAG - INFO - embeddings - Chunk 246 is embedded
+2026-12-13 12:32:01,008 - AIRAG - INFO - embeddings - Chunk 247 is embedded
+2026-12-13 12:32:01,764 - AIRAG - INFO - embeddings - Chunk 248 is embedded
+2026-12-13 12:32:02,506 - AIRAG - INFO - embeddings - Chunk 249 is embedded
+2026-12-13 12:32:03,193 - AIRAG - INFO - embeddings - Chunk 250 is embedded
+2026-12-13 12:32:03,882 - AIRAG - INFO - embeddings - Chunk 251 is embedded
+2026-12-13 12:32:04,653 - AIRAG - INFO - embeddings - Chunk 252 is embedded
+2026-12-13 12:32:05,388 - AIRAG - INFO - embeddings - Chunk 253 is embedded
+2026-12-13 12:32:06,120 - AIRAG - INFO - embeddings - Chunk 254 is embedded
+2026-12-13 12:32:06,883 - AIRAG - INFO - embeddings - Chunk 255 is embedded
+2026-12-13 12:32:07,627 - AIRAG - INFO - embeddings - Chunk 256 is embedded
+2026-12-13 12:32:08,357 - AIRAG - INFO - embeddings - Chunk 257 is embedded
+2026-12-13 12:32:09,051 - AIRAG - INFO - embeddings - Chunk 258 is embedded
+2026-12-13 12:32:09,772 - AIRAG - INFO - embeddings - Chunk 259 is embedded
+2026-12-13 12:32:10,454 - AIRAG - INFO - embeddings - Chunk 260 is embedded
+2026-12-13 12:32:10,454 - AIRAG - INFO - store - Vector store initialized....
+2026-12-13 12:36:02,672 - AIRAG - INFO - embeddings - Total execution time for imports: 0.7748873233795166 seconds
+2026-12-13 12:36:02,678 - AIRAG - INFO - store - Ingesting file....
+2026-12-13 12:36:02,689 - AIRAG - INFO - store - Chunking file....
+2026-12-13 12:36:02,689 - AIRAG - INFO - chunking - Total Chunks created: 10
+2026-12-13 12:36:02,689 - AIRAG - INFO - store - embedding file....
+2026-12-13 12:36:04,297 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-13 12:36:04,980 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-13 12:36:05,774 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-13 12:36:06,823 - AIRAG - INFO - embeddings - Chunk 4 is embedded
+2026-12-13 12:36:07,640 - AIRAG - INFO - embeddings - Chunk 5 is embedded
+2026-12-13 12:36:08,384 - AIRAG - INFO - embeddings - Chunk 6 is embedded
+2026-12-13 12:36:09,093 - AIRAG - INFO - embeddings - Chunk 7 is embedded
+2026-12-13 12:36:09,819 - AIRAG - INFO - embeddings - Chunk 8 is embedded
+2026-12-13 12:36:10,527 - AIRAG - INFO - embeddings - Chunk 9 is embedded
+2026-12-13 12:36:11,223 - AIRAG - INFO - embeddings - Chunk 10 is embedded
+2026-12-13 12:36:11,223 - AIRAG - INFO - store - Vector store initialized....
+2026-12-13 12:36:14,129 - AIRAG - INFO - store - Vector stored
+2026-12-13 12:36:14,130 - AIRAG - INFO - store - Ingesting file....
+2026-12-13 12:36:14,131 - AIRAG - INFO - store - Chunking file....
+2026-12-13 12:36:14,131 - AIRAG - INFO - chunking - Total Chunks created: 3
+2026-12-13 12:36:14,131 - AIRAG - INFO - store - embedding file....
+2026-12-13 12:36:15,496 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-13 12:36:16,182 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-13 12:36:16,869 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-13 12:36:16,869 - AIRAG - INFO - store - Vector store initialized....
+2026-12-13 12:36:16,968 - AIRAG - INFO - store - Vector stored
+2026-12-13 12:38:31,549 - AIRAG - INFO - embeddings - Total execution time for imports: 0.9467403888702393 seconds
+2026-12-13 12:38:31,553 - AIRAG - INFO - store - Ingesting file....
+2026-12-13 12:38:31,561 - AIRAG - INFO - store - Chunking file....
+2026-12-13 12:38:31,561 - AIRAG - INFO - chunking - Total Chunks created: 260
+2026-12-13 12:38:31,562 - AIRAG - INFO - store - embedding file....
+2026-12-13 12:38:33,075 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-13 12:38:33,792 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-13 12:38:34,485 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-13 12:38:35,168 - AIRAG - INFO - embeddings - Chunk 4 is embedded
+2026-12-13 12:38:35,900 - AIRAG - INFO - embeddings - Chunk 5 is embedded
+2026-12-13 12:38:36,701 - AIRAG - INFO - embeddings - Chunk 6 is embedded
+2026-12-13 12:38:37,444 - AIRAG - INFO - embeddings - Chunk 7 is embedded
+2026-12-13 12:38:38,152 - AIRAG - INFO - embeddings - Chunk 8 is embedded
+2026-12-13 12:38:38,900 - AIRAG - INFO - embeddings - Chunk 9 is embedded
+2026-12-13 12:38:39,633 - AIRAG - INFO - embeddings - Chunk 10 is embedded
+2026-12-13 12:38:40,384 - AIRAG - INFO - embeddings - Chunk 11 is embedded
+2026-12-13 12:38:41,077 - AIRAG - INFO - embeddings - Chunk 12 is embedded
+2026-12-13 12:38:41,754 - AIRAG - INFO - embeddings - Chunk 13 is embedded
+2026-12-13 12:38:42,473 - AIRAG - INFO - embeddings - Chunk 14 is embedded
+2026-12-13 12:38:43,143 - AIRAG - INFO - embeddings - Chunk 15 is embedded
+2026-12-13 12:38:43,918 - AIRAG - INFO - embeddings - Chunk 16 is embedded
+2026-12-13 12:38:44,653 - AIRAG - INFO - embeddings - Chunk 17 is embedded
+2026-12-13 12:38:45,375 - AIRAG - INFO - embeddings - Chunk 18 is embedded
+2026-12-13 12:38:46,065 - AIRAG - INFO - embeddings - Chunk 19 is embedded
+2026-12-13 12:38:46,790 - AIRAG - INFO - embeddings - Chunk 20 is embedded
+2026-12-13 12:38:47,494 - AIRAG - INFO - embeddings - Chunk 21 is embedded
+2026-12-13 12:38:48,354 - AIRAG - INFO - embeddings - Chunk 22 is embedded
+2026-12-13 12:38:49,097 - AIRAG - INFO - embeddings - Chunk 23 is embedded
+2026-12-13 12:38:49,789 - AIRAG - INFO - embeddings - Chunk 24 is embedded
+2026-12-13 12:38:50,482 - AIRAG - INFO - embeddings - Chunk 25 is embedded
+2026-12-13 12:38:51,227 - AIRAG - INFO - embeddings - Chunk 26 is embedded
+2026-12-13 12:38:51,918 - AIRAG - INFO - embeddings - Chunk 27 is embedded
+2026-12-13 12:38:52,608 - AIRAG - INFO - embeddings - Chunk 28 is embedded
+2026-12-13 12:38:53,366 - AIRAG - INFO - embeddings - Chunk 29 is embedded
+2026-12-13 12:38:54,094 - AIRAG - INFO - embeddings - Chunk 30 is embedded
+2026-12-13 12:38:54,779 - AIRAG - INFO - embeddings - Chunk 31 is embedded
+2026-12-13 12:38:55,520 - AIRAG - INFO - embeddings - Chunk 32 is embedded
+2026-12-13 12:38:56,270 - AIRAG - INFO - embeddings - Chunk 33 is embedded
+2026-12-13 12:38:56,985 - AIRAG - INFO - embeddings - Chunk 34 is embedded
+2026-12-13 12:38:57,702 - AIRAG - INFO - embeddings - Chunk 35 is embedded
+2026-12-13 12:38:58,430 - AIRAG - INFO - embeddings - Chunk 36 is embedded
+2026-12-13 12:38:59,151 - AIRAG - INFO - embeddings - Chunk 37 is embedded
+2026-12-13 12:38:59,870 - AIRAG - INFO - embeddings - Chunk 38 is embedded
+2026-12-13 12:39:00,564 - AIRAG - INFO - embeddings - Chunk 39 is embedded
+2026-12-13 12:39:01,263 - AIRAG - INFO - embeddings - Chunk 40 is embedded
+2026-12-13 12:39:01,978 - AIRAG - INFO - embeddings - Chunk 41 is embedded
+2026-12-13 12:39:02,688 - AIRAG - INFO - embeddings - Chunk 42 is embedded
+2026-12-13 12:39:03,462 - AIRAG - INFO - embeddings - Chunk 43 is embedded
+2026-12-13 12:39:04,227 - AIRAG - INFO - embeddings - Chunk 44 is embedded
+2026-12-13 12:39:04,972 - AIRAG - INFO - embeddings - Chunk 45 is embedded
+2026-12-13 12:39:05,763 - AIRAG - INFO - embeddings - Chunk 46 is embedded
+2026-12-13 12:39:06,509 - AIRAG - INFO - embeddings - Chunk 47 is embedded
+2026-12-13 12:39:07,234 - AIRAG - INFO - embeddings - Chunk 48 is embedded
+2026-12-13 12:39:07,952 - AIRAG - INFO - embeddings - Chunk 49 is embedded
+2026-12-13 12:39:08,622 - AIRAG - INFO - embeddings - Chunk 50 is embedded
+2026-12-13 12:39:09,306 - AIRAG - INFO - embeddings - Chunk 51 is embedded
+2026-12-13 12:39:10,021 - AIRAG - INFO - embeddings - Chunk 52 is embedded
+2026-12-13 12:39:10,744 - AIRAG - INFO - embeddings - Chunk 53 is embedded
+2026-12-13 12:39:11,489 - AIRAG - INFO - embeddings - Chunk 54 is embedded
+2026-12-13 12:39:12,195 - AIRAG - INFO - embeddings - Chunk 55 is embedded
+2026-12-13 12:39:12,880 - AIRAG - INFO - embeddings - Chunk 56 is embedded
+2026-12-13 12:39:13,596 - AIRAG - INFO - embeddings - Chunk 57 is embedded
+2026-12-13 12:39:14,292 - AIRAG - INFO - embeddings - Chunk 58 is embedded
+2026-12-13 12:39:14,964 - AIRAG - INFO - embeddings - Chunk 59 is embedded
+2026-12-13 12:39:15,746 - AIRAG - INFO - embeddings - Chunk 60 is embedded
+2026-12-13 12:39:16,536 - AIRAG - INFO - embeddings - Chunk 61 is embedded
+2026-12-13 12:39:17,245 - AIRAG - INFO - embeddings - Chunk 62 is embedded
+2026-12-13 12:39:17,930 - AIRAG - INFO - embeddings - Chunk 63 is embedded
+2026-12-13 12:39:18,644 - AIRAG - INFO - embeddings - Chunk 64 is embedded
+2026-12-13 12:39:19,417 - AIRAG - INFO - embeddings - Chunk 65 is embedded
+2026-12-13 12:39:20,100 - AIRAG - INFO - embeddings - Chunk 66 is embedded
+2026-12-13 12:39:21,006 - AIRAG - INFO - embeddings - Chunk 67 is embedded
+2026-12-13 12:39:21,706 - AIRAG - INFO - embeddings - Chunk 68 is embedded
+2026-12-13 12:39:22,422 - AIRAG - INFO - embeddings - Chunk 69 is embedded
+2026-12-13 12:39:23,113 - AIRAG - INFO - embeddings - Chunk 70 is embedded
+2026-12-13 12:39:23,840 - AIRAG - INFO - embeddings - Chunk 71 is embedded
+2026-12-13 12:39:24,551 - AIRAG - INFO - embeddings - Chunk 72 is embedded
+2026-12-13 12:39:25,246 - AIRAG - INFO - embeddings - Chunk 73 is embedded
+2026-12-13 12:39:25,930 - AIRAG - INFO - embeddings - Chunk 74 is embedded
+2026-12-13 12:39:26,672 - AIRAG - INFO - embeddings - Chunk 75 is embedded
+2026-12-13 12:39:27,420 - AIRAG - INFO - embeddings - Chunk 76 is embedded
+2026-12-13 12:39:28,138 - AIRAG - INFO - embeddings - Chunk 77 is embedded
+2026-12-13 12:39:28,871 - AIRAG - INFO - embeddings - Chunk 78 is embedded
+2026-12-13 12:39:29,540 - AIRAG - INFO - embeddings - Chunk 79 is embedded
+2026-12-13 12:39:30,356 - AIRAG - INFO - embeddings - Chunk 80 is embedded
+2026-12-13 12:39:31,057 - AIRAG - INFO - embeddings - Chunk 81 is embedded
+2026-12-13 12:39:31,814 - AIRAG - INFO - embeddings - Chunk 82 is embedded
+2026-12-13 12:39:32,541 - AIRAG - INFO - embeddings - Chunk 83 is embedded
+2026-12-13 12:39:33,257 - AIRAG - INFO - embeddings - Chunk 84 is embedded
+2026-12-13 12:39:33,932 - AIRAG - INFO - embeddings - Chunk 85 is embedded
+2026-12-13 12:39:34,694 - AIRAG - INFO - embeddings - Chunk 86 is embedded
+2026-12-13 12:39:35,428 - AIRAG - INFO - embeddings - Chunk 87 is embedded
+2026-12-13 12:39:36,122 - AIRAG - INFO - embeddings - Chunk 88 is embedded
+2026-12-13 12:39:36,850 - AIRAG - INFO - embeddings - Chunk 89 is embedded
+2026-12-13 12:39:37,588 - AIRAG - INFO - embeddings - Chunk 90 is embedded
+2026-12-13 12:39:38,312 - AIRAG - INFO - embeddings - Chunk 91 is embedded
+2026-12-13 12:39:39,008 - AIRAG - INFO - embeddings - Chunk 92 is embedded
+2026-12-13 12:39:39,727 - AIRAG - INFO - embeddings - Chunk 93 is embedded
+2026-12-13 12:39:40,418 - AIRAG - INFO - embeddings - Chunk 94 is embedded
+2026-12-13 12:39:41,150 - AIRAG - INFO - embeddings - Chunk 95 is embedded
+2026-12-13 12:39:41,868 - AIRAG - INFO - embeddings - Chunk 96 is embedded
+2026-12-13 12:39:42,583 - AIRAG - INFO - embeddings - Chunk 97 is embedded
+2026-12-13 12:39:43,272 - AIRAG - INFO - embeddings - Chunk 98 is embedded
+2026-12-13 12:39:43,953 - AIRAG - INFO - embeddings - Chunk 99 is embedded
+2026-12-13 12:39:44,635 - AIRAG - INFO - embeddings - Chunk 100 is embedded
+2026-12-13 12:39:45,363 - AIRAG - INFO - embeddings - Chunk 101 is embedded
+2026-12-13 12:39:46,066 - AIRAG - INFO - embeddings - Chunk 102 is embedded
+2026-12-13 12:39:46,753 - AIRAG - INFO - embeddings - Chunk 103 is embedded
+2026-12-13 12:39:47,441 - AIRAG - INFO - embeddings - Chunk 104 is embedded
+2026-12-13 12:39:48,135 - AIRAG - INFO - embeddings - Chunk 105 is embedded
+2026-12-13 12:39:48,890 - AIRAG - INFO - embeddings - Chunk 106 is embedded
+2026-12-13 12:39:49,579 - AIRAG - INFO - embeddings - Chunk 107 is embedded
+2026-12-13 12:39:50,274 - AIRAG - INFO - embeddings - Chunk 108 is embedded
+2026-12-13 12:39:50,997 - AIRAG - INFO - embeddings - Chunk 109 is embedded
+2026-12-13 12:39:51,675 - AIRAG - INFO - embeddings - Chunk 110 is embedded
+2026-12-13 12:39:52,338 - AIRAG - INFO - embeddings - Chunk 111 is embedded
+2026-12-13 12:39:53,041 - AIRAG - INFO - embeddings - Chunk 112 is embedded
+2026-12-13 12:39:53,763 - AIRAG - INFO - embeddings - Chunk 113 is embedded
+2026-12-13 12:39:54,477 - AIRAG - INFO - embeddings - Chunk 114 is embedded
+2026-12-13 12:39:55,190 - AIRAG - INFO - embeddings - Chunk 115 is embedded
+2026-12-13 12:39:55,894 - AIRAG - INFO - embeddings - Chunk 116 is embedded
+2026-12-13 12:39:56,581 - AIRAG - INFO - embeddings - Chunk 117 is embedded
+2026-12-13 12:39:57,284 - AIRAG - INFO - embeddings - Chunk 118 is embedded
+2026-12-13 12:39:57,965 - AIRAG - INFO - embeddings - Chunk 119 is embedded
+2026-12-13 12:39:58,651 - AIRAG - INFO - embeddings - Chunk 120 is embedded
+2026-12-13 12:39:59,377 - AIRAG - INFO - embeddings - Chunk 121 is embedded
+2026-12-13 12:40:00,066 - AIRAG - INFO - embeddings - Chunk 122 is embedded
+2026-12-13 12:40:00,820 - AIRAG - INFO - embeddings - Chunk 123 is embedded
+2026-12-13 12:40:01,490 - AIRAG - INFO - embeddings - Chunk 124 is embedded
+2026-12-13 12:40:02,161 - AIRAG - INFO - embeddings - Chunk 125 is embedded
+2026-12-13 12:40:02,834 - AIRAG - INFO - embeddings - Chunk 126 is embedded
+2026-12-13 12:40:03,580 - AIRAG - INFO - embeddings - Chunk 127 is embedded
+2026-12-13 12:40:04,315 - AIRAG - INFO - embeddings - Chunk 128 is embedded
+2026-12-13 12:40:05,015 - AIRAG - INFO - embeddings - Chunk 129 is embedded
+2026-12-13 12:40:05,758 - AIRAG - INFO - embeddings - Chunk 130 is embedded
+2026-12-13 12:40:06,636 - AIRAG - INFO - embeddings - Chunk 131 is embedded
+2026-12-13 12:40:07,432 - AIRAG - INFO - embeddings - Chunk 132 is embedded
+2026-12-13 12:40:08,187 - AIRAG - INFO - embeddings - Chunk 133 is embedded
+2026-12-13 12:40:08,995 - AIRAG - INFO - embeddings - Chunk 134 is embedded
+2026-12-13 12:40:09,694 - AIRAG - INFO - embeddings - Chunk 135 is embedded
+2026-12-13 12:40:10,433 - AIRAG - INFO - embeddings - Chunk 136 is embedded
+2026-12-13 12:40:11,163 - AIRAG - INFO - embeddings - Chunk 137 is embedded
+2026-12-13 12:40:11,888 - AIRAG - INFO - embeddings - Chunk 138 is embedded
+2026-12-13 12:40:12,611 - AIRAG - INFO - embeddings - Chunk 139 is embedded
+2026-12-13 12:40:13,317 - AIRAG - INFO - embeddings - Chunk 140 is embedded
+2026-12-13 12:40:14,021 - AIRAG - INFO - embeddings - Chunk 141 is embedded
+2026-12-13 12:40:14,714 - AIRAG - INFO - embeddings - Chunk 142 is embedded
+2026-12-13 12:40:15,446 - AIRAG - INFO - embeddings - Chunk 143 is embedded
+2026-12-13 12:40:16,344 - AIRAG - INFO - embeddings - Chunk 144 is embedded
+2026-12-13 12:40:17,027 - AIRAG - INFO - embeddings - Chunk 145 is embedded
+2026-12-13 12:40:17,731 - AIRAG - INFO - embeddings - Chunk 146 is embedded
+2026-12-13 12:40:18,429 - AIRAG - INFO - embeddings - Chunk 147 is embedded
+2026-12-13 12:40:19,152 - AIRAG - INFO - embeddings - Chunk 148 is embedded
+2026-12-13 12:40:19,840 - AIRAG - INFO - embeddings - Chunk 149 is embedded
+2026-12-13 12:40:20,554 - AIRAG - INFO - embeddings - Chunk 150 is embedded
+2026-12-13 12:40:21,305 - AIRAG - INFO - embeddings - Chunk 151 is embedded
+2026-12-13 12:40:22,024 - AIRAG - INFO - embeddings - Chunk 152 is embedded
+2026-12-13 12:40:22,732 - AIRAG - INFO - embeddings - Chunk 153 is embedded
+2026-12-13 12:40:23,545 - AIRAG - INFO - embeddings - Chunk 154 is embedded
+2026-12-13 12:40:24,234 - AIRAG - INFO - embeddings - Chunk 155 is embedded
+2026-12-13 12:40:24,936 - AIRAG - INFO - embeddings - Chunk 156 is embedded
+2026-12-13 12:40:25,657 - AIRAG - INFO - embeddings - Chunk 157 is embedded
+2026-12-13 12:40:26,348 - AIRAG - INFO - embeddings - Chunk 158 is embedded
+2026-12-13 12:40:27,017 - AIRAG - INFO - embeddings - Chunk 159 is embedded
+2026-12-13 12:40:27,757 - AIRAG - INFO - embeddings - Chunk 160 is embedded
+2026-12-13 12:40:28,461 - AIRAG - INFO - embeddings - Chunk 161 is embedded
+2026-12-13 12:40:29,179 - AIRAG - INFO - embeddings - Chunk 162 is embedded
+2026-12-13 12:40:29,896 - AIRAG - INFO - embeddings - Chunk 163 is embedded
+2026-12-13 12:40:30,596 - AIRAG - INFO - embeddings - Chunk 164 is embedded
+2026-12-13 12:40:31,352 - AIRAG - INFO - embeddings - Chunk 165 is embedded
+2026-12-13 12:40:32,048 - AIRAG - INFO - embeddings - Chunk 166 is embedded
+2026-12-13 12:40:32,833 - AIRAG - INFO - embeddings - Chunk 167 is embedded
+2026-12-13 12:40:33,528 - AIRAG - INFO - embeddings - Chunk 168 is embedded
+2026-12-13 12:40:34,267 - AIRAG - INFO - embeddings - Chunk 169 is embedded
+2026-12-13 12:40:34,983 - AIRAG - INFO - embeddings - Chunk 170 is embedded
+2026-12-13 12:40:35,683 - AIRAG - INFO - embeddings - Chunk 171 is embedded
+2026-12-13 12:40:36,384 - AIRAG - INFO - embeddings - Chunk 172 is embedded
+2026-12-13 12:40:37,124 - AIRAG - INFO - embeddings - Chunk 173 is embedded
+2026-12-13 12:40:37,805 - AIRAG - INFO - embeddings - Chunk 174 is embedded
+2026-12-13 12:40:38,500 - AIRAG - INFO - embeddings - Chunk 175 is embedded
+2026-12-13 12:40:39,213 - AIRAG - INFO - embeddings - Chunk 176 is embedded
+2026-12-13 12:40:39,935 - AIRAG - INFO - embeddings - Chunk 177 is embedded
+2026-12-13 12:40:40,683 - AIRAG - INFO - embeddings - Chunk 178 is embedded
+2026-12-13 12:40:41,398 - AIRAG - INFO - embeddings - Chunk 179 is embedded
+2026-12-13 12:40:42,096 - AIRAG - INFO - embeddings - Chunk 180 is embedded
+2026-12-13 12:40:42,799 - AIRAG - INFO - embeddings - Chunk 181 is embedded
+2026-12-13 12:40:43,471 - AIRAG - INFO - embeddings - Chunk 182 is embedded
+2026-12-13 12:40:44,188 - AIRAG - INFO - embeddings - Chunk 183 is embedded
+2026-12-13 12:40:44,881 - AIRAG - INFO - embeddings - Chunk 184 is embedded
+2026-12-13 12:40:45,655 - AIRAG - INFO - embeddings - Chunk 185 is embedded
+2026-12-13 12:40:46,393 - AIRAG - INFO - embeddings - Chunk 186 is embedded
+2026-12-13 12:40:47,119 - AIRAG - INFO - embeddings - Chunk 187 is embedded
+2026-12-13 12:40:47,849 - AIRAG - INFO - embeddings - Chunk 188 is embedded
+2026-12-13 12:40:48,563 - AIRAG - INFO - embeddings - Chunk 189 is embedded
+2026-12-13 12:40:49,262 - AIRAG - INFO - embeddings - Chunk 190 is embedded
+2026-12-13 12:40:49,948 - AIRAG - INFO - embeddings - Chunk 191 is embedded
+2026-12-13 12:40:50,619 - AIRAG - INFO - embeddings - Chunk 192 is embedded
+2026-12-13 12:40:51,349 - AIRAG - INFO - embeddings - Chunk 193 is embedded
+2026-12-13 12:40:52,073 - AIRAG - INFO - embeddings - Chunk 194 is embedded
+2026-12-13 12:40:52,810 - AIRAG - INFO - embeddings - Chunk 195 is embedded
+2026-12-13 12:40:53,512 - AIRAG - INFO - embeddings - Chunk 196 is embedded
+2026-12-13 12:40:54,219 - AIRAG - INFO - embeddings - Chunk 197 is embedded
+2026-12-13 12:40:54,917 - AIRAG - INFO - embeddings - Chunk 198 is embedded
+2026-12-13 12:40:55,610 - AIRAG - INFO - embeddings - Chunk 199 is embedded
+2026-12-13 12:40:56,332 - AIRAG - INFO - embeddings - Chunk 200 is embedded
+2026-12-13 12:40:57,054 - AIRAG - INFO - embeddings - Chunk 201 is embedded
+2026-12-13 12:40:57,757 - AIRAG - INFO - embeddings - Chunk 202 is embedded
+2026-12-13 12:40:58,460 - AIRAG - INFO - embeddings - Chunk 203 is embedded
+2026-12-13 12:40:59,191 - AIRAG - INFO - embeddings - Chunk 204 is embedded
+2026-12-13 12:40:59,875 - AIRAG - INFO - embeddings - Chunk 205 is embedded
+2026-12-13 12:41:00,582 - AIRAG - INFO - embeddings - Chunk 206 is embedded
+2026-12-13 12:41:01,394 - AIRAG - INFO - embeddings - Chunk 207 is embedded
+2026-12-13 12:41:02,062 - AIRAG - INFO - embeddings - Chunk 208 is embedded
+2026-12-13 12:41:02,791 - AIRAG - INFO - embeddings - Chunk 209 is embedded
+2026-12-13 12:41:03,484 - AIRAG - INFO - embeddings - Chunk 210 is embedded
+2026-12-13 12:41:04,239 - AIRAG - INFO - embeddings - Chunk 211 is embedded
+2026-12-13 12:41:05,009 - AIRAG - INFO - embeddings - Chunk 212 is embedded
+2026-12-13 12:41:05,759 - AIRAG - INFO - embeddings - Chunk 213 is embedded
+2026-12-13 12:41:06,520 - AIRAG - INFO - embeddings - Chunk 214 is embedded
+2026-12-13 12:41:07,310 - AIRAG - INFO - embeddings - Chunk 215 is embedded
+2026-12-13 12:41:08,034 - AIRAG - INFO - embeddings - Chunk 216 is embedded
+2026-12-13 12:41:08,721 - AIRAG - INFO - embeddings - Chunk 217 is embedded
+2026-12-13 12:41:09,414 - AIRAG - INFO - embeddings - Chunk 218 is embedded
+2026-12-13 12:41:10,117 - AIRAG - INFO - embeddings - Chunk 219 is embedded
+2026-12-13 12:41:10,810 - AIRAG - INFO - embeddings - Chunk 220 is embedded
+2026-12-13 12:41:11,472 - AIRAG - INFO - embeddings - Chunk 221 is embedded
+2026-12-13 12:41:12,183 - AIRAG - INFO - embeddings - Chunk 222 is embedded
+2026-12-13 12:41:12,873 - AIRAG - INFO - embeddings - Chunk 223 is embedded
+2026-12-13 12:41:13,574 - AIRAG - INFO - embeddings - Chunk 224 is embedded
+2026-12-13 12:41:14,316 - AIRAG - INFO - embeddings - Chunk 225 is embedded
+2026-12-13 12:41:15,021 - AIRAG - INFO - embeddings - Chunk 226 is embedded
+2026-12-13 12:41:15,709 - AIRAG - INFO - embeddings - Chunk 227 is embedded
+2026-12-13 12:41:16,461 - AIRAG - INFO - embeddings - Chunk 228 is embedded
+2026-12-13 12:41:17,235 - AIRAG - INFO - embeddings - Chunk 229 is embedded
+2026-12-13 12:41:17,990 - AIRAG - INFO - embeddings - Chunk 230 is embedded
+2026-12-13 12:41:18,701 - AIRAG - INFO - embeddings - Chunk 231 is embedded
+2026-12-13 12:41:19,388 - AIRAG - INFO - embeddings - Chunk 232 is embedded
+2026-12-13 12:41:20,055 - AIRAG - INFO - embeddings - Chunk 233 is embedded
+2026-12-13 12:41:20,780 - AIRAG - INFO - embeddings - Chunk 234 is embedded
+2026-12-13 12:41:21,503 - AIRAG - INFO - embeddings - Chunk 235 is embedded
+2026-12-13 12:41:22,206 - AIRAG - INFO - embeddings - Chunk 236 is embedded
+2026-12-13 12:41:22,914 - AIRAG - INFO - embeddings - Chunk 237 is embedded
+2026-12-13 12:41:23,626 - AIRAG - INFO - embeddings - Chunk 238 is embedded
+2026-12-13 12:41:24,301 - AIRAG - INFO - embeddings - Chunk 239 is embedded
+2026-12-13 12:41:25,000 - AIRAG - INFO - embeddings - Chunk 240 is embedded
+2026-12-13 12:41:25,728 - AIRAG - INFO - embeddings - Chunk 241 is embedded
+2026-12-13 12:41:26,447 - AIRAG - INFO - embeddings - Chunk 242 is embedded
+2026-12-13 12:41:27,146 - AIRAG - INFO - embeddings - Chunk 243 is embedded
+2026-12-13 12:41:27,870 - AIRAG - INFO - embeddings - Chunk 244 is embedded
+2026-12-13 12:41:28,609 - AIRAG - INFO - embeddings - Chunk 245 is embedded
+2026-12-13 12:41:29,361 - AIRAG - INFO - embeddings - Chunk 246 is embedded
+2026-12-13 12:41:30,053 - AIRAG - INFO - embeddings - Chunk 247 is embedded
+2026-12-13 12:41:30,711 - AIRAG - INFO - embeddings - Chunk 248 is embedded
+2026-12-13 12:41:31,405 - AIRAG - INFO - embeddings - Chunk 249 is embedded
+2026-12-13 12:41:32,103 - AIRAG - INFO - embeddings - Chunk 250 is embedded
+2026-12-13 12:41:32,803 - AIRAG - INFO - embeddings - Chunk 251 is embedded
+2026-12-13 12:41:33,530 - AIRAG - INFO - embeddings - Chunk 252 is embedded
+2026-12-13 12:41:34,257 - AIRAG - INFO - embeddings - Chunk 253 is embedded
+2026-12-13 12:41:34,973 - AIRAG - INFO - embeddings - Chunk 254 is embedded
+2026-12-13 12:41:35,664 - AIRAG - INFO - embeddings - Chunk 255 is embedded
+2026-12-13 12:41:36,403 - AIRAG - INFO - embeddings - Chunk 256 is embedded
+2026-12-13 12:41:37,084 - AIRAG - INFO - embeddings - Chunk 257 is embedded
+2026-12-13 12:41:37,770 - AIRAG - INFO - embeddings - Chunk 258 is embedded
+2026-12-13 12:41:38,460 - AIRAG - INFO - embeddings - Chunk 259 is embedded
+2026-12-13 12:41:39,238 - AIRAG - INFO - embeddings - Chunk 260 is embedded
+2026-12-13 12:41:39,238 - AIRAG - INFO - store - Vector store initialized....
+2026-12-13 12:41:41,946 - AIRAG - INFO - store - Vector stored
+2026-12-13 13:01:03,842 - AIRAG - INFO - embeddings - Total execution time for imports: 1.0389857292175293 seconds
+2026-12-13 13:01:03,843 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:01:29,294 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:01:31,960 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:01:31,960 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:01:32,422 - AIRAG - ERROR - retriever - Error retrieving results for query 'What is the medicalinsurance in our company ?': 'QdrantClient' object has no attribute 'search'
+2026-12-13 13:01:32,422 - AIRAG - ERROR - inference - Error running inference pipeline: 'QdrantClient' object has no attribute 'search'
+2026-12-13 13:04:56,551 - AIRAG - INFO - embeddings - Total execution time for imports: 1.2424988746643066 seconds
+2026-12-13 13:04:56,552 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:05:07,236 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:05:10,007 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:05:10,007 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:05:10,442 - AIRAG - ERROR - retriever - Error retrieving results for query 'What is the medicalinsurance in our company ?': unsupported operand type(s) for |: 'str' and 'NoneType'
+2026-12-13 13:05:10,442 - AIRAG - ERROR - inference - Error running inference pipeline: unsupported operand type(s) for |: 'str' and 'NoneType'
+2026-12-13 13:05:24,538 - AIRAG - INFO - embeddings - Total execution time for imports: 0.6942799091339111 seconds
+2026-12-13 13:05:24,539 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:05:30,790 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:05:33,282 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:05:33,283 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:05:33,983 - AIRAG - ERROR - retriever - Error retrieving results for query 'What is the medicalinsurance in our company ?': Unknown arguments: ['query_vector']
+2026-12-13 13:05:33,983 - AIRAG - ERROR - inference - Error running inference pipeline: Unknown arguments: ['query_vector']
+2026-12-13 13:09:13,631 - AIRAG - INFO - embeddings - Total execution time for imports: 0.9691793918609619 seconds
+2026-12-13 13:09:13,632 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:09:20,806 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:09:24,446 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:09:24,446 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:09:24,960 - AIRAG - ERROR - retriever - Error retrieving results for query 'What is the medicalinsurance in our company ?': 'tuple' object has no attribute 'payload'
+2026-12-13 13:09:24,960 - AIRAG - ERROR - inference - Error running inference pipeline: 'tuple' object has no attribute 'payload'
+2026-12-13 13:10:30,494 - AIRAG - INFO - embeddings - Total execution time for imports: 0.9002254009246826 seconds
+2026-12-13 13:10:30,495 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:10:36,798 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:10:39,225 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:10:39,225 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:10:39,689 - AIRAG - ERROR - retriever - Error retrieving results for query 'What is the medicalinsurance in our company ?': 'tuple' object has no attribute 'payload'
+2026-12-13 13:10:39,690 - AIRAG - ERROR - inference - Error running inference pipeline: 'tuple' object has no attribute 'payload'
+2026-12-13 13:11:00,997 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8850769996643066 seconds
+2026-12-13 13:11:01,000 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:11:07,728 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:11:10,222 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:11:10,222 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:11:10,688 - AIRAG - ERROR - retriever - Error retrieving results for query 'What is the medicalinsurance in our company ?': 'tuple' object has no attribute 'payload'
+2026-12-13 13:11:10,688 - AIRAG - ERROR - inference - Error running inference pipeline: 'tuple' object has no attribute 'payload'
+2026-12-13 13:13:43,235 - AIRAG - INFO - embeddings - Total execution time for imports: 0.7676577568054199 seconds
+2026-12-13 13:13:43,236 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:13:50,006 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:13:52,453 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:13:52,453 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:13:52,949 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:13:52,950 - AIRAG - INFO - prompts - Building generator prompt for query: What is the medicalinsurance in our company ?
+2026-12-13 13:13:52,950 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:13:55,412 - AIRAG - INFO - inference - Generated answer: Medical insurance in the company is provided through Blue Cross Blue Shield PPO, where the company pays 75% of the premium and the employee pays 25%. Coverage begins on the first day of employment, with open enrollment in November each year.
+2026-12-13 13:17:22,375 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8120992183685303 seconds
+2026-12-13 13:17:26,008 - AIRAG - INFO - generator - Total execution time: 2.6226043701171875e-06 seconds
+2026-12-13 13:17:29,754 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:17:29,755 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:17:30,337 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:17:30,338 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 13:17:30,338 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:17:32,687 - AIRAG - INFO - generator - Total execution time: 6.6785523891448975 seconds
+2026-12-13 13:18:07,423 - AIRAG - INFO - embeddings - Total execution time for imports: 0.7617695331573486 seconds
+2026-12-13 13:18:07,425 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:18:15,912 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:18:18,726 - AIRAG - INFO - retriever - Embedded for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:18:18,727 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:18:19,220 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'What is the medicalinsurance in our company ?'
+2026-12-13 13:18:19,221 - AIRAG - INFO - prompts - Building generator prompt for query: What is the medicalinsurance in our company ?
+2026-12-13 13:18:19,221 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:18:21,560 - AIRAG - INFO - inference - Generated answer: Medical insurance in the company is provided through Blue Cross Blue Shield PPO, where the company pays 75% of the premium and the employee pays 25%. Coverage begins on the first day of employment, with open enrollment in November each year.
+2026-12-13 13:19:26,715 - AIRAG - INFO - embeddings - Total execution time for imports: 0.9263944625854492 seconds
+2026-12-13 13:19:26,717 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:19:33,039 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:19:35,546 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:19:35,546 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:19:36,005 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:19:36,006 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 13:19:36,006 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:19:38,674 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 13:20:23,559 - AIRAG - INFO - embeddings - Total execution time for imports: 0.9636485576629639 seconds
+2026-12-13 13:20:23,561 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:20:30,147 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:20:32,601 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:20:32,602 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:20:33,054 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:20:33,054 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 13:20:33,054 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:20:35,078 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 13:20:56,157 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8623619079589844 seconds
+2026-12-13 13:20:56,159 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:21:02,375 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:21:05,978 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:21:05,979 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:21:06,416 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:21:06,416 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 13:21:06,416 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:21:08,782 - AIRAG - INFO - inference - Generated answer: No, that is not correct. The company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 13:21:31,804 - AIRAG - INFO - embeddings - Total execution time for imports: 0.6643946170806885 seconds
+2026-12-13 13:21:31,805 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:21:37,957 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:21:40,437 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:21:40,438 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:21:40,912 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:21:40,912 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 13:21:40,912 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:21:42,820 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 13:22:18,542 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8275485038757324 seconds
+2026-12-13 13:22:18,543 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 13:22:24,700 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 13:22:27,317 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:22:27,318 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:22:27,775 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 13:22:27,775 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 13:22:27,775 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 13:22:29,933 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, not vehicle insurance. There is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 13:23:11,150 - AIRAG - INFO - embeddings - Total execution time for imports: 0.6745572090148926 seconds
+2026-12-13 13:23:17,574 - AIRAG - INFO - retriever - Embedded for the query 'Your query here'
+2026-12-13 13:23:17,574 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:23:18,080 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'Your query here'
+2026-12-13 13:23:18,082 - AIRAG - INFO - retriever - Total execution time: 3.305558443069458 seconds
+2026-12-13 13:26:32,447 - AIRAG - INFO - embeddings - Total execution time for imports: 0.6912031173706055 seconds
+2026-12-13 13:26:38,665 - AIRAG - INFO - retriever - Embedded for the query 'Your query here'
+2026-12-13 13:26:38,666 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:26:39,126 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'Your query here'
+2026-12-13 13:26:39,128 - AIRAG - INFO - retriever - Total execution time: 3.013495445251465 seconds
+2026-12-13 13:28:32,140 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8608331680297852 seconds
+2026-12-13 13:28:38,199 - AIRAG - INFO - retriever - Embedded for the query 'Your query here'
+2026-12-13 13:28:38,199 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:28:38,627 - AIRAG - ERROR - retriever - Error retrieving results for query 'Your query here': 'ScoredPoint' object is not subscriptable
+2026-12-13 13:55:48,147 - AIRAG - INFO - embeddings - Total execution time for imports: 1.0023317337036133 seconds
+2026-12-13 13:56:08,946 - AIRAG - INFO - retriever - Embedded for the query 'Your query here'
+2026-12-13 13:56:08,946 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 13:56:09,497 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'Your query here'
+2026-12-13 13:56:09,499 - AIRAG - INFO - retriever - Total execution time: 3.3675079345703125 seconds
+2026-12-13 18:59:16,012 - AIRAG - INFO - embeddings - Total execution time for imports: 1.4731042385101318 seconds
+2026-12-13 18:59:16,016 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 18:59:28,713 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 18:59:32,061 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 18:59:32,061 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 18:59:33,145 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 18:59:33,146 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 18:59:33,146 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 18:59:35,249 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 19:00:33,837 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8080563545227051 seconds
+2026-12-13 19:00:33,838 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 19:00:40,150 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 19:00:43,026 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:00:43,027 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 19:00:43,538 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:00:43,539 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 19:00:43,539 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 19:00:45,697 - AIRAG - INFO - inference - Generated answer: No, that is not correct. The company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-13 19:01:21,035 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8906166553497314 seconds
+2026-12-13 19:01:21,036 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 19:01:27,193 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 19:01:30,231 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:01:30,232 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 19:01:30,718 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:01:30,718 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 19:01:30,718 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 19:01:32,895 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance premium coverage in the provided context.
+2026-12-13 19:01:58,044 - AIRAG - INFO - embeddings - Total execution time for imports: 0.9003183841705322 seconds
+2026-12-13 19:01:58,045 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 19:02:04,553 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 19:02:07,302 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:02:07,302 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 19:02:07,772 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:02:07,772 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 19:02:07,772 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 19:02:09,865 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance premium coverage in the provided context.
+2026-12-13 19:02:29,355 - AIRAG - INFO - embeddings - Total execution time for imports: 0.8230135440826416 seconds
+2026-12-13 19:02:29,356 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 19:02:35,407 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 19:02:38,329 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:02:38,329 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 19:02:38,757 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:02:38,758 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 19:02:38,758 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 19:02:40,996 - AIRAG - INFO - inference - Generated answer: No, the company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance premium coverage in the provided context.
+2026-12-13 19:07:19,548 - AIRAG - INFO - embeddings - Total execution time for imports: 1.4309985637664795 seconds
+2026-12-13 19:07:19,549 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 19:07:32,148 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 19:07:38,569 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:07:38,570 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 19:07:39,665 - AIRAG - INFO - retriever - Reranker is enabled
+2026-12-13 19:07:39,666 - AIRAG - INFO - reranker - Reranker is enabled
+2026-12-13 19:07:41,380 - AIRAG - INFO - reranker - length of encoder_results_chunk: 20
+2026-12-13 19:07:42,198 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-12-13 19:07:42,228 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?': 'list' object can't be awaited
+2026-12-13 19:07:42,229 - AIRAG - ERROR - inference - Error running inference pipeline: 'list' object can't be awaited
+2026-12-13 19:08:46,930 - AIRAG - INFO - embeddings - Total execution time for imports: 1.744523286819458 seconds
+2026-12-13 19:08:46,932 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-13 19:09:00,844 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-13 19:09:05,712 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:09:05,712 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-13 19:09:07,028 - AIRAG - INFO - retriever - Reranker is enabled
+2026-12-13 19:09:07,029 - AIRAG - INFO - reranker - Reranker is enabled
+2026-12-13 19:09:08,551 - AIRAG - INFO - reranker - length of encoder_results_chunk: 20
+2026-12-13 19:09:09,229 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-12-13 19:09:09,230 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-13 19:09:09,231 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-13 19:09:09,232 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-13 19:09:11,557 - AIRAG - INFO - inference - Generated answer: No, that is not correct. The company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.
+2026-12-15 19:42:36,147 - AIRAG - INFO - embeddings - Total execution time for imports: 1.1107628345489502 seconds
+2026-12-15 19:42:36,153 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-15 19:43:09,480 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-15 19:43:15,701 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-15 19:43:15,701 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-15 19:43:20,324 - AIRAG - ERROR - retriever - Error retrieving results for query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?': [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-15 19:43:20,325 - AIRAG - ERROR - inference - Error running inference pipeline: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-15 19:44:13,191 - AIRAG - INFO - embeddings - Total execution time for imports: 1.1232492923736572 seconds
+2026-12-15 19:44:13,194 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-15 19:44:26,874 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-15 19:44:32,083 - AIRAG - INFO - retriever - Embedded for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-15 19:44:32,083 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-15 19:44:32,630 - AIRAG - INFO - retriever - Reranker is enabled
+2026-12-15 19:44:32,630 - AIRAG - INFO - reranker - Reranker is enabled
+2026-12-15 19:44:34,158 - AIRAG - INFO - reranker - length of encoder_results_chunk: 20
+2026-12-15 19:44:34,717 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2026-12-15 19:44:34,717 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?'
+2026-12-15 19:44:34,719 - AIRAG - INFO - prompts - Building generator prompt for query: I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?
+2026-12-15 19:44:34,719 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-15 19:44:37,330 - AIRAG - INFO - inference - Generated answer: No, that is not correct. The company covers 75% of the medical insurance premium, but there is no mention of vehicle insurance coverage in the provided context.

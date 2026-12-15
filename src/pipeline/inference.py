@@ -25,8 +25,8 @@ class InferencePipeline:
 
         
 async def main():
-    #query = sys.argv[1]
-    query = "What is the medicalinsurance in our company ?"
+    query = sys.argv[1]
+    #query = "What is the medicalinsurance in our company ?"
     pipeline = InferencePipeline()
     await pipeline.run(query)
     

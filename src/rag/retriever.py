@@ -128,16 +128,40 @@ class DenseRetriever(BaseRetriever):
                             }
                         )
                     return top_retrieved
-                    
 
+            elif settings.VECTOR_STORE_TYPE == 'qdrant':
+                logger.info("Using Qdrant as the vector store")
+                from qdrant_client import QdrantClient
 
+                client = QdrantClient(
+                    url=settings.QDRANT_URL,
+                    api_key=settings.QDRANT_API_KEY
+                    )
+                collection_name = settings.QDRANT_COLLECTION_NAME
+
+                def _chunks_scores(query_embedding: list[float], fetch_k: int | None = None):
+                    search_result = client.query_points(
+                        collection_name=collection_name,
+                        query=query_embedding,
+                        limit=fetch_k
+                    )
+
+                    top_retrieved = [{
+                            "chunk": hit.payload.get("chunk"),
+                            "score": hit.score,
+                            "filename": hit.payload.get("filename")
+                            }
+                            for hit in search_result.points
+                    ]
+
+                    return top_retrieved
 
             # Retrieve top chunks using the appropriate vector store and reranking if needed
             top_retrieved = _chunks_scores(query_embedding, fetch_k)
-            print(top_retrieved)
+            
             if self.reranker and settings.RERANKER_USE:
                 logger.info("Reranker is enabled")   
-                top_retrieved = await self.reranker.rerank(query, top_retrieved, fetch_k)
+                top_retrieved = self.reranker.rerank(query, top_retrieved, fetch_k)
 
             logger.info(f"Top chunks retrieved for the query '{query}'")
             return top_retrieved, query_embedding_tokens
