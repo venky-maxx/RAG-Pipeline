@@ -19,7 +19,7 @@ class CrossEncoderReranker(BaseReranker):
     def __init__(self, model_name: str):
         self.model = CrossEncoder(model_name)
 
-    def rerank(self, query, encoder_results_chunk, top_k: int = 5) -> list[dict]:
+    def rerank(self, query, encoder_results_chunk, top_k: int = settings.TOP_K) -> list[dict]:
 
         logger.info("Reranker is enabled")
         self.model = CrossEncoder(settings.RERANKER_MODEL)

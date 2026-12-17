@@ -54,6 +54,8 @@ class Settings(BaseSettings):
     RERANKER_USE: bool=False
     RERANKER_PROVIDER: str=""
     RERANKER_MODEL: str=""
-    
 
+    USE_MULTI_QUERY: bool=False
+    USE_QUERY_DECOMPOSITION: bool=False
+    
 settings = Settings()

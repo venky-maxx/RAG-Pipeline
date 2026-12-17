@@ -25,8 +25,8 @@ class InferencePipeline:
 
         
 async def main():
-    query = sys.argv[1]
-    #query = "What is the medicalinsurance in our company ?"
+    #query = sys.argv[1]
+    query = "According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?"
     pipeline = InferencePipeline()
     await pipeline.run(query)
     

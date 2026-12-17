@@ -129,7 +129,7 @@ async def run_golden_inference(golden_dataset: list[dict]):
             results_list.append(metrics)
 
             with open(settings.GOLDEN_SET_EVAL_RESULTS, "a", encoding="utf-8") as f:
-                f.write(json.dumps(metrics, indent=4, ensure_ascii=False) + "\n")
+                f.write(json.dumps(metrics, indent=4, ensure_ascii=False, default=lambda o: o.item() if hasattr(o, "item") else str(o)) + "\n")
 
         return results_list 
 
@@ -178,7 +178,7 @@ def aggregate_metrics(results):
 if __name__ == "__main__":
     
     golden_dataset = load_golden_set(Path(settings.GOLDEN_SET)) 
-    golden_dataset = golden_dataset[:2]  # Limit to first 2 entries for testing
+    golden_dataset = golden_dataset[39:40]
     results = asyncio.run(run_golden_inference(golden_dataset))   # Inferencing golden dataset + Judge evaluation
 
     aggregated_metrics = aggregate_metrics(results)

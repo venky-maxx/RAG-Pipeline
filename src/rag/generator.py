@@ -65,16 +65,25 @@ class LLMGenerator:
 
 
 
-    async def generate_text(self, query: str, retrieved_context: list[dict]) -> str:
+    async def generate_query(self, query: str) -> str:
         """Generic method to generate text given a prompt (e.g. for query augmentation)."""
-        
-        prompt, final_context_str = self._build_prompt(query, retrieved_context)
+
+        if settings.USE_MULTI_QUERY:
+            from rag.prompts.prompts import build_multi_query_prompt
+            query = build_multi_query_prompt(query)
+            logger.info(f"Multi-query prompt generated: {query}")
+
+        elif settings.USE_QUERY_DECOMPOSITION:
+            from rag.prompts.prompts import build_query_decomposition_prompt
+            query = build_query_decomposition_prompt(query)
+            logger.info(f"Decomposition prompt generated: {query}")
+       
         logger.info(f"Generating text using {self.source} ({self.model})")
         try:
             if self.source == "openai":
                 response = await self.client.chat.completions.create(
                     model=self.model,
-                    messages=[{"role": "user", "content": prompt}],
+                    messages=[{"role": "user", "content": query}],
                     temperature=settings.OPENAI_TEMPERATURE,
                 )
                 return response.choices[0].message.content
@@ -82,13 +91,14 @@ class LLMGenerator:
             elif self.source == "ollama":
                 response = await self.client.generate(
                     model=self.model,
-                    prompt=prompt,
+                    prompt=query,
                     options={"temperature": settings.OLLAMA_TEMPERATURE},
                 )
                 return response["response"]
         except Exception as e:
             logger.error(f"Error generating text: {e}")
             raise
+
 
     async def generate_answer(
         self, query: str, retrieved_context: list[dict], return_usage: bool = False

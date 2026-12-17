@@ -19,17 +19,11 @@ Methods:
 
 from abc import ABC, abstractmethod
 
-from importlib.resources import path
 import os
 import json
 from time import time
-from xmlrpc import client
 
-import aiofiles
-import chromadb
-from httpx2 import query
-from sympy import denom
-from torch import chunk
+
 from config.settings import settings
 import asyncio
 from rag.embeddings import ModelSelector
@@ -53,6 +47,19 @@ class DenseRetriever(BaseRetriever):
 
     async def retrieve(self, query: str, top_k: int = 5) -> list[dict]:
 
+        if settings.USE_MULTI_QUERY:
+            from rag.generator import LLMGenerator
+            generator = LLMGenerator()
+            query = await generator.generate_query(query)
+            logger.info(f"Multi-query prompt generated: {query}")
+
+        if settings.USE_QUERY_DECOMPOSITION:
+            from rag.generator import LLMGenerator
+            generator = LLMGenerator()
+            query = await generator.generate_query(query)
+            logger.info(f"Decomposition prompt generated: {query}")
+
+        top_k = settings.TOP_K
         fetch_k = top_k * 4 if settings.RERANKER_USE else top_k
         query_embedding = (await ModelSelector.query_get_embedded(query)).data[0].embedding
         query_embedding_tokens = (await ModelSelector.query_get_embedded(query)).usage.prompt_tokens
@@ -161,7 +168,7 @@ class DenseRetriever(BaseRetriever):
             
             if self.reranker and settings.RERANKER_USE:
                 logger.info("Reranker is enabled")   
-                top_retrieved = self.reranker.rerank(query, top_retrieved, fetch_k)
+                top_retrieved = self.reranker.rerank(query, top_retrieved, top_k)
 
             logger.info(f"Top chunks retrieved for the query '{query}'")
             return top_retrieved, query_embedding_tokens
@@ -178,7 +185,8 @@ class DenseRetriever(BaseRetriever):
 if __name__ == "__main__":
     start_time = time()
     app = DenseRetriever()
-    asyncio.run(app.retrieve("Your query here", top_k=settings.TOP_K))
+    response = asyncio.run(app.retrieve("List all the insurance provided by the company ?", top_k=settings.TOP_K))
+    logger.info(f"Query retrieval completed: {response}")
     end_time = time()
     logger.info(f"Total execution time: {end_time - start_time} seconds")
 
