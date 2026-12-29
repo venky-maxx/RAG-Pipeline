@@ -4,19 +4,17 @@
 
 | Metric | Acceptable Threshold | Good Threshold | Value | Threshold Evaluation |
 |---|---|---|---|---|
-| Task Success Rate | 0.6 | 0.8 | 95.40% | Good |
-| Groundedness | 0.8 | 0.95 | 97.30% | Good |
-| Retrieval Hit Rate | 0.7 | 0.9 | 98.60% | Good |
-| Cost / Query | 0.01 | 0.005 | 0.00012$ | Good |
-| Latency (p95) | 3.0 | 1.5 | 11.57s | Poor |
+| Task Success Rate | 0.6 | 0.8 | 20.00% | Poor |
+| Groundedness | 0.8 | 0.95 | 90.00% | Acceptable |
+| Retrieval Hit Rate | 0.7 | 0.9 | 30.00% | Poor |
+| Cost / Query | 0.01 | 0.005 | 0.00014$ | Good |
+| Latency (p95) | 3.0 | 1.5 | 15.55s | Poor |
 
 ## Metrics by Path Level
 
 | Path Level | Count | Task Success Rate | Groundedness | Retrieval Hit Rate |
 |---|---|---|---|---|
-| happy_path | 35 | 98.57% | 100.00% | 100.00% |
-| hard_path | 10 | 83.00% | 87.00% | 93.00% |
-| edge_path | 5 | 98.00% | 99.00% | 100.00% |
+| hard_path | 1 | 20.00% | 90.00% | 30.00% |
 
 ## Threshold Definitions
 ```json
@@ -48,4 +46,4 @@
 
 | Total Questions | Topk Value | Total Input Tokens | Answer Generated Tokens | Cost | Avg Latency |
 |---|---|---|---|---|---|
-| 50 | 5 | 34321.0 | 1111.0 | $0.005861 | 10.71s |
+| 1 | 5 | 714.0 | 59.0 | $0.000143 | 15.55s |

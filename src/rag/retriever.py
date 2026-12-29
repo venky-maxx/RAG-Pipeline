@@ -45,25 +45,10 @@ class DenseRetriever(BaseRetriever):
         else:
             self.reranker = None
 
-    async def retrieve(self, query: str, top_k: int = 5) -> list[dict]:
-
-        if settings.USE_MULTI_QUERY:
-            from rag.generator import LLMGenerator
-            generator = LLMGenerator()
-            query = await generator.generate_query(query)
-            logger.info(f"Multi-query prompt generated: {query}")
-
-        if settings.USE_QUERY_DECOMPOSITION:
-            from rag.generator import LLMGenerator
-            generator = LLMGenerator()
-            query = await generator.generate_query(query)
-            logger.info(f"Decomposition prompt generated: {query}")
-
-        top_k = settings.TOP_K
+    async def retrieve(self, query: str, top_k: int = settings.TOP_K) -> list[dict]:
+        
+        fetch_k = top_k
         fetch_k = top_k * 4 if settings.RERANKER_USE else top_k
-        query_embedding = (await ModelSelector.query_get_embedded(query)).data[0].embedding
-        query_embedding_tokens = (await ModelSelector.query_get_embedded(query)).usage.prompt_tokens
-        logger.info(f"Embedded for the query '{query}'")
         
         try:
             if settings.VECTOR_STORE_TYPE == 'json':
@@ -163,18 +148,66 @@ class DenseRetriever(BaseRetriever):
 
                     return top_retrieved
 
-            # Retrieve top chunks using the appropriate vector store and reranking if needed
-            top_retrieved = _chunks_scores(query_embedding, fetch_k)
-            
-            if self.reranker and settings.RERANKER_USE:
-                logger.info("Reranker is enabled")   
-                top_retrieved = self.reranker.rerank(query, top_retrieved, top_k)
+            if not settings.USE_MULTI_QUERY and not settings.USE_QUERY_DECOMPOSITION:
+                query_embedding = (await ModelSelector.query_get_embedded(query)).data[0].embedding
+                query_embedding_tokens = (await ModelSelector.query_get_embedded(query)).usage.prompt_tokens
+                logger.info(f"Embedded for the query '{query}'")
 
-            logger.info(f"Top chunks retrieved for the query '{query}'")
-            return top_retrieved, query_embedding_tokens
-        
+                # Retrieve top chunks using the appropriate vector store and reranking if needed
+                top_retrieved = _chunks_scores(query_embedding, fetch_k)
                 
-            
+                if self.reranker and settings.RERANKER_USE:
+                    logger.info("Reranker is enabled")   
+                    top_retrieved = self.reranker.rerank(query, top_retrieved, top_k)
+    
+                logger.info(f"Top chunks retrieved for the query '{query}'")
+                return top_retrieved, query_embedding_tokens
+
+            elif settings.USE_MULTI_QUERY or settings.USE_QUERY_DECOMPOSITION:
+
+                if settings.USE_MULTI_QUERY:
+                    from rag.generator import LLMGenerator
+                    generator = LLMGenerator()
+                    res = await generator.generate_query(query)
+                    augmented_queries = ([q.strip() for q in res.split('\n') if q.strip()])
+                    augmented_queries.insert(0, query)
+                    logger.info(f"Multi-query prompt generated: {augmented_queries}")
+        
+                if settings.USE_QUERY_DECOMPOSITION:
+                    from rag.generator import LLMGenerator
+                    generator = LLMGenerator()
+                    result = await generator.generate_query(query)
+                    augmented_queries = [q.strip() for q in result.split('\n') if q.strip()]
+                    augmented_queries.insert(0, query)
+                    logger.info(f"Decomposition prompt generated: {augmented_queries}")
+        
+                all_query_top_retrieved = []
+                query_embedding_tokens = 0
+        
+                for query in augmented_queries:
+                    query_embedding = (await ModelSelector.query_get_embedded(query)).data[0].embedding
+                    query_embedding_tokens = (await ModelSelector.query_get_embedded(query)).usage.prompt_tokens
+                    query_embedding_tokens+=query_embedding_tokens  # Accumulate tokens for all augmented queries
+    
+                    # Retrieve top chunks using the appropriate vector store
+                    top_retrieved_each_query = _chunks_scores(query_embedding, fetch_k)
+                    all_query_top_retrieved.extend(top_retrieved_each_query)
+
+                all_query_top_retrieved = list({d["chunk"]: d for d in all_query_top_retrieved}.values())
+                logger.info(f"Top unique chunks retrieved for the query '{query}': {len(all_query_top_retrieved)}")
+
+
+                if self.reranker and settings.RERANKER_USE:
+                    logger.info("Reranker is enabled")   
+                    top_retrieved = self.reranker.rerank(query, all_query_top_retrieved, top_k)
+
+                logger.info(f"Top retrieved chunks before sorting: {len(top_retrieved)}")
+
+                top_retrieved.sort(key=lambda x: x['score'], reverse=True)
+                top_retrieved = top_retrieved[:top_k]
+
+                return top_retrieved, query_embedding_tokens
+         
         except Exception as e:
             logger.error(f"Error retrieving results for query '{query}': {str(e)}")
             raise

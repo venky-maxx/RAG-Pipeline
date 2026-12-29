@@ -57,5 +57,12 @@ class Settings(BaseSettings):
 
     USE_MULTI_QUERY: bool=False
     USE_QUERY_DECOMPOSITION: bool=False
+
+    USE_HYBRID_SEARCH: bool=False
+    USE_HYBRID_EMBEDDING: bool=False
+
+    SPARSE_EMBEDDING_MODEL: str=""
+    SPLADE_MODEL: str=""
+    BM25_MODEL: str=""
     
 settings = Settings()

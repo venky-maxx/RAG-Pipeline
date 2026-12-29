@@ -3,16 +3,11 @@ from time import time
 
 from abc import ABC, abstractmethod
 import ollama
-start_time = time()
+from torch import chunk
 from config.settings import settings
-from openai import AsyncOpenAI, api_key, base_url
+from openai import AsyncOpenAI
 import asyncio
-
-
 from config.logging_config import logger
-
-end_time = time()
-logger.info(f"Total execution time for imports: {end_time - start_time} seconds")
 
 class BaseEmbedding(ABC):
 
@@ -35,15 +30,15 @@ class OpenAIEmbedding(BaseEmbedding):
     async def embeddings(self, chunk: list[str]) -> list[list[float]]:
         response = await self.client.embeddings.create(
             input = chunk,
-              model = settings.OPENAI_EMBEDDING_MODEL)
+            model = settings.OPENAI_EMBEDDING_MODEL)
         return response.data[0].embedding
 
-    async def query_embeddings(self, chunk: str) -> list[float]:
+    async def query_embeddings(self, query: str) -> list[float]:
         response = await self.client.embeddings.create(
-            input = chunk,
+            input = query,
             model = settings.OPENAI_EMBEDDING_MODEL
             )
-        #return response.data[0].embedding
+        # Returning full response to get the token usage for final calculation
         return response
     
 class OllamaEmbedding(BaseEmbedding):
@@ -83,11 +78,48 @@ class ModelSelector:
         embedding = await model.query_embeddings(query)
         return embedding
 
+    @staticmethod
+    async def sparse_get_embedded(chunks: list[str]):
+        if not getattr(settings, "SPARSE_EMBEDDING_MODEL", None):
+            return None
+        try:
+            from fastembed import SparseTextEmbedding
+            if getattr(settings, "SPARSE_EMBEDDING_MODEL") == "splade":
+                sparse_model = SparseTextEmbedding(model_name=settings.SPLADE_MODEL)
+
+            elif getattr(settings, "SPARSE_EMBEDDING_MODEL") == "bm25":
+                sparse_model = SparseTextEmbedding(model_name=settings.BM25_MODEL)
+            
+            return [list(sparse_model.embed([chunk]))[0] for chunk in chunks]
+        
+        except Exception as e:
+            logger.error(f"Error initializing sparse embedding model for chunks: {e}")
+            return None
+
+    @staticmethod
+    async def sparse_query_get_embedded(query: str) -> list[float]:
+        if not getattr(settings, "SPARSE_EMBEDDING_MODEL", None):
+            return None
+        try:
+            from fastembed import SparseTextEmbedding
+            if getattr(settings, "SPARSE_EMBEDDING_MODEL") == "splade":
+                sparse_model = SparseTextEmbedding(model_name=settings.SPLADE_MODEL)
+            elif getattr(settings, "SPARSE_EMBEDDING_MODEL") == "bm25":
+                sparse_model = SparseTextEmbedding(model_name=settings.BM25_MODEL)
+            return list(sparse_model.embed(query))[0]
+        except Exception as e:
+            logger.error(f"Error initializing sparse embedding model for query: {e}")
+            return None
+        
 
 if __name__ == "__main__":
     
-    query = "This is a query."
-    asyncio.run(ModelSelector.query_get_embedded(query))
+    query = ["This is a query.","ghjk","cvghbj"]
+    start_time = time()
+    sparse_vec=asyncio.run(ModelSelector.sparse_get_embedded(query))
+    print(type(sparse_vec[1].values))
+
+    #asyncio.run(ModelSelector.query_get_embedded(query))
     end_time = time()
     logger.info(f"Total execution time: {end_time - start_time} seconds")
 

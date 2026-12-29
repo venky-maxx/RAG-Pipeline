@@ -29,6 +29,7 @@ class DocumentIngestionPipeline:
     def __init__(self):
         print("Document Ingestion Pipeline initialized!")
 
+    # Ingest a single file into the vector store
     async def ingest_file(self, file: str):
         filepath = Path(file)
         
@@ -41,17 +42,16 @@ class DocumentIngestionPipeline:
         
         logger.info(f"embedding file....")
         embeddings = await ModelSelector.get_embedded(chunks)
+        sparse_embeddings = await ModelSelector.sparse_get_embedded(chunks) if settings.USE_HYBRID_EMBEDDING else None
 
         logger.info(f"Vector store initialized....")
         vector_store = VectorStoreFactory.get_vector_store()
-        vector_store.store(filepath, chunks, embeddings)
-        logger.info("Vector stored")
-
+        vector_store.store(filepath, chunks, embeddings, sparse_embeddings)
         
+    # Ingest all files in a directory recursively
     async def ingest_directory(self, files_path: str) -> list[str]:
         files_path = Path(files_path)
         files = list(files_path.rglob("*"))  # Recursively find all files
-        
         for file in files:
             if file.is_file() and file.name != ".gitkeep":
                 await self.ingest_file(file)
