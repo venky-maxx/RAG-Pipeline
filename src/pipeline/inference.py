@@ -12,9 +12,9 @@ class InferencePipeline:
             from rag.generator import LLMGenerator
             generator = LLMGenerator()
             
-            logger.info("Dense Retriever initialized")
-            from rag.retriever import DenseRetriever
-            retrieved_context, query_embedding_token = await DenseRetriever().retrieve(query, top_k=settings.TOP_K) 
+            logger.info("Retriever initialized")
+            from rag.retriever import Retriever
+            retrieved_context, query_embedding_token = await Retriever().retrieve(query, top_k=settings.TOP_K) 
 
             response = await generator.generate_answer(query, retrieved_context)
             logger.info(f"Generated answer: {response.choices[0].message.content}")

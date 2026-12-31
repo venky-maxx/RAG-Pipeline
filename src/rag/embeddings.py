@@ -79,7 +79,7 @@ class ModelSelector:
         return embedding
 
     @staticmethod
-    async def sparse_get_embedded(chunks: list[str]):
+    def sparse_get_embedded(chunks: list[str]):
         if not getattr(settings, "SPARSE_EMBEDDING_MODEL", None):
             return None
         try:
@@ -97,7 +97,7 @@ class ModelSelector:
             return None
 
     @staticmethod
-    async def sparse_query_get_embedded(query: str) -> list[float]:
+    def sparse_query_get_embedded(query: str) -> list[float]:
         if not getattr(settings, "SPARSE_EMBEDDING_MODEL", None):
             return None
         try:
@@ -114,10 +114,10 @@ class ModelSelector:
 
 if __name__ == "__main__":
     
-    query = ["This is a query.","ghjk","cvghbj"]
+    query = "This is a query."
     start_time = time()
-    sparse_vec=asyncio.run(ModelSelector.sparse_get_embedded(query))
-    print(type(sparse_vec[1].values))
+    sparse_vec=ModelSelector.sparse_query_get_embedded(query)
+    print(sparse_vec.indices.tolist())
 
     #asyncio.run(ModelSelector.query_get_embedded(query))
     end_time = time()

@@ -13525,3 +13525,428 @@ Output (3 queries): Provide these alternative questions separated by newlines. D
 2026-12-29 10:17:15,535 - AIRAG - INFO - embeddings - Chunk 2 is embedded
 2026-12-29 10:17:16,243 - AIRAG - INFO - embeddings - Chunk 3 is embedded
 2026-12-29 10:17:16,243 - AIRAG - INFO - store - Vector store initialized....
+2026-12-30 08:00:27,632 - AIRAG - INFO - store - Ingesting file....
+2026-12-30 08:00:27,657 - AIRAG - INFO - store - Chunking file....
+2026-12-30 08:00:27,658 - AIRAG - INFO - chunking - Total Chunks created: 260
+2026-12-30 08:00:27,658 - AIRAG - INFO - store - embedding file....
+2026-12-30 08:00:29,339 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-30 08:00:30,027 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-30 08:00:30,719 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-30 08:01:17,320 - AIRAG - INFO - store - Ingesting file....
+2026-12-30 08:01:17,321 - AIRAG - INFO - store - Chunking file....
+2026-12-30 08:01:17,322 - AIRAG - INFO - chunking - Total Chunks created: 3
+2026-12-30 08:01:17,322 - AIRAG - INFO - store - embedding file....
+2026-12-30 08:01:18,629 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-30 08:01:19,297 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-30 08:01:20,019 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-30 08:01:22,297 - AIRAG - INFO - store - Vector store initialized....
+2026-12-30 08:07:27,100 - AIRAG - INFO - store - Ingesting file....
+2026-12-30 08:07:27,104 - AIRAG - INFO - store - Chunking file....
+2026-12-30 08:07:27,104 - AIRAG - INFO - chunking - Total Chunks created: 6
+2026-12-30 08:07:27,104 - AIRAG - INFO - store - embedding file....
+2026-12-30 08:07:28,629 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-30 08:07:29,348 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-30 08:07:30,089 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-30 08:07:30,918 - AIRAG - INFO - embeddings - Chunk 4 is embedded
+2026-12-30 08:07:31,659 - AIRAG - INFO - embeddings - Chunk 5 is embedded
+2026-12-30 08:07:32,387 - AIRAG - INFO - embeddings - Chunk 6 is embedded
+2026-12-30 08:07:34,729 - AIRAG - INFO - store - Vector store initialized....
+2026-12-30 08:09:24,155 - AIRAG - INFO - store - Ingesting file....
+2026-12-30 08:09:24,157 - AIRAG - INFO - store - Chunking file....
+2026-12-30 08:09:24,157 - AIRAG - INFO - chunking - Total Chunks created: 6
+2026-12-30 08:09:24,157 - AIRAG - INFO - store - embedding file....
+2026-12-30 08:09:25,662 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-30 08:09:26,468 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-30 08:09:27,183 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-30 08:09:27,900 - AIRAG - INFO - embeddings - Chunk 4 is embedded
+2026-12-30 08:09:28,572 - AIRAG - INFO - embeddings - Chunk 5 is embedded
+2026-12-30 08:09:29,299 - AIRAG - INFO - embeddings - Chunk 6 is embedded
+2026-12-30 08:09:31,322 - AIRAG - INFO - store - Vector store initialized....
+2026-12-30 10:36:20,724 - AIRAG - INFO - store - Ingesting file....
+2026-12-30 10:36:20,757 - AIRAG - INFO - store - Chunking file....
+2026-12-30 10:36:20,757 - AIRAG - INFO - chunking - Total Chunks created: 260
+2026-12-30 10:36:20,757 - AIRAG - INFO - store - embedding file....
+2026-12-30 10:36:22,366 - AIRAG - INFO - embeddings - Chunk 1 is embedded
+2026-12-30 10:36:23,183 - AIRAG - INFO - embeddings - Chunk 2 is embedded
+2026-12-30 10:36:23,897 - AIRAG - INFO - embeddings - Chunk 3 is embedded
+2026-12-30 10:36:24,719 - AIRAG - INFO - embeddings - Chunk 4 is embedded
+2026-12-30 10:36:25,453 - AIRAG - INFO - embeddings - Chunk 5 is embedded
+2026-12-30 10:36:26,224 - AIRAG - INFO - embeddings - Chunk 6 is embedded
+2026-12-30 10:36:26,953 - AIRAG - INFO - embeddings - Chunk 7 is embedded
+2026-12-30 10:36:27,789 - AIRAG - INFO - embeddings - Chunk 8 is embedded
+2026-12-30 10:36:28,505 - AIRAG - INFO - embeddings - Chunk 9 is embedded
+2026-12-30 10:36:29,223 - AIRAG - INFO - embeddings - Chunk 10 is embedded
+2026-12-30 10:36:29,941 - AIRAG - INFO - embeddings - Chunk 11 is embedded
+2026-12-30 10:36:30,637 - AIRAG - INFO - embeddings - Chunk 12 is embedded
+2026-12-30 10:36:31,376 - AIRAG - INFO - embeddings - Chunk 13 is embedded
+2026-12-30 10:36:32,093 - AIRAG - INFO - embeddings - Chunk 14 is embedded
+2026-12-30 10:36:32,822 - AIRAG - INFO - embeddings - Chunk 15 is embedded
+2026-12-30 10:36:33,526 - AIRAG - INFO - embeddings - Chunk 16 is embedded
+2026-12-30 10:36:34,344 - AIRAG - INFO - embeddings - Chunk 17 is embedded
+2026-12-30 10:36:35,076 - AIRAG - INFO - embeddings - Chunk 18 is embedded
+2026-12-30 10:36:35,946 - AIRAG - INFO - embeddings - Chunk 19 is embedded
+2026-12-30 10:36:36,699 - AIRAG - INFO - embeddings - Chunk 20 is embedded
+2026-12-30 10:36:37,422 - AIRAG - INFO - embeddings - Chunk 21 is embedded
+2026-12-30 10:36:38,235 - AIRAG - INFO - embeddings - Chunk 22 is embedded
+2026-12-30 10:36:38,945 - AIRAG - INFO - embeddings - Chunk 23 is embedded
+2026-12-30 10:36:39,659 - AIRAG - INFO - embeddings - Chunk 24 is embedded
+2026-12-30 10:36:40,510 - AIRAG - INFO - embeddings - Chunk 25 is embedded
+2026-12-30 10:36:41,411 - AIRAG - INFO - embeddings - Chunk 26 is embedded
+2026-12-30 10:36:42,128 - AIRAG - INFO - embeddings - Chunk 27 is embedded
+2026-12-30 10:36:42,867 - AIRAG - INFO - embeddings - Chunk 28 is embedded
+2026-12-30 10:36:43,667 - AIRAG - INFO - embeddings - Chunk 29 is embedded
+2026-12-30 10:36:44,487 - AIRAG - INFO - embeddings - Chunk 30 is embedded
+2026-12-30 10:36:45,206 - AIRAG - INFO - embeddings - Chunk 31 is embedded
+2026-12-30 10:36:45,917 - AIRAG - INFO - embeddings - Chunk 32 is embedded
+2026-12-30 10:36:46,632 - AIRAG - INFO - embeddings - Chunk 33 is embedded
+2026-12-30 10:36:47,347 - AIRAG - INFO - embeddings - Chunk 34 is embedded
+2026-12-30 10:36:48,064 - AIRAG - INFO - embeddings - Chunk 35 is embedded
+2026-12-30 10:36:48,784 - AIRAG - INFO - embeddings - Chunk 36 is embedded
+2026-12-30 10:36:49,506 - AIRAG - INFO - embeddings - Chunk 37 is embedded
+2026-12-30 10:36:50,323 - AIRAG - INFO - embeddings - Chunk 38 is embedded
+2026-12-30 10:36:51,040 - AIRAG - INFO - embeddings - Chunk 39 is embedded
+2026-12-30 10:36:51,755 - AIRAG - INFO - embeddings - Chunk 40 is embedded
+2026-12-30 10:36:52,574 - AIRAG - INFO - embeddings - Chunk 41 is embedded
+2026-12-30 10:36:53,310 - AIRAG - INFO - embeddings - Chunk 42 is embedded
+2026-12-30 10:36:54,043 - AIRAG - INFO - embeddings - Chunk 43 is embedded
+2026-12-30 10:36:54,727 - AIRAG - INFO - embeddings - Chunk 44 is embedded
+2026-12-30 10:36:55,439 - AIRAG - INFO - embeddings - Chunk 45 is embedded
+2026-12-30 10:36:56,156 - AIRAG - INFO - embeddings - Chunk 46 is embedded
+2026-12-30 10:36:56,872 - AIRAG - INFO - embeddings - Chunk 47 is embedded
+2026-12-30 10:36:57,594 - AIRAG - INFO - embeddings - Chunk 48 is embedded
+2026-12-30 10:36:58,337 - AIRAG - INFO - embeddings - Chunk 49 is embedded
+2026-12-30 10:36:59,028 - AIRAG - INFO - embeddings - Chunk 50 is embedded
+2026-12-30 10:36:59,740 - AIRAG - INFO - embeddings - Chunk 51 is embedded
+2026-12-30 10:37:00,456 - AIRAG - INFO - embeddings - Chunk 52 is embedded
+2026-12-30 10:37:01,236 - AIRAG - INFO - embeddings - Chunk 53 is embedded
+2026-12-30 10:37:01,991 - AIRAG - INFO - embeddings - Chunk 54 is embedded
+2026-12-30 10:37:02,716 - AIRAG - INFO - embeddings - Chunk 55 is embedded
+2026-12-30 10:37:03,528 - AIRAG - INFO - embeddings - Chunk 56 is embedded
+2026-12-30 10:37:04,259 - AIRAG - INFO - embeddings - Chunk 57 is embedded
+2026-12-30 10:37:04,964 - AIRAG - INFO - embeddings - Chunk 58 is embedded
+2026-12-30 10:37:05,681 - AIRAG - INFO - embeddings - Chunk 59 is embedded
+2026-12-30 10:37:06,429 - AIRAG - INFO - embeddings - Chunk 60 is embedded
+2026-12-30 10:37:07,216 - AIRAG - INFO - embeddings - Chunk 61 is embedded
+2026-12-30 10:37:07,931 - AIRAG - INFO - embeddings - Chunk 62 is embedded
+2026-12-30 10:37:08,648 - AIRAG - INFO - embeddings - Chunk 63 is embedded
+2026-12-30 10:37:09,370 - AIRAG - INFO - embeddings - Chunk 64 is embedded
+2026-12-30 10:37:10,096 - AIRAG - INFO - embeddings - Chunk 65 is embedded
+2026-12-30 10:37:10,902 - AIRAG - INFO - embeddings - Chunk 66 is embedded
+2026-12-30 10:37:11,727 - AIRAG - INFO - embeddings - Chunk 67 is embedded
+2026-12-30 10:37:12,438 - AIRAG - INFO - embeddings - Chunk 68 is embedded
+2026-12-30 10:37:13,159 - AIRAG - INFO - embeddings - Chunk 69 is embedded
+2026-12-30 10:37:13,974 - AIRAG - INFO - embeddings - Chunk 70 is embedded
+2026-12-30 10:37:14,691 - AIRAG - INFO - embeddings - Chunk 71 is embedded
+2026-12-30 10:37:15,406 - AIRAG - INFO - embeddings - Chunk 72 is embedded
+2026-12-30 10:37:16,125 - AIRAG - INFO - embeddings - Chunk 73 is embedded
+2026-12-30 10:37:16,839 - AIRAG - INFO - embeddings - Chunk 74 is embedded
+2026-12-30 10:37:17,678 - AIRAG - INFO - embeddings - Chunk 75 is embedded
+2026-12-30 10:37:18,385 - AIRAG - INFO - embeddings - Chunk 76 is embedded
+2026-12-30 10:37:19,095 - AIRAG - INFO - embeddings - Chunk 77 is embedded
+2026-12-30 10:37:19,812 - AIRAG - INFO - embeddings - Chunk 78 is embedded
+2026-12-30 10:37:20,529 - AIRAG - INFO - embeddings - Chunk 79 is embedded
+2026-12-30 10:37:21,243 - AIRAG - INFO - embeddings - Chunk 80 is embedded
+2026-12-30 10:37:21,910 - AIRAG - INFO - embeddings - Chunk 81 is embedded
+2026-12-30 10:37:22,677 - AIRAG - INFO - embeddings - Chunk 82 is embedded
+2026-12-30 10:37:23,394 - AIRAG - INFO - embeddings - Chunk 83 is embedded
+2026-12-30 10:37:24,112 - AIRAG - INFO - embeddings - Chunk 84 is embedded
+2026-12-30 10:37:24,829 - AIRAG - INFO - embeddings - Chunk 85 is embedded
+2026-12-30 10:37:25,652 - AIRAG - INFO - embeddings - Chunk 86 is embedded
+2026-12-30 10:37:26,322 - AIRAG - INFO - embeddings - Chunk 87 is embedded
+2026-12-30 10:37:27,084 - AIRAG - INFO - embeddings - Chunk 88 is embedded
+2026-12-30 10:37:27,804 - AIRAG - INFO - embeddings - Chunk 89 is embedded
+2026-12-30 10:37:28,514 - AIRAG - INFO - embeddings - Chunk 90 is embedded
+2026-12-30 10:37:29,231 - AIRAG - INFO - embeddings - Chunk 91 is embedded
+2026-12-30 10:37:29,933 - AIRAG - INFO - embeddings - Chunk 92 is embedded
+2026-12-30 10:37:30,663 - AIRAG - INFO - embeddings - Chunk 93 is embedded
+2026-12-30 10:37:31,380 - AIRAG - INFO - embeddings - Chunk 94 is embedded
+2026-12-30 10:37:32,101 - AIRAG - INFO - embeddings - Chunk 95 is embedded
+2026-12-30 10:37:32,815 - AIRAG - INFO - embeddings - Chunk 96 is embedded
+2026-12-30 10:37:33,533 - AIRAG - INFO - embeddings - Chunk 97 is embedded
+2026-12-30 10:37:34,247 - AIRAG - INFO - embeddings - Chunk 98 is embedded
+2026-12-30 10:37:35,036 - AIRAG - INFO - embeddings - Chunk 99 is embedded
+2026-12-30 10:37:35,708 - AIRAG - INFO - embeddings - Chunk 100 is embedded
+2026-12-30 10:37:36,427 - AIRAG - INFO - embeddings - Chunk 101 is embedded
+2026-12-30 10:37:37,134 - AIRAG - INFO - embeddings - Chunk 102 is embedded
+2026-12-30 10:37:37,809 - AIRAG - INFO - embeddings - Chunk 103 is embedded
+2026-12-30 10:37:38,652 - AIRAG - INFO - embeddings - Chunk 104 is embedded
+2026-12-30 10:37:39,371 - AIRAG - INFO - embeddings - Chunk 105 is embedded
+2026-12-30 10:37:40,097 - AIRAG - INFO - embeddings - Chunk 106 is embedded
+2026-12-30 10:37:40,909 - AIRAG - INFO - embeddings - Chunk 107 is embedded
+2026-12-30 10:37:41,626 - AIRAG - INFO - embeddings - Chunk 108 is embedded
+2026-12-30 10:37:42,357 - AIRAG - INFO - embeddings - Chunk 109 is embedded
+2026-12-30 10:37:43,055 - AIRAG - INFO - embeddings - Chunk 110 is embedded
+2026-12-30 10:37:43,774 - AIRAG - INFO - embeddings - Chunk 111 is embedded
+2026-12-30 10:37:44,487 - AIRAG - INFO - embeddings - Chunk 112 is embedded
+2026-12-30 10:37:45,308 - AIRAG - INFO - embeddings - Chunk 113 is embedded
+2026-12-30 10:37:46,103 - AIRAG - INFO - embeddings - Chunk 114 is embedded
+2026-12-30 10:37:46,845 - AIRAG - INFO - embeddings - Chunk 115 is embedded
+2026-12-30 10:37:47,664 - AIRAG - INFO - embeddings - Chunk 116 is embedded
+2026-12-30 10:37:48,380 - AIRAG - INFO - embeddings - Chunk 117 is embedded
+2026-12-30 10:37:49,096 - AIRAG - INFO - embeddings - Chunk 118 is embedded
+2026-12-30 10:37:49,818 - AIRAG - INFO - embeddings - Chunk 119 is embedded
+2026-12-30 10:37:50,495 - AIRAG - INFO - embeddings - Chunk 120 is embedded
+2026-12-30 10:37:51,252 - AIRAG - INFO - embeddings - Chunk 121 is embedded
+2026-12-30 10:37:51,969 - AIRAG - INFO - embeddings - Chunk 122 is embedded
+2026-12-30 10:37:52,781 - AIRAG - INFO - embeddings - Chunk 123 is embedded
+2026-12-30 10:37:53,532 - AIRAG - INFO - embeddings - Chunk 124 is embedded
+2026-12-30 10:37:54,205 - AIRAG - INFO - embeddings - Chunk 125 is embedded
+2026-12-30 10:37:54,912 - AIRAG - INFO - embeddings - Chunk 126 is embedded
+2026-12-30 10:37:55,751 - AIRAG - INFO - embeddings - Chunk 127 is embedded
+2026-12-30 10:37:56,433 - AIRAG - INFO - embeddings - Chunk 128 is embedded
+2026-12-30 10:37:57,097 - AIRAG - INFO - embeddings - Chunk 129 is embedded
+2026-12-30 10:37:57,808 - AIRAG - INFO - embeddings - Chunk 130 is embedded
+2026-12-30 10:37:58,533 - AIRAG - INFO - embeddings - Chunk 131 is embedded
+2026-12-30 10:37:59,233 - AIRAG - INFO - embeddings - Chunk 132 is embedded
+2026-12-30 10:38:00,053 - AIRAG - INFO - embeddings - Chunk 133 is embedded
+2026-12-30 10:38:00,870 - AIRAG - INFO - embeddings - Chunk 134 is embedded
+2026-12-30 10:38:01,594 - AIRAG - INFO - embeddings - Chunk 135 is embedded
+2026-12-30 10:38:02,415 - AIRAG - INFO - embeddings - Chunk 136 is embedded
+2026-12-30 10:38:03,132 - AIRAG - INFO - embeddings - Chunk 137 is embedded
+2026-12-30 10:38:03,841 - AIRAG - INFO - embeddings - Chunk 138 is embedded
+2026-12-30 10:38:04,564 - AIRAG - INFO - embeddings - Chunk 139 is embedded
+2026-12-30 10:38:05,377 - AIRAG - INFO - embeddings - Chunk 140 is embedded
+2026-12-30 10:38:06,094 - AIRAG - INFO - embeddings - Chunk 141 is embedded
+2026-12-30 10:38:06,810 - AIRAG - INFO - embeddings - Chunk 142 is embedded
+2026-12-30 10:38:07,529 - AIRAG - INFO - embeddings - Chunk 143 is embedded
+2026-12-30 10:38:08,246 - AIRAG - INFO - embeddings - Chunk 144 is embedded
+2026-12-30 10:38:08,964 - AIRAG - INFO - embeddings - Chunk 145 is embedded
+2026-12-30 10:38:09,783 - AIRAG - INFO - embeddings - Chunk 146 is embedded
+2026-12-30 10:38:10,630 - AIRAG - INFO - embeddings - Chunk 147 is embedded
+2026-12-30 10:38:11,327 - AIRAG - INFO - embeddings - Chunk 148 is embedded
+2026-12-30 10:38:12,138 - AIRAG - INFO - embeddings - Chunk 149 is embedded
+2026-12-30 10:38:12,854 - AIRAG - INFO - embeddings - Chunk 150 is embedded
+2026-12-30 10:38:13,533 - AIRAG - INFO - embeddings - Chunk 151 is embedded
+2026-12-30 10:38:14,286 - AIRAG - INFO - embeddings - Chunk 152 is embedded
+2026-12-30 10:38:15,027 - AIRAG - INFO - embeddings - Chunk 153 is embedded
+2026-12-30 10:38:15,822 - AIRAG - INFO - embeddings - Chunk 154 is embedded
+2026-12-30 10:38:16,540 - AIRAG - INFO - embeddings - Chunk 155 is embedded
+2026-12-30 10:38:17,359 - AIRAG - INFO - embeddings - Chunk 156 is embedded
+2026-12-30 10:38:18,076 - AIRAG - INFO - embeddings - Chunk 157 is embedded
+2026-12-30 10:38:18,791 - AIRAG - INFO - embeddings - Chunk 158 is embedded
+2026-12-30 10:38:19,517 - AIRAG - INFO - embeddings - Chunk 159 is embedded
+2026-12-30 10:38:20,330 - AIRAG - INFO - embeddings - Chunk 160 is embedded
+2026-12-30 10:38:21,118 - AIRAG - INFO - embeddings - Chunk 161 is embedded
+2026-12-30 10:38:21,826 - AIRAG - INFO - embeddings - Chunk 162 is embedded
+2026-12-30 10:38:22,581 - AIRAG - INFO - embeddings - Chunk 163 is embedded
+2026-12-30 10:38:23,298 - AIRAG - INFO - embeddings - Chunk 164 is embedded
+2026-12-30 10:38:24,119 - AIRAG - INFO - embeddings - Chunk 165 is embedded
+2026-12-30 10:38:24,852 - AIRAG - INFO - embeddings - Chunk 166 is embedded
+2026-12-30 10:38:25,552 - AIRAG - INFO - embeddings - Chunk 167 is embedded
+2026-12-30 10:38:26,311 - AIRAG - INFO - embeddings - Chunk 168 is embedded
+2026-12-30 10:38:27,090 - AIRAG - INFO - embeddings - Chunk 169 is embedded
+2026-12-30 10:38:27,805 - AIRAG - INFO - embeddings - Chunk 170 is embedded
+2026-12-30 10:38:28,622 - AIRAG - INFO - embeddings - Chunk 171 is embedded
+2026-12-30 10:38:29,339 - AIRAG - INFO - embeddings - Chunk 172 is embedded
+2026-12-30 10:38:30,466 - AIRAG - INFO - embeddings - Chunk 173 is embedded
+2026-12-30 10:38:31,167 - AIRAG - INFO - embeddings - Chunk 174 is embedded
+2026-12-30 10:38:31,899 - AIRAG - INFO - embeddings - Chunk 175 is embedded
+2026-12-30 10:38:32,616 - AIRAG - INFO - embeddings - Chunk 176 is embedded
+2026-12-30 10:38:33,355 - AIRAG - INFO - embeddings - Chunk 177 is embedded
+2026-12-30 10:38:34,076 - AIRAG - INFO - embeddings - Chunk 178 is embedded
+2026-12-30 10:38:34,871 - AIRAG - INFO - embeddings - Chunk 179 is embedded
+2026-12-30 10:38:35,587 - AIRAG - INFO - embeddings - Chunk 180 is embedded
+2026-12-30 10:38:36,303 - AIRAG - INFO - embeddings - Chunk 181 is embedded
+2026-12-30 10:38:37,018 - AIRAG - INFO - embeddings - Chunk 182 is embedded
+2026-12-30 10:38:37,737 - AIRAG - INFO - embeddings - Chunk 183 is embedded
+2026-12-30 10:38:38,452 - AIRAG - INFO - embeddings - Chunk 184 is embedded
+2026-12-30 10:38:39,170 - AIRAG - INFO - embeddings - Chunk 185 is embedded
+2026-12-30 10:38:39,992 - AIRAG - INFO - embeddings - Chunk 186 is embedded
+2026-12-30 10:38:40,718 - AIRAG - INFO - embeddings - Chunk 187 is embedded
+2026-12-30 10:38:41,526 - AIRAG - INFO - embeddings - Chunk 188 is embedded
+2026-12-30 10:38:42,253 - AIRAG - INFO - embeddings - Chunk 189 is embedded
+2026-12-30 10:38:43,064 - AIRAG - INFO - embeddings - Chunk 190 is embedded
+2026-12-30 10:38:43,778 - AIRAG - INFO - embeddings - Chunk 191 is embedded
+2026-12-30 10:38:44,596 - AIRAG - INFO - embeddings - Chunk 192 is embedded
+2026-12-30 10:38:45,321 - AIRAG - INFO - embeddings - Chunk 193 is embedded
+2026-12-30 10:38:46,033 - AIRAG - INFO - embeddings - Chunk 194 is embedded
+2026-12-30 10:38:46,712 - AIRAG - INFO - embeddings - Chunk 195 is embedded
+2026-12-30 10:38:47,468 - AIRAG - INFO - embeddings - Chunk 196 is embedded
+2026-12-30 10:38:48,181 - AIRAG - INFO - embeddings - Chunk 197 is embedded
+2026-12-30 10:38:48,898 - AIRAG - INFO - embeddings - Chunk 198 is embedded
+2026-12-30 10:38:49,615 - AIRAG - INFO - embeddings - Chunk 199 is embedded
+2026-12-30 10:38:50,334 - AIRAG - INFO - embeddings - Chunk 200 is embedded
+2026-12-30 10:38:51,152 - AIRAG - INFO - embeddings - Chunk 201 is embedded
+2026-12-30 10:38:51,884 - AIRAG - INFO - embeddings - Chunk 202 is embedded
+2026-12-30 10:38:52,622 - AIRAG - INFO - embeddings - Chunk 203 is embedded
+2026-12-30 10:38:53,372 - AIRAG - INFO - embeddings - Chunk 204 is embedded
+2026-12-30 10:38:54,122 - AIRAG - INFO - embeddings - Chunk 205 is embedded
+2026-12-30 10:38:54,848 - AIRAG - INFO - embeddings - Chunk 206 is embedded
+2026-12-30 10:38:55,555 - AIRAG - INFO - embeddings - Chunk 207 is embedded
+2026-12-30 10:38:56,272 - AIRAG - INFO - embeddings - Chunk 208 is embedded
+2026-12-30 10:38:56,988 - AIRAG - INFO - embeddings - Chunk 209 is embedded
+2026-12-30 10:38:57,705 - AIRAG - INFO - embeddings - Chunk 210 is embedded
+2026-12-30 10:38:58,426 - AIRAG - INFO - embeddings - Chunk 211 is embedded
+2026-12-30 10:38:59,150 - AIRAG - INFO - embeddings - Chunk 212 is embedded
+2026-12-30 10:38:59,960 - AIRAG - INFO - embeddings - Chunk 213 is embedded
+2026-12-30 10:39:00,677 - AIRAG - INFO - embeddings - Chunk 214 is embedded
+2026-12-30 10:39:01,391 - AIRAG - INFO - embeddings - Chunk 215 is embedded
+2026-12-30 10:39:02,213 - AIRAG - INFO - embeddings - Chunk 216 is embedded
+2026-12-30 10:39:03,030 - AIRAG - INFO - embeddings - Chunk 217 is embedded
+2026-12-30 10:39:03,774 - AIRAG - INFO - embeddings - Chunk 218 is embedded
+2026-12-30 10:39:04,567 - AIRAG - INFO - embeddings - Chunk 219 is embedded
+2026-12-30 10:39:05,286 - AIRAG - INFO - embeddings - Chunk 220 is embedded
+2026-12-30 10:39:05,999 - AIRAG - INFO - embeddings - Chunk 221 is embedded
+2026-12-30 10:39:06,716 - AIRAG - INFO - embeddings - Chunk 222 is embedded
+2026-12-30 10:39:07,535 - AIRAG - INFO - embeddings - Chunk 223 is embedded
+2026-12-30 10:39:08,356 - AIRAG - INFO - embeddings - Chunk 224 is embedded
+2026-12-30 10:39:09,033 - AIRAG - INFO - embeddings - Chunk 225 is embedded
+2026-12-30 10:39:09,785 - AIRAG - INFO - embeddings - Chunk 226 is embedded
+2026-12-30 10:39:10,507 - AIRAG - INFO - embeddings - Chunk 227 is embedded
+2026-12-30 10:39:11,188 - AIRAG - INFO - embeddings - Chunk 228 is embedded
+2026-12-30 10:39:11,939 - AIRAG - INFO - embeddings - Chunk 229 is embedded
+2026-12-30 10:39:12,657 - AIRAG - INFO - embeddings - Chunk 230 is embedded
+2026-12-30 10:39:13,373 - AIRAG - INFO - embeddings - Chunk 231 is embedded
+2026-12-30 10:39:14,108 - AIRAG - INFO - embeddings - Chunk 232 is embedded
+2026-12-30 10:39:14,819 - AIRAG - INFO - embeddings - Chunk 233 is embedded
+2026-12-30 10:39:15,524 - AIRAG - INFO - embeddings - Chunk 234 is embedded
+2026-12-30 10:39:16,263 - AIRAG - INFO - embeddings - Chunk 235 is embedded
+2026-12-30 10:39:16,943 - AIRAG - INFO - embeddings - Chunk 236 is embedded
+2026-12-30 10:39:17,681 - AIRAG - INFO - embeddings - Chunk 237 is embedded
+2026-12-30 10:39:18,491 - AIRAG - INFO - embeddings - Chunk 238 is embedded
+2026-12-30 10:39:19,218 - AIRAG - INFO - embeddings - Chunk 239 is embedded
+2026-12-30 10:39:20,034 - AIRAG - INFO - embeddings - Chunk 240 is embedded
+2026-12-30 10:39:20,844 - AIRAG - INFO - embeddings - Chunk 241 is embedded
+2026-12-30 10:39:21,562 - AIRAG - INFO - embeddings - Chunk 242 is embedded
+2026-12-30 10:39:22,248 - AIRAG - INFO - embeddings - Chunk 243 is embedded
+2026-12-30 10:39:22,998 - AIRAG - INFO - embeddings - Chunk 244 is embedded
+2026-12-30 10:39:23,720 - AIRAG - INFO - embeddings - Chunk 245 is embedded
+2026-12-30 10:39:24,635 - AIRAG - INFO - embeddings - Chunk 246 is embedded
+2026-12-30 10:39:25,278 - AIRAG - INFO - embeddings - Chunk 247 is embedded
+2026-12-30 10:39:25,967 - AIRAG - INFO - embeddings - Chunk 248 is embedded
+2026-12-30 10:39:26,699 - AIRAG - INFO - embeddings - Chunk 249 is embedded
+2026-12-30 10:39:27,406 - AIRAG - INFO - embeddings - Chunk 250 is embedded
+2026-12-30 10:39:28,117 - AIRAG - INFO - embeddings - Chunk 251 is embedded
+2026-12-30 10:39:28,939 - AIRAG - INFO - embeddings - Chunk 252 is embedded
+2026-12-30 10:39:29,666 - AIRAG - INFO - embeddings - Chunk 253 is embedded
+2026-12-30 10:39:30,377 - AIRAG - INFO - embeddings - Chunk 254 is embedded
+2026-12-30 10:39:31,108 - AIRAG - INFO - embeddings - Chunk 255 is embedded
+2026-12-30 10:39:31,807 - AIRAG - INFO - embeddings - Chunk 256 is embedded
+2026-12-30 10:39:32,520 - AIRAG - INFO - embeddings - Chunk 257 is embedded
+2026-12-30 10:39:33,261 - AIRAG - INFO - embeddings - Chunk 258 is embedded
+2026-12-30 10:39:34,059 - AIRAG - INFO - embeddings - Chunk 259 is embedded
+2026-12-30 10:39:34,778 - AIRAG - INFO - embeddings - Chunk 260 is embedded
+2026-12-30 10:39:53,926 - AIRAG - INFO - store - Vector store initialized....
+2026-12-31 10:35:05,945 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 10:35:06,201 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': 'coroutine' object is not subscriptable
+2026-12-31 10:37:47,323 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 10:37:49,498 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': 'SparseEmbedding' object is not subscriptable
+2026-12-31 10:39:00,347 - AIRAG - INFO - embeddings - Total execution time: 1.6540653705596924 seconds
+2026-12-31 10:40:27,898 - AIRAG - INFO - embeddings - Total execution time: 1.588808298110962 seconds
+2026-12-31 10:40:42,611 - AIRAG - INFO - embeddings - Total execution time: 1.5764353275299072 seconds
+2026-12-31 10:44:34,078 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 10:44:35,754 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': 'NoneType' object is not subscriptable
+2026-12-31 18:10:52,537 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:10:54,342 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': 'SparseEmbedding' object has no attribute 'indicies'
+2026-12-31 18:11:39,844 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:11:41,241 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': cannot access local variable 'query_embedding' where it is not associated with a value
+2026-12-31 18:19:00,248 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:19:00,489 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': cannot access local variable 'query_embedding' where it is not associated with a value
+2026-12-31 18:19:34,912 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:19:35,131 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': type object 'ModelSelector' has no attribute 'dense_query_get_embedded'
+2026-12-31 18:21:51,390 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:22:00,307 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': object of type 'CreateEmbeddingResponse' has no len()
+2026-12-31 18:23:51,233 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:24:02,389 - AIRAG - INFO - retriever - Embedded for the query 'List all the insurance provided by the company ?'
+2026-12-31 18:24:02,389 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'List all the insurance provided by the company ?'
+2026-12-31 18:57:33,285 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 18:57:38,679 - AIRAG - INFO - retriever - Embedded for the query 'List all the insurance provided by the company ?'
+2026-12-31 18:57:38,679 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:01:36,657 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:02:36,838 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:30:08,387 - AIRAG - INFO - retriever - Using ChromaDB as the vector store
+2026-12-31 19:36:44,372 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:37:16,378 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:38:21,525 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:38:25,727 - AIRAG - INFO - retriever - Embedded for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:38:25,728 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:39:04,142 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:39:08,083 - AIRAG - INFO - retriever - Embedded for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:39:08,083 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:39:30,993 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:39:35,165 - AIRAG - INFO - retriever - Embedded for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:39:36,069 - AIRAG - ERROR - embeddings - Error initializing sparse embedding model for query: 'SparseEmbedding' object is not iterable
+2026-12-31 19:39:36,099 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': 'NoneType' object has no attribute 'indices'
+2026-12-31 19:42:31,947 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:42:36,105 - AIRAG - INFO - retriever - Embedded for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:42:36,131 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'List all the insurance provided by the company ?'
+2026-12-31 19:42:58,824 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 19:43:02,732 - AIRAG - ERROR - inference - Error running inference pipeline: cannot import name 'DenseRetriever' from 'rag.retriever' (D:\Venkatesh_AIRAG\Week_6\4_Lab\AIRAG-Capstone-Project\src\rag\retriever.py)
+2026-12-31 19:45:37,349 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 19:45:41,137 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 19:45:41,137 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 19:45:45,174 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 19:45:45,199 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 19:45:45,203 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2026-12-31 19:45:45,204 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-31 19:45:48,183 - AIRAG - INFO - inference - Generated answer: The context does not provide specific information about the project scope responsibility of a Junior Designer. However, it states that a Lead Designer can manage complex, critical projects with minimal oversight, while a Junior Designer's responsibilities are not detailed.
+2026-12-31 20:45:12,963 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 20:45:48,524 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 20:45:48,524 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 20:45:53,436 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 20:45:53,464 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 20:45:53,470 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2026-12-31 20:45:53,470 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-31 20:45:56,302 - AIRAG - INFO - inference - Generated answer: The context does not provide specific information about the project scope responsibility of a Junior Designer. However, it states that a Lead Designer can manage complex, critical projects with minimal oversight, while a Junior Designer's responsibilities are not detailed.
+2026-12-31 21:07:13,883 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:07:18,054 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 21:07:18,054 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 21:07:21,050 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:07:21,074 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': 'coroutine' object has no attribute 'indices'
+2026-12-31 21:07:21,074 - AIRAG - ERROR - inference - Error running inference pipeline: 'coroutine' object has no attribute 'indices'
+2026-12-31 21:08:43,096 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:08:46,769 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 21:08:46,769 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 21:08:49,524 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:08:51,032 - AIRAG - ERROR - embeddings - Error initializing sparse embedding model for query: TextEncodeInput must be Union[TextInputSequence, Tuple[InputSequence, InputSequence]]
+2026-12-31 21:08:51,109 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': 'NoneType' object has no attribute 'indices'
+2026-12-31 21:08:51,109 - AIRAG - ERROR - inference - Error running inference pipeline: 'NoneType' object has no attribute 'indices'
+2026-12-31 21:09:55,651 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:09:59,612 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 21:09:59,612 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 21:10:02,533 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:10:03,693 - AIRAG - ERROR - embeddings - Error initializing sparse embedding model for query: TextEncodeInput must be Union[TextInputSequence, Tuple[InputSequence, InputSequence]]
+2026-12-31 21:10:03,747 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': 'NoneType' object has no attribute 'indices'
+2026-12-31 21:10:03,747 - AIRAG - ERROR - inference - Error running inference pipeline: 'NoneType' object has no attribute 'indices'
+2026-12-31 21:11:38,028 - AIRAG - INFO - embeddings - Total execution time: 1.3762543201446533 seconds
+2026-12-31 21:12:28,019 - AIRAG - INFO - embeddings - Total execution time: 1.2156097888946533 seconds
+2026-12-31 21:12:44,313 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:12:48,157 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 21:12:48,157 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 21:12:50,995 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:12:52,084 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:12:52,087 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2026-12-31 21:12:52,088 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-31 21:12:54,499 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) is capable of leading teams and managing critical projects with minimal oversight or approval.
+2026-12-31 21:14:09,564 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:14:13,594 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 21:14:13,594 - AIRAG - INFO - retriever - Using ChromaDB as the vector store
+2026-12-31 21:14:18,245 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:14:18,323 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:14:18,323 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2026-12-31 21:14:18,323 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-31 21:14:21,370 - AIRAG - INFO - inference - Generated answer: A Junior Designer works independently on smaller projects and shows strength in some areas of specialization, while a Lead Designer is capable of leading teams of 3 or more and manages critical projects with minimal oversight or approval.
+2026-12-31 21:14:43,627 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:14:47,494 - AIRAG - INFO - inference - Dense Retriever initialized
+2026-12-31 21:14:47,494 - AIRAG - INFO - retriever - Using Qdrant as the vector store
+2026-12-31 21:14:50,886 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:14:54,955 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-31 21:14:54,956 - AIRAG - ERROR - inference - Error running inference pipeline: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-31 21:19:36,653 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:19:40,593 - AIRAG - INFO - inference - Retriever initialized
+2026-12-31 21:19:40,593 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 21:19:43,394 - AIRAG - INFO - retriever - Embedded for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:19:44,600 - AIRAG - INFO - retriever - Using hybrid retrieval
+2026-12-31 21:19:44,628 - AIRAG - INFO - retriever - Top chunks retrieved for the query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?'
+2026-12-31 21:19:44,633 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2026-12-31 21:19:44,633 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-31 21:19:46,899 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) is capable of leading teams and managing critical projects with minimal oversight or approval.
+2026-12-31 21:22:13,390 - AIRAG - INFO - inference - LLM Generator initialized
+2026-12-31 21:22:17,145 - AIRAG - INFO - inference - Retriever initialized
+2026-12-31 21:22:17,146 - AIRAG - INFO - retriever - Using JSON as the vector store
+2026-12-31 21:22:19,875 - AIRAG - INFO - retriever - Embedded for the query.
+2026-12-31 21:22:21,090 - AIRAG - INFO - retriever - Using hybrid retrieval
+2026-12-31 21:22:21,114 - AIRAG - INFO - retriever - Top chunks retrieved for the query.
+2026-12-31 21:22:21,120 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2026-12-31 21:22:21,120 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2026-12-31 21:22:23,489 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) is capable of leading teams and managing projects with minimal oversight or approval.

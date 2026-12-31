@@ -18,7 +18,7 @@ import math
 from time import time
 import token
 
-from rag.retriever import DenseRetriever
+from rag.retriever import Retriever
 
 from config.logging_config import logger
 from config.settings import settings
@@ -218,7 +218,7 @@ if __name__ == "__main__":
         generator = LLMGenerator()
         query = "I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?"
         
-        retrieved_context = await DenseRetriever().retrieve(query, top_k=settings.TOP_K)  # Replace with actual retrieved context if available
+        retrieved_context = await Retriever().retrieve(query, top_k=settings.TOP_K)  # Replace with actual retrieved context if available
         answer = await generator.generate_answer(query, retrieved_context)
         print(answer.choices[0].message.content)
 

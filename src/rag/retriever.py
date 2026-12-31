@@ -37,9 +37,10 @@ class BaseRetriever(ABC):
     def retrieve(self, query: str, top_k: int = 5) -> list[dict]:
         pass
 
-class DenseRetriever(BaseRetriever):
+class Retriever(BaseRetriever):
 
-    def __init__(self, reranker= settings.RERANKER_USE):
+    def __init__(self, reranker= settings.RERANKER_USE, use_hybrid_retrieve= settings.USE_HYBRID_SEARCH):
+        self.use_hybrid_retrieve = use_hybrid_retrieve
         if reranker==True:
             self.reranker = CrossEncoderReranker(settings.RERANKER_MODEL)
         else:
@@ -49,6 +50,7 @@ class DenseRetriever(BaseRetriever):
         
         fetch_k = top_k
         fetch_k = top_k * 4 if settings.RERANKER_USE else top_k
+        fetch_k = top_k * 4 if settings.USE_HYBRID_SEARCH else top_k
         
         try:
             if settings.VECTOR_STORE_TYPE == 'json':
@@ -67,8 +69,10 @@ class DenseRetriever(BaseRetriever):
                         logger.error(f"Corrupt JSON in vector store {path}: {e}")
                         return {}
 
+                data = _load_vector_store(settings.JSON_VECTOR_STORE_PATH)
 
-                def _cosine_similarity(vec_a: list[float], vec_b: list[float]) -> float:
+                def dense_cosine_similarity(vec_a: list[float], vec_b: list[float]) -> float:
+                    # Compute cosine similarity between two dense vectors by taking the dot product divided by the product of their norms.
                     a = np.asarray(vec_a, dtype=np.float32)
                     b = np.asarray(vec_b, dtype=np.float32)
                     denom = float(np.linalg.norm(a) * np.linalg.norm(b))
@@ -77,26 +81,98 @@ class DenseRetriever(BaseRetriever):
                     
                     return float(np.dot(a, b) / denom)
 
+                def sparse_dot_product(chunk_sparse_embedding, query_sparse_embedding) -> float:
+                    # Compute dot product between two sparse vectors represented by their indices and values.
+                    chunk_indices = chunk_sparse_embedding["indices"]
+                    chunk_values = chunk_sparse_embedding["values"]
+                    query_indices = query_sparse_embedding.indices.tolist()
+                    query_values = query_sparse_embedding.values.tolist()
 
-                def _chunks_scores(query_embedding: list[float], fetch_k: int | None = None) -> list[dict]:
-                    data = _load_vector_store(settings.JSON_VECTOR_STORE_PATH)
-                    encoder_results = []
+                    common_indices = set(chunk_indices) & set(query_indices)
+                    if not common_indices:
+                        return 0.0
 
+                    chunk_dict = dict(zip(chunk_indices, chunk_values))
+                    query_dict = dict(zip(query_indices, query_values))
+
+                    # Dot product of common indices
+                    dot_product = sum(chunk_dict[i] * query_dict[i] for i in common_indices)
+                    return dot_product
+                    
+
+
+                def dense_chunks_top_scored(query_embedding: list[float], fetch_k: int | None = None) -> list[dict]:
+                    # Dense retrieval
+                    dense_query_embedding = query_embedding
+                    encoder_results_scored = []
                     for filename, file_data in data.items():
                         for chunk in file_data.get("chunks", []):
                             chunk_embedding = chunk.get("embedding")
-                            if chunk_embedding and len(chunk_embedding) == len(query_embedding):
-                                score = _cosine_similarity(chunk_embedding, query_embedding)
-                                encoder_results.append(
+                            if chunk_embedding and len(chunk_embedding) == len(dense_query_embedding):
+                                score = dense_cosine_similarity(chunk_embedding, dense_query_embedding)
+                                encoder_results_scored.append(
                                     {
-                                        "chunk": chunk["chunk"],
+                                        "id": chunk["id"],
+                                        "chunk": chunk["chunk"],                                            
                                         "score": score,
                                         "filename": filename,
                                     }
                                     )
                                 
-                    encoder_results.sort(key=lambda x: x["score"], reverse=True)
-                    return encoder_results[:fetch_k]
+                    encoder_results_scored.sort(key=lambda x: x["score"], reverse=True)
+                    return encoder_results_scored[:fetch_k]
+
+                def sparse_chunks_top_scored(query_sparse_embedding, fetch_k: int | None = None) -> list[dict]:
+                    if self.use_hybrid_retrieve:
+                        # Sparse retrieval logic
+                        sparse_encoder_results_scored = []
+                        for filename, file_data in data.items():
+                            for chunk in file_data.get("chunks", []):
+                                chunk_sparse_embedding = chunk.get("sparse_embedding")
+                                score = sparse_dot_product(chunk_sparse_embedding, query_sparse_embedding)
+                                sparse_encoder_results_scored.append(
+                                    {
+                                        "id": chunk["id"],
+                                        "chunk": chunk["chunk"],                                        
+                                        "score": score,
+                                        "filename": filename,
+                                    }
+                                )
+                                
+                        sparse_encoder_results_scored.sort(key=lambda x: x["score"], reverse=True)
+                        return sparse_encoder_results_scored[:fetch_k]
+                        
+                
+                def reciprocal_rank_fusion(dense_top_retrieved, sparse_top_retrieved, fetch_k=5, rrf_k=60):
+                    documents = []
+                    for dense_rank, result in enumerate(dense_top_retrieved, start=1):
+                        sparse_rank =(sparse_top_retrieved.index(result))+1 if result in sparse_top_retrieved else 0
+                        rrf_score = 1 / (rrf_k + dense_rank) + 1 / (rrf_k + sparse_rank) if sparse_rank > 0 else 1 / (rrf_k + dense_rank)
+                        result['rrf_score'] = rrf_score
+                        documents.append(result)
+
+                    documents.sort(key=lambda x: x["rrf_score"], reverse=True)
+                    top_retrieved = documents[:fetch_k]
+                    return top_retrieved
+
+
+                def top_retrieved(query_embeddings: list[float], fetch_k: int | None = None) -> list[dict]:
+
+                    # Get the sparse embedding for the query using the ModelSelector
+                    query_sparse_embedding = ModelSelector.sparse_query_get_embedded(query)
+
+                    if self.use_hybrid_retrieve:
+                        logger.info("Using hybrid retrieval")
+                        dense_top_retrieved = dense_chunks_top_scored(query_embeddings, fetch_k)
+                        sparse_top_retrieved = sparse_chunks_top_scored(query_sparse_embedding, fetch_k)
+                        top_retrieved = reciprocal_rank_fusion(dense_top_retrieved, sparse_top_retrieved, fetch_k=fetch_k)
+                        return top_retrieved
+                    
+                    elif not self.use_hybrid_retrieve:
+                        logger.info("Using dense retrieval only")
+                        top_retrieved = dense_chunks_top_scored(query_embeddings, fetch_k)
+                        return top_retrieved
+                        
                 
             elif settings.VECTOR_STORE_TYPE == 'chromadb':
                 logger.info("Using ChromaDB as the vector store")
@@ -105,7 +181,7 @@ class DenseRetriever(BaseRetriever):
                 collection = client.get_collection(name="rag_documents")
                 
                 
-                def _chunks_scores(query_embedding: list[float], fetch_k: int | None = None):
+                def top_retrieved(query_embedding: list[float], fetch_k: int | None = None):
                     result = collection.query(query_embeddings=[query_embedding], n_results=fetch_k)
                     top_retrieved = []
                     for i in range(len(result['documents'][0])):
@@ -131,7 +207,7 @@ class DenseRetriever(BaseRetriever):
                     )
                 collection_name = settings.QDRANT_COLLECTION_NAME
 
-                def _chunks_scores(query_embedding: list[float], fetch_k: int | None = None):
+                def top_retrieved(query_embedding: list[float], fetch_k: int | None = None):
                     search_result = client.query_points(
                         collection_name=collection_name,
                         query=query_embedding,
@@ -148,19 +224,20 @@ class DenseRetriever(BaseRetriever):
 
                     return top_retrieved
 
-            if not settings.USE_MULTI_QUERY and not settings.USE_QUERY_DECOMPOSITION:
+
+            if not settings.USE_MULTI_QUERY and not settings.USE_QUERY_DECOMPOSITION and self.use_hybrid_retrieve:
                 query_embedding = (await ModelSelector.query_get_embedded(query)).data[0].embedding
                 query_embedding_tokens = (await ModelSelector.query_get_embedded(query)).usage.prompt_tokens
-                logger.info(f"Embedded for the query '{query}'")
+                logger.info(f"Embedded for the query.")
 
                 # Retrieve top chunks using the appropriate vector store and reranking if needed
-                top_retrieved = _chunks_scores(query_embedding, fetch_k)
+                top_retrieved = top_retrieved(query_embedding, fetch_k)
                 
                 if self.reranker and settings.RERANKER_USE:
                     logger.info("Reranker is enabled")   
                     top_retrieved = self.reranker.rerank(query, top_retrieved, top_k)
     
-                logger.info(f"Top chunks retrieved for the query '{query}'")
+                logger.info(f"Top chunks retrieved for the query.")
                 return top_retrieved, query_embedding_tokens
 
             elif settings.USE_MULTI_QUERY or settings.USE_QUERY_DECOMPOSITION:
@@ -190,11 +267,11 @@ class DenseRetriever(BaseRetriever):
                     query_embedding_tokens+=query_embedding_tokens  # Accumulate tokens for all augmented queries
     
                     # Retrieve top chunks using the appropriate vector store
-                    top_retrieved_each_query = _chunks_scores(query_embedding, fetch_k)
+                    top_retrieved_each_query = top_retrieved (query_embedding, fetch_k)
                     all_query_top_retrieved.extend(top_retrieved_each_query)
 
                 all_query_top_retrieved = list({d["chunk"]: d for d in all_query_top_retrieved}.values())
-                logger.info(f"Top unique chunks retrieved for the query '{query}': {len(all_query_top_retrieved)}")
+                logger.info(f"Top unique chunks retrieved for the query: {len(all_query_top_retrieved)}")
 
 
                 if self.reranker and settings.RERANKER_USE:
@@ -216,10 +293,11 @@ class DenseRetriever(BaseRetriever):
 
 
 if __name__ == "__main__":
-    start_time = time()
-    app = DenseRetriever()
-    response = asyncio.run(app.retrieve("List all the insurance provided by the company ?", top_k=settings.TOP_K))
-    logger.info(f"Query retrieval completed: {response}")
-    end_time = time()
-    logger.info(f"Total execution time: {end_time - start_time} seconds")
+  
+    query = "List all the insurance provided by the company ?"
+    app = Retriever()
+    top_retrieved, query_embedding_tokens = asyncio.run(app.retrieve(query, top_k=settings.TOP_K))
+    print(top_retrieved)
+
+
 

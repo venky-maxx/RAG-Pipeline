@@ -61,7 +61,7 @@ class JsonVectorStore(BaseVectorStore):
         
         for num, (chunk, embedding, sparse_embedding) in enumerate(zip(chunks, embeddings, sparse_embeddings if sparse_embeddings else [None]*len(chunks))):
             chunk_data = {}
-            chunk_data = {'id': file_name + str(num),"chunk": chunk, "embedding": embedding}
+            chunk_data = {'id': file_name +"_"+ str(num),"chunk": chunk, "embedding": embedding}
             if settings.USE_HYBRID_EMBEDDING and sparse_embedding:
                 chunk_data["sparse_embedding"] = {
                     "indices": sparse_embedding.indices.tolist(),
