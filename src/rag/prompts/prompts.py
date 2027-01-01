@@ -2,7 +2,8 @@ from config.logging_config import logger
 
 def build_generator_prompt(query: str, context_str: str) -> str:
     try:
-        logger.info(f"Building generator prompt for query: {query}")
+        logger.debug(f"Building generator prompt for query: {query}")
+        logger.info(f"Building generator prompt for query")
         return f"""You are a precise question-answering assistant. Answer the user's question using ONLY the provided context. 
 If the answer is not in the context and the context has related information, use that information to provide the best possible answer.
 Guidelines:
@@ -46,12 +47,13 @@ Generated Answer: {generated_answer}
 
 def build_multi_query_prompt(query: str, num_queries: int = 3) -> str:
     try:
-        logger.info(f"Building multi-query prompt for query: {query}")
+        logger.info(f"Building multi-query prompt for query")
+        logger.debug(f"Building multi-query prompt for query: {query}")
         return f"""You are an AI language model assistant. Your task is to generate {num_queries} 
 different versions of the given user question to retrieve relevant documents from a vector 
 database. By generating multiple queries on the user question from different perspectives, your goal is to help
 the user overcome some of the limitations of the distance-based similarity search. 
-Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+Provide these alternative questions each on a new line. DO NOT number them. DO NOT add any extra text.
 
 Original question: {query}"""
     except Exception as e:
@@ -60,11 +62,12 @@ Original question: {query}"""
 
 def build_query_decomposition_prompt(query: str) -> str:
     try:
-        logger.info(f"Building query decomposition prompt for query: {query}")
+        logger.debug(f"Building query decomposition prompt for query: {query}")
+        logger.info(f"Building query decomposition prompt for query")
         return f"""You are a helpful assistant that generates multiple sub-questions related to an input question. 
 The goal is to break down the input into a set of sub-problems / sub-questions that can be answers in isolation. 
 Generate multiple search queries related to: {query} \n
-Output (3 queries): Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text."""
+Output (3 queries): Provide these alternative questions each on a new line. DO NOT number them. DO NOT add any extra text."""
     except Exception as e:
         logger.error(f"Error building query decomposition prompt: {str(e)}")
         raise

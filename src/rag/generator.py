@@ -18,6 +18,8 @@ import math
 from time import time
 import token
 
+from httpx2 import query
+from rag.prompts import prompts
 from rag.retriever import Retriever
 
 from config.logging_config import logger
@@ -28,7 +30,8 @@ from rag.prompts.prompts import build_generator_prompt
 class LLMGenerator:
     def __init__(self):
         self.source = getattr(settings, "LLM_SOURCE", "openai").lower()
-        self.compressor = None
+        self.use_multi_query = getattr(settings, "USE_MULTI_QUERY")
+        self.use_decomposition = getattr(settings, "USE_QUERY_DECOMPOSITION")
         
         if self.source == "openai":
             from openai import AsyncOpenAI
@@ -64,40 +67,51 @@ class LLMGenerator:
         return build_generator_prompt(query, context_str), context_str
 
 
+    def _build_augmentation_prompts(self, query: str) -> list[str]:
 
-    async def generate_query(self, query: str) -> str:
-        """Generic method to generate text given a prompt (e.g. for query augmentation)."""
+        from rag.prompts.prompts import build_multi_query_prompt, build_query_decomposition_prompt
 
-        if settings.USE_MULTI_QUERY:
-            from rag.prompts.prompts import build_multi_query_prompt
-            query = build_multi_query_prompt(query)
-            logger.info(f"Multi-query prompt generated: {query}")
+        prompts = []
+        if self.use_multi_query and self.use_decomposition:
+            prompts.append(build_multi_query_prompt(query))
+            prompts.append(build_query_decomposition_prompt(query))
+            logger.info("Using both multi-query and decomposition prompts")
+        elif self.use_multi_query and not self.use_decomposition:
+            prompts.append(build_multi_query_prompt(query))
+            logger.info("Using multi-query prompt")
+        elif self.use_decomposition and not self.use_multi_query:
+            prompts.append(build_query_decomposition_prompt(query))
+            logger.info("Using decomposition prompt")
+        else:
+            prompts=[]
+            logger.info("No augmentation prompts used")
+        
+        return prompts
 
-        elif settings.USE_QUERY_DECOMPOSITION:
-            from rag.prompts.prompts import build_query_decomposition_prompt
-            query = build_query_decomposition_prompt(query)
-            logger.info(f"Decomposition prompt generated: {query}")
-       
+    async def _generate_completion(self, prompt:str):
         logger.info(f"Generating text using {self.source} ({self.model})")
         try:
             if self.source == "openai":
                 response = await self.client.chat.completions.create(
                     model=self.model,
-                    messages=[{"role": "user", "content": query}],
+                    messages=[{"role": "user", "content": prompt}],
                     temperature=settings.OPENAI_TEMPERATURE,
                 )
                 return response.choices[0].message.content
-            
             elif self.source == "ollama":
-                response = await self.client.generate(
-                    model=self.model,
-                    prompt=query,
-                    options={"temperature": settings.OLLAMA_TEMPERATURE},
-                )
-                return response["response"]
+                response = await self.client.generate(model=self.model, prompt=prompt)
+                return response.text
         except Exception as e:
             logger.error(f"Error generating text: {e}")
-            raise
+        return None
+
+    async def generate_query(self, query: str) -> list[str]:
+        prompts = self._build_augmentation_prompts(query)
+        if not prompts:
+            return query
+        task = [await self._generate_completion(prompt) for prompt in prompts]
+        return "\n".join([query, *task])
+
 
 
     async def generate_answer(
@@ -120,41 +134,7 @@ class LLMGenerator:
                 return answer
         
 
-                confidence = 1.0
-                if (
-                    hasattr(response.choices[0], "logprobs")
-                    and response.choices[0].logprobs
-                ):
-                    content_logprobs = response.choices[0].logprobs.content
-                    if content_logprobs:
-                        avg_logprob = sum(
-                            token.logprob for token in content_logprobs
-                        ) / len(content_logprobs)
-                        confidence = math.exp(avg_logprob)
-
-                if return_usage and hasattr(response, "usage"):
-                    import tiktoken
-
-                    encoder = tiktoken.get_encoding("cl100k_base")
-                    return answer, {
-                        "prompt_tokens": response.usage.prompt_tokens,
-                        "completion_tokens": response.usage.completion_tokens,
-                        "confidence_score": confidence,
-                        "context_tokens": len(encoder.encode(final_context_str)),
-                    }
-                return (
-                    answer
-                    if not return_usage
-                    else (
-                        answer,
-                        {
-                            "prompt_tokens": 0,
-                            "completion_tokens": 0,
-                            "confidence_score": confidence,
-                            "context_tokens": 0,
-                        },
-                    )
-                )
+                
             elif self.source == "ollama":
                 # Note: Assuming ollama has a chat method or generate method.
                 # using sync ollama wrapper, might block async loop slightly, but OK for MVP.
@@ -210,18 +190,11 @@ if __name__ == "__main__":
     start_time = time()
     import asyncio
     from config.settings import settings
-    end_time = time()
-    logger.info(f"Total execution time: {end_time - start_time} seconds")
     
-    start_time = time()
-    async def main():
-        generator = LLMGenerator()
-        query = "I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?"
-        
-        retrieved_context = await Retriever().retrieve(query, top_k=settings.TOP_K)  # Replace with actual retrieved context if available
-        answer = await generator.generate_answer(query, retrieved_context)
-        print(answer.choices[0].message.content)
+    generator = LLMGenerator()
+    query = "I heard the company is covering 30% of the vehicle insurance premium for the employee. is that correct?"
 
-    asyncio.run(main())
-    end_time = time()
-    logger.info(f"Total execution time: {end_time - start_time} seconds")
+    answer = asyncio.run(generator.generate_query(query))
+    print(type(answer), answer)
+
+  

@@ -26,7 +26,7 @@ class InferencePipeline:
         
 async def main():
     #query = sys.argv[1]
-    query = "According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?"
+    query = "If an employee resigns on the 10th of the month, on what exact date will their company medical insurance coverage terminate?"
     pipeline = InferencePipeline()
     await pipeline.run(query)
     

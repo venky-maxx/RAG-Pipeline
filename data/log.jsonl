@@ -13950,3 +13950,652 @@ Output (3 queries): Provide these alternative questions separated by newlines. D
 2026-12-31 21:22:21,120 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
 2026-12-31 21:22:21,120 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
 2026-12-31 21:22:23,489 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) is capable of leading teams and managing projects with minimal oversight or approval.
+2027-01-01 10:13:49,610 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:13:55,572 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:13:57,694 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:13:57,944 - AIRAG - INFO - prompts - Building query decomposition prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:13:57,944 - AIRAG - INFO - generator - Decomposition prompt generated: You are a helpful assistant that generates multiple sub-questions related to an input question. 
+The goal is to break down the input into a set of sub-problems / sub-questions that can be answers in isolation. 
+Generate multiple search queries related to: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer? 
+
+Output (3 queries): Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+2027-01-01 10:13:57,946 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:14:00,904 - AIRAG - INFO - retriever - Decomposition prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the specific project scope responsibilities of a Junior Designer?', 'What are the specific project scope responsibilities of a Lead Designer?', 'How do the project scope responsibilities of Junior Designers and Lead Designers compare?']
+2027-01-01 10:14:05,264 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:14:08,899 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:14:12,566 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:14:16,069 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:14:16,093 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 32
+2027-01-01 10:14:16,094 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:14:16,094 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:14:17,436 - AIRAG - INFO - reranker - length of encoder_results_chunk: 32
+2027-01-01 10:14:18,110 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:14:18,110 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:14:18,115 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:14:18,115 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:14:21,174 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) scopes and manages critical projects with minimal oversight or approval. The Junior Designer requires assistance, whereas the Lead Designer operates independently and has a strong ability to define project scope.
+2027-01-01 10:14:57,575 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:15:02,842 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:15:04,409 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:15:04,640 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:15:04,641 - AIRAG - INFO - generator - Multi-query prompt generated: You are an AI language model assistant. Your task is to generate 3 
+different versions of the given user question to retrieve relevant documents from a vector 
+database. By generating multiple queries on the user question from different perspectives, your goal is to help
+the user overcome some of the limitations of the distance-based similarity search. 
+Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+
+Original question: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:15:04,671 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:15:07,777 - AIRAG - INFO - retriever - Multi-query prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the differences in project scope responsibilities between a Junior Designer and a Lead Designer as outlined in the Titles for Designers table?', 'Can you explain how the project scope responsibilities vary for Junior Designers compared to Lead Designers based on the Titles for Designers table?', 'In the Titles for Designers table, what distinctions are made regarding project scope responsibilities for Junior Designers versus Lead Designers?']
+2027-01-01 10:15:11,788 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:15:15,464 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:15:19,262 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:15:22,843 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:15:22,869 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:15:22,870 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:15:22,870 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:15:24,214 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:15:24,704 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:15:24,704 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:15:24,709 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:15:24,709 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:15:27,942 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) can set scope and manage small projects with minimal oversight or approval, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:16:11,883 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:16:15,930 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:16:17,521 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:16:17,768 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:16:17,768 - AIRAG - INFO - generator - Multi-query prompt generated: You are an AI language model assistant. Your task is to generate 3 
+different versions of the given user question to retrieve relevant documents from a vector 
+database. By generating multiple queries on the user question from different perspectives, your goal is to help
+the user overcome some of the limitations of the distance-based similarity search. 
+Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+
+Original question: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:16:17,768 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:16:20,782 - AIRAG - INFO - retriever - Multi-query prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the differences in project scope responsibilities between a Junior Designer and a Lead Designer as outlined in the Titles for Designers table?', 'Can you explain how the project scope responsibilities vary for Junior Designers compared to Lead Designers based on the Titles for Designers table?', 'In the Titles for Designers table, what distinctions are made regarding project scope responsibilities for Junior Designers versus Lead Designers?']
+2027-01-01 10:16:20,783 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:16:20,783 - AIRAG - INFO - generator - Multi-query prompt generated: You are an AI language model assistant. Your task is to generate 3 
+different versions of the given user question to retrieve relevant documents from a vector 
+database. By generating multiple queries on the user question from different perspectives, your goal is to help
+the user overcome some of the limitations of the distance-based similarity search. 
+Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+
+Original question: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:16:20,784 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:16:23,646 - AIRAG - INFO - retriever - Decomposition prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the differences in project scope responsibilities between a Junior Designer and a Lead Designer as outlined in the Titles for Designers table?', 'Can you explain how the project scope responsibilities vary for Junior Designers compared to Lead Designers based on the Titles for Designers table?', 'In the Titles for Designers table, what distinctions are made regarding project scope responsibilities for Junior Designers versus Lead Designers?']
+2027-01-01 10:16:27,559 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:16:31,255 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:16:34,649 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:16:38,037 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:16:38,064 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:16:38,064 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:16:38,065 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:16:39,179 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:16:39,711 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:16:39,711 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:16:39,718 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:16:39,718 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:16:44,431 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) can set scope and manage small projects with minimal oversight or approval, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:30:05,998 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:30:11,665 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:30:13,353 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:30:13,623 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:30:13,623 - AIRAG - INFO - generator - Multi-query prompt generated: You are an AI language model assistant. Your task is to generate 3 
+different versions of the given user question to retrieve relevant documents from a vector 
+database. By generating multiple queries on the user question from different perspectives, your goal is to help
+the user overcome some of the limitations of the distance-based similarity search. 
+Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+
+Original question: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:30:13,623 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:30:17,069 - AIRAG - INFO - retriever - Multi-query prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the differences in project scope responsibilities between a Junior Designer and a Lead Designer as outlined in the Titles for Designers table?', 'Can you explain how the project scope responsibilities vary for Junior Designers compared to Lead Designers based on the Titles for Designers table?', 'In the Titles for Designers table, what distinctions are made regarding the project scope responsibilities of Junior Designers versus Lead Designers?']
+2027-01-01 10:30:21,522 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:30:25,315 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:30:29,219 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:30:32,964 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:30:32,988 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:30:32,989 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:30:32,989 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:30:34,404 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:30:35,036 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:30:35,036 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:30:35,042 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:30:35,043 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:30:38,072 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:31:37,208 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:31:42,426 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:31:43,937 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:31:44,138 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:31:44,138 - AIRAG - INFO - generator - Multi-query prompt generated: You are an AI language model assistant. Your task is to generate 3 
+different versions of the given user question to retrieve relevant documents from a vector 
+database. By generating multiple queries on the user question from different perspectives, your goal is to help
+the user overcome some of the limitations of the distance-based similarity search. 
+Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+
+Original question: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:31:44,139 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:31:47,400 - AIRAG - INFO - retriever - Multi-query prompt generated
+2027-01-01 10:31:47,401 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:31:47,401 - AIRAG - INFO - generator - Multi-query prompt generated: You are an AI language model assistant. Your task is to generate 3 
+different versions of the given user question to retrieve relevant documents from a vector 
+database. By generating multiple queries on the user question from different perspectives, your goal is to help
+the user overcome some of the limitations of the distance-based similarity search. 
+Provide these alternative questions separated by newlines. DO NOT number them. DO NOT add any extra text.
+
+Original question: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:31:47,401 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:31:50,163 - AIRAG - INFO - retriever - Decomposition prompt generated
+2027-01-01 10:31:50,163 - AIRAG - INFO - retriever - Multi-query and decomposition prompts generated
+2027-01-01 10:31:54,325 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:31:58,173 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:32:02,037 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:32:05,553 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:32:09,049 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:32:12,593 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:32:16,408 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:32:16,432 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:32:16,432 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:32:16,433 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:32:17,727 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:32:18,227 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:32:18,227 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:32:18,234 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:32:18,234 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:32:21,530 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:34:27,039 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:34:30,976 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:34:32,485 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:34:32,696 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:34:32,696 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:34:36,361 - AIRAG - INFO - retriever - Multi-query prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the differences in project scope responsibilities between a Junior Designer and a Lead Designer as outlined in the Titles for Designers table?', 'Can you explain how the project scope responsibilities vary for Junior Designers compared to Lead Designers based on the Titles for Designers table?', 'In the Titles for Designers table, what distinctions are made regarding project scope responsibilities for Junior Designers versus Lead Designers?']
+2027-01-01 10:34:40,353 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:34:43,997 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:34:47,727 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:34:51,329 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:34:51,353 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:34:51,354 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:34:51,354 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:34:52,560 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:34:53,039 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:34:53,040 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:34:53,044 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:34:53,045 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:34:56,117 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) can set scope and manage small projects with minimal oversight or approval, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:35:09,542 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:35:13,402 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:35:14,877 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:35:15,078 - AIRAG - INFO - prompts - Building query decomposition prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:35:15,078 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:35:18,036 - AIRAG - INFO - retriever - Decomposition prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the specific project scope responsibilities of a Junior Designer?', 'What are the specific project scope responsibilities of a Lead Designer?', 'How do the roles of Junior Designer and Lead Designer differ in terms of project scope management?']
+2027-01-01 10:35:21,697 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:35:25,421 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:35:28,839 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:35:32,336 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:35:32,360 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 32
+2027-01-01 10:35:32,361 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:35:32,361 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:35:33,721 - AIRAG - INFO - reranker - length of encoder_results_chunk: 32
+2027-01-01 10:35:34,297 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:35:34,298 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:35:34,302 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:35:34,303 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:35:37,077 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:37:12,586 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:37:16,987 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:37:18,372 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:37:18,615 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:37:18,615 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:37:21,532 - AIRAG - INFO - retriever - Multi-query prompt generated
+2027-01-01 10:37:21,533 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:37:21,533 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:37:24,599 - AIRAG - INFO - retriever - Decomposition prompt generated
+2027-01-01 10:37:24,600 - AIRAG - INFO - retriever - Multi-query and decomposition prompts generated
+2027-01-01 10:37:28,457 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:31,988 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:35,426 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:38,928 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:42,321 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:45,765 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:49,119 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:37:49,145 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:37:49,145 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:37:49,145 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:37:50,424 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:37:50,930 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:37:50,931 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:37:50,938 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:37:50,938 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:37:53,783 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:42:36,965 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:42:41,020 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:42:42,370 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:42:42,635 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:42:42,636 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:42:46,346 - AIRAG - INFO - retriever - Multi-query prompt generated
+2027-01-01 10:42:46,346 - AIRAG - INFO - prompts - Building multi-query prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:42:46,346 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:42:48,803 - AIRAG - INFO - retriever - Decomposition prompt generated
+2027-01-01 10:42:48,804 - AIRAG - INFO - retriever - Multi-query and decomposition prompts generated
+2027-01-01 10:42:52,842 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:42:56,604 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:43:00,451 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:43:04,423 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:43:08,044 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:43:11,632 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:43:15,246 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:43:15,270 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:43:15,270 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:43:15,271 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:43:16,673 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:43:17,195 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:43:17,195 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:43:17,200 - AIRAG - INFO - prompts - Building generator prompt for query: According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?
+2027-01-01 10:43:17,200 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:43:20,956 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) can set scope and manage small projects with minimal oversight or approval, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:46:19,017 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:46:23,069 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:46:24,571 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:46:24,806 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 10:46:24,806 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:46:28,350 - AIRAG - INFO - retriever - Multi-query prompt generated
+2027-01-01 10:46:28,351 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 10:46:28,352 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:46:31,621 - AIRAG - INFO - retriever - Decomposition prompt generated
+2027-01-01 10:46:31,621 - AIRAG - INFO - retriever - Multi-query and decomposition prompts generated
+2027-01-01 10:46:36,125 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:46:39,851 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:46:43,476 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:46:47,130 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:46:50,626 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:46:54,136 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:46:57,620 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:47:01,201 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:47:01,229 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 25
+2027-01-01 10:47:01,230 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:47:01,230 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:47:02,767 - AIRAG - INFO - reranker - length of encoder_results_chunk: 25
+2027-01-01 10:47:03,389 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:47:03,390 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:47:03,395 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 10:47:03,396 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:47:06,258 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) can set scope and manage small projects with minimal oversight or approval, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 10:47:22,147 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 10:47:26,281 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 10:47:27,761 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 10:47:27,994 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 10:47:27,995 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 10:47:30,914 - AIRAG - INFO - retriever - Decomposition prompt generated: ['According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?', 'What are the specific project scope responsibilities of a Junior Designer?', 'What are the specific project scope responsibilities of a Lead Designer?', 'How do the roles of Junior Designer and Lead Designer differ in terms of project scope management?']
+2027-01-01 10:47:34,866 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:47:38,416 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:47:41,803 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:47:45,554 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 10:47:45,579 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 32
+2027-01-01 10:47:45,579 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 10:47:45,579 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 10:47:46,938 - AIRAG - INFO - reranker - length of encoder_results_chunk: 32
+2027-01-01 10:47:47,545 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 10:47:47,545 - AIRAG - INFO - retriever - Top retrieved chunks before sorting: 5
+2027-01-01 10:47:47,552 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 10:47:47,552 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 10:47:50,233 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) manages projects with help in scoping and planning, while a Lead Designer (L4) has a strong ability to set scope and manage critical projects with minimal oversight or approval.
+2027-01-01 11:04:40,668 - AIRAG - INFO - generator - Total execution time: 1.9073486328125e-06 seconds
+2027-01-01 11:04:40,671 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 11:04:40,671 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 11:05:18,667 - AIRAG - INFO - generator - Total execution time: 2.384185791015625e-06 seconds
+2027-01-01 11:05:18,669 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 11:05:18,669 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 11:05:21,108 - AIRAG - INFO - generator - Total execution time: 2.4407262802124023 seconds
+2027-01-01 11:08:25,837 - AIRAG - INFO - generator - Total execution time: 4.0531158447265625e-06 seconds
+2027-01-01 11:08:25,839 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 11:08:25,840 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 11:08:25,840 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 11:08:28,302 - AIRAG - INFO - generator - Total execution time: 2.465592622756958 seconds
+2027-01-01 11:10:14,254 - AIRAG - INFO - generator - Total execution time: 2.86102294921875e-06 seconds
+2027-01-01 11:10:14,256 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 11:10:14,256 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 11:10:14,256 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 11:10:16,962 - AIRAG - INFO - generator - Total execution time: 2.7071566581726074 seconds
+2027-01-01 17:33:27,204 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:33:27,205 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:33:27,205 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:41:45,819 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:41:45,820 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:41:45,820 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:41:49,385 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:42:20,899 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:42:20,900 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:42:20,900 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:42:23,987 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:44:20,357 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:44:20,357 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:44:20,357 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:44:22,718 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:46:55,749 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:46:55,749 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:46:55,749 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:46:57,996 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:48:15,811 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:48:15,811 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:48:15,812 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:48:18,416 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:49:16,000 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:49:16,000 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:49:16,000 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:49:18,910 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:50:32,333 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:50:32,333 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:51:03,173 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:51:03,173 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:52:22,106 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:52:22,106 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:52:22,106 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:52:24,944 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:54:51,272 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:54:51,272 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:54:51,273 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:54:54,065 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:55:11,431 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:55:11,431 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:55:11,431 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:55:13,828 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:57:33,016 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 17:57:33,017 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:57:33,017 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:57:35,627 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 17:58:06,993 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 17:58:06,993 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:19,824 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:27:19,824 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:22,340 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:23,977 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:25,485 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:27,046 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:28,798 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:30,731 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:32,045 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:33,328 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:34,767 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:35,983 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:37,529 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:39,956 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:41,580 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:27:43,075 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:28:50,741 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:28:50,741 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:28:52,799 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:28:54,192 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:28:55,541 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:28:56,828 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:28:58,492 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:29:01,775 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:32:22,184 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:32:22,184 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:33:44,642 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:33:44,642 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:34:09,614 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 18:34:09,614 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:34:09,614 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:34:13,093 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:37:25,083 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 18:37:25,083 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:37:25,083 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:37:27,927 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 18:43:59,116 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 18:44:03,489 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 18:44:05,179 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 18:44:05,448 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 18:44:05,448 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:44:05,449 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 18:44:05,449 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': name 'asyncio' is not defined
+2027-01-01 18:44:05,449 - AIRAG - ERROR - inference - Error running inference pipeline: name 'asyncio' is not defined
+2027-01-01 18:50:28,180 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 18:51:04,153 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 18:51:05,803 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 18:51:06,057 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': asyncio.run() cannot be called from a running event loop
+2027-01-01 18:51:06,057 - AIRAG - ERROR - inference - Error running inference pipeline: asyncio.run() cannot be called from a running event loop
+2027-01-01 18:51:15,564 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 18:51:19,758 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 18:51:19,759 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 18:51:20,003 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': asyncio.run() cannot be called from a running event loop
+2027-01-01 18:51:20,004 - AIRAG - ERROR - inference - Error running inference pipeline: asyncio.run() cannot be called from a running event loop
+2027-01-01 18:51:45,499 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 18:51:49,591 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 18:51:49,591 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 18:51:49,836 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 18:51:49,837 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 18:51:49,837 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 18:51:49,837 - AIRAG - ERROR - retriever - Error retrieving results for query 'According to the Titles for Designers table, how does the project scope responsibility of a Junior Designer differ from a Lead Designer?': name 'asyncio' is not defined
+2027-01-01 18:51:49,837 - AIRAG - ERROR - inference - Error running inference pipeline: name 'asyncio' is not defined
+2027-01-01 19:09:07,982 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 19:09:12,012 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 19:09:12,013 - AIRAG - ERROR - inference - Error running inference pipeline: Can't instantiate abstract class Retriever without an implementation for abstract method 'retrieve'
+2027-01-01 19:14:00,681 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 19:14:00,955 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:14:00,955 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:14:00,956 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:14:00,956 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': name 'asyncio' is not defined
+2027-01-01 19:14:53,427 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 19:14:53,682 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:14:53,683 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:14:53,683 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:14:53,683 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:14:56,444 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:14:58,282 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': name 'asyncio' is not defined
+2027-01-01 19:17:45,121 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:17:45,121 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:17:45,121 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:17:45,121 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:17:45,152 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:20:17,953 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 19:20:18,206 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': asyncio.run() cannot be called from a running event loop
+2027-01-01 19:21:14,226 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 19:21:14,455 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': asyncio.run() cannot be called from a running event loop
+2027-01-01 19:21:40,355 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 19:21:40,574 - AIRAG - ERROR - retriever - Error retrieving results for query 'List all the insurance provided by the company ?': asyncio.run() cannot be called from a running event loop
+2027-01-01 19:29:10,428 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:29:10,428 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:29:10,428 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:29:10,429 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:29:10,458 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:29:32,293 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:29:32,293 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:29:32,293 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:29:32,293 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:29:32,324 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:37:20,840 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:37:20,840 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:37:20,840 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:40:54,894 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 19:40:54,894 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 19:40:54,894 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 19:40:54,894 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 19:40:57,661 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:02:00,034 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:02:05,279 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:02:05,280 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:02:05,539 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 21:02:05,539 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 21:02:05,539 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 21:02:05,539 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:02:08,531 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:02:15,167 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:19,132 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:22,917 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:26,408 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:29,977 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:33,603 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:36,941 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:02:36,966 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 35
+2027-01-01 21:02:36,966 - AIRAG - ERROR - retriever - Error retrieving results for query 'What factors influence the differences in project scope responsibilities between Junior and Lead Designers?': object of type 'function' has no len()
+2027-01-01 21:02:36,967 - AIRAG - ERROR - inference - Error running inference pipeline: object of type 'function' has no len()
+2027-01-01 21:09:20,535 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:09:26,314 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:09:26,314 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:09:26,574 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 21:09:26,575 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 21:09:26,575 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 21:09:26,575 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:09:30,042 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:09:35,745 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:39,312 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:42,703 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:46,204 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:50,305 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:53,932 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:57,177 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:09:57,200 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 35
+2027-01-01 21:09:57,201 - AIRAG - INFO - retriever - Top retrieved chunks : 35
+2027-01-01 21:09:57,206 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:09:57,206 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:10:00,252 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L2) can set scope and manage small projects with minimal oversight but may need help determining how and when to cut scope. In contrast, a Lead Designer (L4) scopes and manages large projects with minimal assistance and has a strong ability to set scope and manage critical projects independently.
+2027-01-01 21:10:22,728 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:10:27,407 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:10:28,923 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:10:29,161 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 21:10:29,161 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 21:10:29,161 - AIRAG - INFO - generator - Using both multi-query and decomposition prompts
+2027-01-01 21:10:29,161 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:10:32,156 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:10:37,601 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:40,933 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:44,256 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:47,524 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:50,830 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:54,015 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:57,346 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:10:57,370 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 35
+2027-01-01 21:10:57,370 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 21:10:57,370 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 21:10:58,632 - AIRAG - INFO - reranker - length of encoder_results_chunk: 35
+2027-01-01 21:10:59,340 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 21:10:59,341 - AIRAG - INFO - retriever - Top retrieved chunks : 20
+2027-01-01 21:10:59,346 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:10:59,346 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:11:01,793 - AIRAG - INFO - inference - Generated answer: A Junior Designer (L1) manages projects with help in scoping and planning, while a Lead Designer (L4) is responsible for managing complex projects independently, setting the scope with minimal oversight.
+2027-01-01 21:30:09,794 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:30:14,864 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:30:14,865 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:30:15,185 - AIRAG - INFO - generator - No augmentation prompts used
+2027-01-01 21:30:15,185 - AIRAG - ERROR - retriever - Error retrieving results for query 'If an employee resigns on the 10th of the month, on what exact date will their company medical insurance coverage terminate?': 'list' object has no attribute 'splitlines'
+2027-01-01 21:30:15,185 - AIRAG - ERROR - inference - Error running inference pipeline: 'list' object has no attribute 'splitlines'
+2027-01-01 21:33:18,262 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:33:22,275 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:33:22,276 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:33:22,543 - AIRAG - INFO - generator - No augmentation prompts used
+2027-01-01 21:33:27,160 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:33:27,184 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 5
+2027-01-01 21:33:27,185 - AIRAG - INFO - retriever - Top retrieved chunks : 5
+2027-01-01 21:33:27,190 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:33:27,191 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:33:29,810 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of that month, which is the 30th or 31st, depending on the month.
+2027-01-01 21:34:37,183 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:34:41,004 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:34:41,004 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:34:41,280 - AIRAG - INFO - generator - No augmentation prompts used
+2027-01-01 21:34:45,419 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:34:45,452 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 20
+2027-01-01 21:34:45,452 - AIRAG - INFO - retriever - Top retrieved chunks : 20
+2027-01-01 21:34:45,458 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:34:45,458 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:34:48,077 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of the month of their separation date, which is the 30th or 31st of that month, depending on the month.
+2027-01-01 21:36:32,066 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:36:36,231 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:36:36,231 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:36:36,461 - AIRAG - INFO - generator - No augmentation prompts used
+2027-01-01 21:36:40,573 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:36:40,598 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 20
+2027-01-01 21:36:40,599 - AIRAG - INFO - retriever - Top retrieved chunks : 20
+2027-01-01 21:36:40,599 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 20
+2027-01-01 21:36:40,603 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:36:40,603 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:36:43,065 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of the month of their separation date, which is the 30th or 31st of that month, depending on the month.
+2027-01-01 21:36:59,616 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:37:03,542 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:37:03,542 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:37:03,746 - AIRAG - INFO - generator - No augmentation prompts used
+2027-01-01 21:37:07,987 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:37:08,015 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 20
+2027-01-01 21:37:08,016 - AIRAG - INFO - retriever - Top retrieved chunks : 20
+2027-01-01 21:37:08,016 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 5
+2027-01-01 21:37:08,022 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:37:08,023 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:37:10,227 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of that month, which is the 30th or 31st, depending on the month.
+2027-01-01 21:37:45,872 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:37:49,503 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:37:50,882 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:37:51,094 - AIRAG - INFO - generator - No augmentation prompts used
+2027-01-01 21:37:55,132 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:37:55,165 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 20
+2027-01-01 21:37:55,165 - AIRAG - INFO - retriever - Reranker is enabled
+2027-01-01 21:37:55,165 - AIRAG - INFO - reranker - Reranker is enabled
+2027-01-01 21:37:56,262 - AIRAG - INFO - reranker - length of encoder_results_chunk: 20
+2027-01-01 21:37:56,701 - AIRAG - INFO - reranker - Top Reranked chunks are retrieved
+2027-01-01 21:37:56,702 - AIRAG - INFO - retriever - Top retrieved chunks by reranker: 20
+2027-01-01 21:37:56,702 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 5
+2027-01-01 21:37:56,707 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:37:56,708 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:37:59,376 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of that month, which is the 30th or 31st, depending on the month.
+2027-01-01 21:38:55,933 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:39:00,449 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:39:00,449 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:39:00,687 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 21:39:00,687 - AIRAG - INFO - generator - Using multi-query prompt
+2027-01-01 21:39:00,688 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:39:08,051 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:39:11,550 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:39:15,017 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:39:18,242 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:39:18,269 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 26
+2027-01-01 21:39:18,270 - AIRAG - INFO - retriever - Top retrieved chunks : 26
+2027-01-01 21:39:18,270 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 5
+2027-01-01 21:39:18,275 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:39:18,276 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:39:20,566 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of the month of their separation date, which is the 30th of that month.
+2027-01-01 21:40:15,818 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:40:19,472 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:40:19,472 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:40:19,779 - AIRAG - INFO - prompts - Building multi-query prompt for query
+2027-01-01 21:40:19,779 - AIRAG - INFO - generator - Using multi-query prompt
+2027-01-01 21:40:19,779 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:40:26,661 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:40:30,317 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:40:33,956 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:40:37,368 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:40:37,388 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 5
+2027-01-01 21:40:37,388 - AIRAG - INFO - retriever - Top retrieved chunks : 5
+2027-01-01 21:40:37,389 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 5
+2027-01-01 21:40:37,397 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:40:37,398 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:40:39,848 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of the month of their separation date, which is the 30th of that month.
+2027-01-01 21:41:18,877 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:41:22,739 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:41:22,739 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:41:22,998 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 21:41:22,999 - AIRAG - INFO - generator - Using decomposition prompt
+2027-01-01 21:41:22,999 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:41:29,264 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:41:32,936 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:41:36,514 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:41:40,039 - AIRAG - INFO - retriever - Using dense retrieval only
+2027-01-01 21:41:40,061 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 8
+2027-01-01 21:41:40,061 - AIRAG - INFO - retriever - Top retrieved chunks : 8
+2027-01-01 21:41:40,061 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 5
+2027-01-01 21:41:40,067 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:41:40,067 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:41:42,309 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of the month of their separation date, which would be the 30th of that month.
+2027-01-01 21:42:11,996 - AIRAG - INFO - inference - LLM Generator initialized
+2027-01-01 21:42:15,822 - AIRAG - INFO - inference - Retriever initialized
+2027-01-01 21:42:15,822 - AIRAG - INFO - retriever - Using JSON as the vector store
+2027-01-01 21:42:16,067 - AIRAG - INFO - prompts - Building query decomposition prompt for query
+2027-01-01 21:42:16,067 - AIRAG - INFO - generator - Using decomposition prompt
+2027-01-01 21:42:16,067 - AIRAG - INFO - generator - Generating text using openai (gpt-4o-mini)
+2027-01-01 21:42:22,309 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:42:26,041 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:42:29,421 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:42:32,770 - AIRAG - INFO - retriever - Using hybrid retrieval
+2027-01-01 21:42:32,797 - AIRAG - INFO - retriever - Top unique chunks retrieved for the query: 28
+2027-01-01 21:42:32,798 - AIRAG - INFO - retriever - Top retrieved chunks : 28
+2027-01-01 21:42:32,798 - AIRAG - INFO - retriever - Final top retrieved chunks to the llm: 5
+2027-01-01 21:42:32,802 - AIRAG - INFO - prompts - Building generator prompt for query
+2027-01-01 21:42:32,803 - AIRAG - INFO - generator - Generating answer using openai (gpt-4o-mini)
+2027-01-01 21:42:35,121 - AIRAG - INFO - inference - Generated answer: The employee's company medical insurance coverage will terminate on the last day of the month of their separation date, which would be the 30th of that month.
